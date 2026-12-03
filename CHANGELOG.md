@@ -2,7 +2,7 @@
 
 ## 0.7.1 — 3 Dec 2026
 - Live address is now `fortnite-kit.wolfharrold.workers.dev` (account subdomain renamed from davidasilva67). `wrangler.toml` sets `workers_dev = true`.
-- Sample-data note with the live link on STAT, SHOP, MAP, ODDS and PLANNER when the page runs in DEMO mode (for example the claude.ai copy).
+- Sample-data note with the live link on STAT, SHOP, MAP, ODDS, PLANNER and SYS > STATUS (sample status shows SAMPLE, not the time) when the page runs in DEMO mode (for example the claude.ai copy).
 - Rarest job: runs every 4 hours (GitHub started the daily run 7–21 hours late, so RARE lagged a day). The script writes `data/rarest.json` only when the shop or rarity changed, so there is no commit or deploy for nothing.
 
 ## 0.7.0 — 3 Dec 2026

@@ -606,7 +606,7 @@ const views = {
     let out = stateLine('status', 'NO STATUS DATA.');
     const st = S.data.status; if (!st || S.busy.status) return out;
     const comps = Object.entries(st.components ?? {});
-    out += `<div class="h"><span>EPIC SERVER STATUS</span><span class="s">${t12(new Date())}</span></div><div class="big" style="font-size:1.6rem">${esc(String(st.overall).toUpperCase())}</div>`;
+    out += `<div class="h"><span>EPIC SERVER STATUS</span><span class="s">${S.resolved === 'demo' ? 'SAMPLE' : t12(new Date())}</span></div><div class="big" style="font-size:1.6rem">${esc(String(st.overall).toUpperCase())}</div>`;
     out += `<ul class="list" style="margin-top:0.6rem">${comps.map(([k, v]) => {
       const ok = v === 'operational';
       return `<li class="row"><span>${esc(k)}</span><span class="r${ok ? '' : ' alert'}">${ok ? 'ONLINE' : `WARNING: ${esc(v.replace(/_/g, ' ').toUpperCase())}`}</span></li>`;
@@ -841,7 +841,7 @@ function render() {
 
 // Live page address (Davi's Worker). Shown when the page runs on sample data, for example the claude.ai copy.
 const LIVE_URL = 'https://fortnite-kit.wolfharrold.workers.dev';
-const DEMO_NOTE_VIEWS = new Set(['stat', 'shop', 'map', 'loot/ODDS', 'loot/PLANNER']);
+const DEMO_NOTE_VIEWS = new Set(['stat', 'shop', 'map', 'loot/ODDS', 'loot/PLANNER', 'sys/STATUS']);
 function demoNote(key) {
   if (S.resolved !== 'demo' || location.origin === LIVE_URL) return '';
   if (!DEMO_NOTE_VIEWS.has(key.split('/')[0]) && !DEMO_NOTE_VIEWS.has(key)) return '';
