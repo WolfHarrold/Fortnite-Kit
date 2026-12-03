@@ -43,7 +43,7 @@ const S = {
   resolved: 'demo',
   key: ls('key', ''),
   worker: ls('worker', ''),
-  theme: ls('theme', 'green'),
+  theme: ls('theme', 'amber'),
   fx: ls('fx', 'on') === 'on',
   sound: ls('sound', 'on') === 'on',
   boot: ls('boot', 'on') === 'on',
@@ -631,7 +631,7 @@ const views = {
         <div class="inline"><input type="url" id="workerUrl" value="${esc(S.worker)}" placeholder="https://fortnite-kit.you.workers.dev">
         <button class="btn" data-action="saveWorker">SAVE</button></div>
         <span class="hint">Leave empty when this page is served by the Worker.</span></div>
-      <div class="field"><label>THEME</label>${seg('theme', [['green', 'GREEN'], ['amber', 'AMBER'], ['blue', 'BLUE'], ['white', 'WHITE']], S.theme)}</div>
+      <div class="field"><label>THEME</label>${seg('theme', [['amber', 'AMBER'], ['green', 'GREEN'], ['blue', 'BLUE'], ['white', 'WHITE']], S.theme)}</div>
       <div class="field"><label>STREAM OVERLAY (OBS)</label>${overlayField()}</div>
       <div class="field"><label>EFFECTS</label>${seg('fx', [['on', 'ON'], ['off', 'OFF']], S.fx ? 'on' : 'off')}</div>
       <div class="field"><label>SOUND</label>${seg('sound', [['on', 'ON'], ['off', 'OFF']], S.sound ? 'on' : 'off')}</div>

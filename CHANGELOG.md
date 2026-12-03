@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.7.2 — 3 Dec 2026
+- Amber is the default theme (page and `/overlay`). AMBER is first in SYS > SETTINGS > THEME. A theme already saved on a device stays.
+
 ## 0.7.1 — 3 Dec 2026
 - Live address is now `fortnite-kit.wolfharrold.workers.dev` (account subdomain renamed from davidasilva67). `wrangler.toml` sets `workers_dev = true`.
 - Sample-data note with the live link on STAT, SHOP, MAP, ODDS, PLANNER and SYS > STATUS (sample status shows SAMPLE, not the time) when the page runs in DEMO mode (for example the claude.ai copy).

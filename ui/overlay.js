@@ -3,7 +3,7 @@
 // URL options (all optional except name):
 //   name=<Epic name>               player to show
 //   acct=epic|psn|xbl              platform (default epic)
-//   theme=green|amber|blue|white   Phosphor preset (default green)
+//   theme=green|amber|blue|white   Phosphor preset (default amber)
 //   fields=wins,kd,winrate,token   cells to show, in order. Choices: wins, kd, winrate, kills,
 //                                  matches, time, kpm, token
 //   refresh=10                     minutes between updates (5 to 60; stats are cached 20 min anyway)
@@ -19,7 +19,7 @@ const q = new URLSearchParams(location.search);
 const pick = (v, list, d) => (list.includes(v) ? v : d);
 const name = (q.get('name') ?? '').trim();
 const acct = pick(q.get('acct'), ['epic', 'psn', 'xbl'], 'epic');
-const theme = pick(q.get('theme'), ['green', 'amber', 'blue', 'white'], 'green');
+const theme = pick(q.get('theme'), ['green', 'amber', 'blue', 'white'], 'amber');
 const refreshMin = Math.min(60, Math.max(5, +q.get('refresh') || 10));
 const scale = Math.min(3, Math.max(0.5, +q.get('scale') || 1));
 const FIELDS = {

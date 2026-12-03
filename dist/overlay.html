@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en-AU" data-ph="green">
+<html lang="en-AU" data-ph="amber">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -368,7 +368,7 @@ body.ovl-solid { background: #000; }
   var pick = (v, list, d) => list.includes(v) ? v : d;
   var name = (q.get("name") ?? "").trim();
   var acct = pick(q.get("acct"), ["epic", "psn", "xbl"], "epic");
-  var theme = pick(q.get("theme"), ["green", "amber", "blue", "white"], "green");
+  var theme = pick(q.get("theme"), ["green", "amber", "blue", "white"], "amber");
   var refreshMin = Math.min(60, Math.max(5, +q.get("refresh") || 10));
   var scale = Math.min(3, Math.max(0.5, +q.get("scale") || 1));
   var FIELDS = {
