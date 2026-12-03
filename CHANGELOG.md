@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.1 — 3 Dec 2026
+- Live address is now `fortnite-kit.wolfharrold.workers.dev` (account subdomain renamed from davidasilva67). `wrangler.toml` sets `workers_dev = true`.
+- Sample-data note with the live link on STAT, SHOP, MAP, ODDS and PLANNER when the page runs in DEMO mode (for example the claude.ai copy).
+- Rarest job: runs every 4 hours (GitHub started the daily run 7–21 hours late, so RARE lagged a day). The script writes `data/rarest.json` only when the shop or rarity changed, so there is no commit or deploy for nothing.
+
 ## 0.7.0 — 3 Dec 2026
 - Treasure Hunters final days. `data/treasure-hunters-2026.json`: final Treasure Hour, Sat 5 Dec 16:20–18:20 UTC (official; token ×10, gold outfit ×20, vehicle ×10). 14 Nov session end fixed (23:00 UTC). 21 and 28 Nov sessions marked `reported`; 28 Nov boosts added. New `endsAt` (18:20 UTC, token reported to stop) and `boosts` (Golden Week, gold outfit ×2, 28 Nov 14:00 UTC to the end).
 - LOOT > GUIDE: new **Last Days** section with a timeline in local time (Golden Week, Golden Community Day, Golden Jonesy Twitch Drop, final Treasure Hour, Out of Time doors and event, Fortnite Infinite Season 1). Treasure Hours, Sprites, Modes and Sources text updated.

@@ -834,9 +834,18 @@ function render() {
   S.list = null;
   renderTabs();
   const key = `${tabId()}/${subName()}`;
-  $('content').innerHTML = (views[key] ?? (() => ''))();
+  $('content').innerHTML = demoNote(key) + (views[key] ?? (() => ''))();
   renderFooter();
   if (key === 'map/') drawMap();
+}
+
+// Live page address (Davi's Worker). Shown when the page runs on sample data, for example the claude.ai copy.
+const LIVE_URL = 'https://fortnite-kit.wolfharrold.workers.dev';
+const DEMO_NOTE_VIEWS = new Set(['stat', 'shop', 'map', 'loot/ODDS', 'loot/PLANNER']);
+function demoNote(key) {
+  if (S.resolved !== 'demo' || location.origin === LIVE_URL) return '';
+  if (!DEMO_NOTE_VIEWS.has(key.split('/')[0]) && !DEMO_NOTE_VIEWS.has(key)) return '';
+  return `<div class="demo-note">SAMPLE DATA. LIVE DATA: <a class="glink" href="${LIVE_URL}" target="_blank" rel="noopener noreferrer">${LIVE_URL.replace('https://', '').toUpperCase()}</a></div>`;
 }
 
 function ensureData() {

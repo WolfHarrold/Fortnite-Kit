@@ -123,6 +123,8 @@ footer.foot { display: grid; gap: var(--gap); grid-auto-flow: column; grid-auto-
 .inline { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
 
 .msg { font-family: var(--f-mono); text-transform: uppercase; padding: 0.4rem 0; }
+.demo-note { font-family: var(--f-mono); font-size: 0.75rem; color: var(--t2); padding: 0 0 0.45rem; overflow-wrap: anywhere; }
+.demo-note .glink { color: var(--t1); }
 .alert { animation: blink calc(1s * var(--speed, 1)) steps(1) infinite; }
 @keyframes blink { 50% { color: var(--alert); } }
 .cursor::after { content: "▮"; animation: blink2 0.3s steps(1) infinite; }
@@ -2425,9 +2427,16 @@ body.nofx .glow { text-shadow: none; }
     S.list = null;
     renderTabs();
     const key = `${tabId()}/${subName()}`;
-    $("content").innerHTML = (views[key] ?? (() => ""))();
+    $("content").innerHTML = demoNote(key) + (views[key] ?? (() => ""))();
     renderFooter();
     if (key === "map/") drawMap();
+  }
+  var LIVE_URL = "https://fortnite-kit.wolfharrold.workers.dev";
+  var DEMO_NOTE_VIEWS = /* @__PURE__ */ new Set(["stat", "shop", "map", "loot/ODDS", "loot/PLANNER"]);
+  function demoNote(key) {
+    if (S.resolved !== "demo" || location.origin === LIVE_URL) return "";
+    if (!DEMO_NOTE_VIEWS.has(key.split("/")[0]) && !DEMO_NOTE_VIEWS.has(key)) return "";
+    return `<div class="demo-note">SAMPLE DATA. LIVE DATA: <a class="glink" href="${LIVE_URL}" target="_blank" rel="noopener noreferrer">${LIVE_URL.replace("https://", "").toUpperCase()}</a></div>`;
   }
   function ensureData() {
     const t = tabId();

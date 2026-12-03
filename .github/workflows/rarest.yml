@@ -1,10 +1,12 @@
-# Daily: rebuild data/rarest.json (rarest Item Shop cosmetics) from fortnite-api.com.
+# Every 4 hours: rebuild data/rarest.json (rarest Item Shop cosmetics) from fortnite-api.com.
+# GitHub often starts scheduled runs many hours late (7-21 h seen in Nov 2026), so one daily run
+# left RARE a day behind. The script writes the file only when the shop or rarity changed.
 # The commit triggers the Cloudflare Workers Build, so /api/rarest updates by itself.
 name: Rarest shop items
 
 on:
   schedule:
-    - cron: '20 0 * * *'   # 00:20 UTC, after the 00:00 UTC shop reset (11:20 AM Sydney in summer)
+    - cron: '20 */4 * * *'   # 00:20, 04:20 ... UTC. Shop resets 00:00 UTC (11 AM Sydney in summer)
   workflow_dispatch:
   push:
     branches: [main]
