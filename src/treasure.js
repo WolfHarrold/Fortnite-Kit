@@ -19,11 +19,25 @@ import { chanceAtLeastOne, chanceAtLeastOneMixed, expectedDrops, triesForChance 
 
 const DAY = 864e5;
 
+// Exact end (event.endsAt) if known, else the end of the last day.
+export const eventEnd = (event) => (event.endsAt ? Date.parse(event.endsAt) : Date.parse(`${event.end}T23:59:59Z`));
+
+// Boost periods that are live now (event.boosts, for example Golden Week).
+export function activeBoosts(event, now = new Date()) {
+  const t = +now;
+  return (event.boosts ?? []).filter((b) => t >= Date.parse(b.start) && t < Date.parse(b.end));
+}
+
+// Normal-play multiplier for one reward right now (1 if no boost is live).
+export function boostMultiplier(event, rewardId, now = new Date()) {
+  return activeBoosts(event, now).reduce((m, b) => m * (b.multipliers?.[rewardId] ?? 1), 1);
+}
+
 // Which week of the event is it? Week 1 starts on event.start at event.weekResetUtc.
 export function eventWeek(event, now = new Date()) {
   const [hh, mm] = (event.weekResetUtc ?? '00:00').split(':').map(Number);
   const start = Date.parse(`${event.start}T00:00:00Z`) + (hh * 60 + mm) * 6e4;
-  const end = Date.parse(`${event.end}T23:59:59Z`);
+  const end = eventEnd(event);
   const len = (event.weekLengthDays ?? 7) * DAY;
   const t = Math.min(Math.max(+now, start), end);
   const weekNumber = Math.floor((t - start) / len) + 1;
@@ -100,11 +114,13 @@ export function treasureReport({ event, matches = 0, minutesPlayed = 0, chestsPe
 // Planner: "what if I play more (some of it in a Treasure Hour)?"
 // Give minutes (plannedMinutes) or matches (plannedMatches). Matches are turned into chests
 // with the report's model: per-match rate, or the player's average alive minutes per match.
-// treasureHour = index into the reward's treasureHourMultipliers (0 = first session), or null.
+// session = a Treasure Hour from event.treasureHours (object, or its index), or null. Its multipliers win.
+// treasureHour = older option: index into the reward's treasureHourMultipliers.
+// Planned normal play gets any boost that is live at `now` (Golden Week). Session multipliers already include it.
 export function planTreasure({
   event, report, rewardId = event.rewards[0].id,
   plannedMatches = 0, plannedMinutes = 0,
-  treasureHourMatches = 0, treasureHourMinutes = 0, treasureHour = null,
+  treasureHourMatches = 0, treasureHourMinutes = 0, treasureHour = null, session = null, now = new Date(),
 }) {
   const reward = event.rewards.find((r) => r.id === rewardId);
   if (!reward) throw new Error(`Unknown reward: ${rewardId}`);
@@ -113,14 +129,19 @@ export function planTreasure({
   const base = reward.scope === 'week' ? report.weekChests : report.seasonChests;
   const planned = chestsFor(plannedMatches, plannedMinutes);
   const thChests = chestsFor(treasureHourMatches, treasureHourMinutes);
-  const mult = treasureHour == null ? 1 : reward.treasureHourMultipliers?.[treasureHour] ?? 1;
+  const s = typeof session === 'number' ? event.treasureHours?.[session] : session;
+  let mult = 1;
+  if (s) mult = s.multipliers?.[reward.id] ?? 1;
+  else if (treasureHour != null) mult = reward.treasureHourMultipliers?.[treasureHour] ?? 1;
+  const boost = boostMultiplier(event, reward.id, now);
   const projected = chanceAtLeastOneMixed(reward.odds, [
-    { tries: base + planned, multiplier: 1 },
+    { tries: base, multiplier: 1 },
+    { tries: planned, multiplier: boost },
     { tries: thChests, multiplier: mult },
   ]);
   return {
     rewardId, method: report.method,
-    currentChests: base, plannedChests: planned, treasureHourChests: thChests, treasureHourMultiplier: mult,
+    currentChests: base, plannedChests: planned, treasureHourChests: thChests, treasureHourMultiplier: mult, boostMultiplier: boost,
     projectedTotal: base + planned + thChests,
     projectedChance: projected,
     gain: projected - chanceAtLeastOne(reward.odds, base),
@@ -130,12 +151,17 @@ export function planTreasure({
 // Treasure Hour sessions from event.treasureHours, each with a state:
 //   'past' | 'live' | 'next' (the first one still to come) | 'upcoming'
 export function treasureHourSessions(event, now = new Date()) {
+  return timedStates(event.treasureHours ?? [], now);
+}
+
+// Same states for any list of { start, end? } items (end missing = a moment, not a window).
+export function timedStates(list, now = new Date()) {
   const t = +now;
   let nextMarked = false;
-  return [...(event.treasureHours ?? [])]
+  return [...list]
     .sort((a, b) => Date.parse(a.start) - Date.parse(b.start))
     .map((s) => {
-      const start = Date.parse(s.start); const end = Date.parse(s.end);
+      const start = Date.parse(s.start); const end = s.end ? Date.parse(s.end) : start;
       let state = 'upcoming';
       if (t >= end) state = 'past';
       else if (t >= start) state = 'live';

@@ -128,6 +128,15 @@ test('worker routes: /api/treasure, /api/career, errors, CORS', async () => {
   res = await handle(new Request('https://w.dev/api/plan/LilAvlis?minutes=60'), env, { fetch: f });
   assert.equal((await res.json()).plannedChests, 120);
 
+  // ?session= picks a Treasure Hour by index; bad values are ignored.
+  const finalIdx = event.treasureHours.findIndex((x) => x.name === 'Final');
+  res = await handle(new Request(`https://w.dev/api/plan/LilAvlis?thMinutes=60&session=${finalIdx}`), env, { fetch: f });
+  assert.equal((await res.json()).treasureHourMultiplier, 10);
+  for (const bad of ['abc', '-1', '99', '1e1']) {
+    res = await handle(new Request(`https://w.dev/api/plan/LilAvlis?thMinutes=60&session=${bad}`), env, { fetch: f });
+    assert.equal((await res.json()).treasureHourMultiplier, 1);
+  }
+
   res = await handle(new Request('https://w.dev/api/stats/Private'), env, { fetch: f });
   assert.equal(res.status, 403);
   assert.match((await res.json()).error, /private/i);

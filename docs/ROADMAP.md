@@ -9,6 +9,7 @@ Davi's chosen order (18 Nov 2026). Tick items when they ship. Keep `CHANGELOG.md
 - [x] SHOP > RARE, daily GitHub Action (0.5)
 - [x] STAT > SQUAD leaderboard (0.6)
 - [x] Stream overlay `/overlay` for OBS (0.6)
+- [x] Treasure Hunters final days: Last Days timeline, Golden Week boost, final Treasure Hour (0.7)
 
 ## Next (needs a small setup from Davi)
 1. **Session tracker** — snapshot stats before and after play; real session and weekly numbers.
@@ -22,6 +23,7 @@ Davi's chosen order (18 Nov 2026). Tick items when they ship. Keep `CHANGELOG.md
    - First check: does Tailor Brands allow custom nameservers?
 
 ## Ideas (not scheduled)
+- **Next season event** — Treasure Hunters ends 5 Dec 2026. Fortnite Infinite Season 1 starts after the Out of Time event. When Epic posts a new treasure or drop-odds event, add `data/<event>.json` and `data/guide-<event>.json` and switch the imports in `ui/app.js`, `ui/overlay.js` and `worker/worker.js`.
 - **Weapon comparator** — damage, DPS, fire rate, magazine, reload. Source: fortniteapi.io `/weapons/list` and `/loot/list` (needs a free fortniteapi.io key as a Secret). The Fandom Weapon Comparator cannot be read from the sandbox.
 - **Squad chests in the planner** — Treasure Hunt rewards go to the whole squad (reported), so a squad's chests all count for each member. Add a SQUAD setting to LOOT > PLANNER.
 - **Rarest list: match the wiki's exclusions** — the wiki moves some items to Limited Time Cosmetics and bundles. Try gameplay tags (`responseFlags=2`) to spot starter packs and promos.

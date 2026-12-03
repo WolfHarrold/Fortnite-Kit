@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.7.0 — 3 Dec 2026
+- Treasure Hunters final days. `data/treasure-hunters-2026.json`: final Treasure Hour, Sat 5 Dec 16:20–18:20 UTC (official; token ×10, gold outfit ×20, vehicle ×10). 14 Nov session end fixed (23:00 UTC). 21 and 28 Nov sessions marked `reported`; 28 Nov boosts added. New `endsAt` (18:20 UTC, token reported to stop) and `boosts` (Golden Week, gold outfit ×2, 28 Nov 14:00 UTC to the end).
+- LOOT > GUIDE: new **Last Days** section with a timeline in local time (Golden Week, Golden Community Day, Golden Jonesy Twitch Drop, final Treasure Hour, Out of Time doors and event, Fortnite Infinite Season 1). Treasure Hours, Sprites, Modes and Sources text updated.
+- LOOT > PLANNER: session buttons come from the Treasure Hours that are still to come, with each session's own boosts. Live boosts (Golden Week) apply to planned normal play.
+- LOOT > ODDS: NOW card shows boosted odds while a boost is live. After the event ends, ODDS and PLANNER say the odds no longer apply (season stats move to the new season).
+- `src/treasure.js`: `eventEnd`, `activeBoosts`, `boostMultiplier`, `timedStates`; `planTreasure` takes `session` (object or index) and `now`. `/api/plan` takes `?session=<index>` (checked; bad values ignored).
+
 ## 0.6.0 — 18 Nov 2026
 - STAT > SQUAD: squad leaderboard (up to 8 names, saved on the device). Rank by wins, K/D, win %, kills, time alive or matches. `src/squad.js` (`rankSquad`, `cleanSquadNames`).
 - Stream overlay at `/overlay` (OBS Browser source): transparent Phosphor panel, options name, acct, theme, fields, refresh, scale, bg. Link builder with COPY in SYS > SETTINGS.

@@ -93,9 +93,61 @@ test('treasure hour sessions: past, live, next, upcoming', async () => {
   assert.equal(s.find((x) => x.start === '2026-11-15T02:00:00Z').state, 'past');
   const next = s.find((x) => x.state === 'next');
   assert.equal(next.start, '2026-11-21T19:00:00Z');
-  assert.equal(next.status, 'expected');
+  assert.equal(next.status, 'reported');
   assert.equal(s.filter((x) => x.state === 'next').length, 1);
   const live = treasureHourSessions(event, new Date('2026-11-08T03:00:00Z')).find((x) => x.state === 'live');
   assert.equal(live.multipliers['pirate-shop-access'], 2);
   assert.equal(live.endsInMs, 3600000);
+});
+
+test('final Treasure Hour (5 Dec): one official session, token x10', async () => {
+  const { treasureHourSessions } = await import('../src/treasure.js');
+  const s = treasureHourSessions(event, new Date('2026-12-03T08:00:00Z'));
+  const open = s.filter((x) => x.state !== 'past');
+  assert.equal(open.length, 1);
+  assert.equal(open[0].state, 'next');
+  assert.equal(open[0].start, '2026-12-05T16:20:00Z');
+  assert.equal(open[0].status, 'official');
+  assert.equal(open[0].multipliers['pirate-shop-access'], 10);
+});
+
+test('event ends at endsAt, not at midnight', () => {
+  assert.equal(eventWeek(event, new Date('2026-12-05T18:00:00Z')).ended, false);
+  assert.equal(eventWeek(event, new Date('2026-12-05T18:21:00Z')).ended, true);
+});
+
+test('Golden Week: 2x gold outfit on planned normal play only', async () => {
+  const { boostMultiplier, activeBoosts } = await import('../src/treasure.js');
+  const during = new Date('2026-12-03T08:00:00Z');
+  assert.equal(activeBoosts(event, during)[0].id, 'golden-week');
+  assert.equal(boostMultiplier(event, 'weekly-gold-outfit', during), 2);
+  assert.equal(boostMultiplier(event, 'pirate-shop-access', during), 1);
+  assert.equal(boostMultiplier(event, 'weekly-gold-outfit', new Date('2026-11-20T00:00:00Z')), 1);
+  const report = treasureReport({ event, matches: 350, minutesPlayed: 4055, now: during });
+  const p = planTreasure({ event, report, rewardId: 'weekly-gold-outfit', plannedMinutes: 60, now: during });
+  assert.equal(p.boostMultiplier, 2);
+  const plain = planTreasure({ event, report, rewardId: 'weekly-gold-outfit', plannedMinutes: 60, now: new Date('2026-11-20T00:00:00Z') });
+  assert.ok(p.projectedChance > plain.projectedChance);
+});
+
+test('planner: session multipliers come from the picked session', () => {
+  const now = new Date('2026-12-03T08:00:00Z');
+  const report = treasureReport({ event, matches: 350, minutesPlayed: 4055, now });
+  const final = event.treasureHours.find((x) => x.name === 'Final');
+  const p = planTreasure({ event, report, treasureHourMinutes: 120, session: final, now });
+  assert.equal(p.treasureHourMultiplier, 10);
+  const byIndex = planTreasure({ event, report, treasureHourMinutes: 120, session: event.treasureHours.indexOf(final), now });
+  assert.equal(byIndex.projectedChance, p.projectedChance);
+  // A session with no multipliers for this reward counts as x1.
+  const cursed = planTreasure({ event, report, treasureHourMinutes: 120, session: event.treasureHours[2], now });
+  assert.equal(cursed.treasureHourMultiplier, 1);
+});
+
+test('timedStates: moments (no end) and windows', async () => {
+  const { timedStates } = await import('../src/treasure.js');
+  const items = [{ start: '2026-12-05T19:00:00Z' }, { start: '2026-11-28T14:00:00Z', end: '2026-12-05T18:20:00Z' }];
+  const s = timedStates(items, new Date('2026-12-03T08:00:00Z'));
+  assert.equal(s[0].state, 'live');
+  assert.equal(s[1].state, 'next');
+  assert.equal(timedStates(items, new Date('2026-12-06T00:00:00Z')).every((x) => x.state === 'past'), true);
 });

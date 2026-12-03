@@ -143,6 +143,11 @@ canvas.map { width: 100%; height: auto; display: block; border: 1px solid var(--
 .sched-next { outline: 1px solid var(--t1); outline-offset: -1px; }
 .sched-live { background: var(--t1); color: var(--t4); text-shadow: none; }
 .sched-live .r { color: var(--t4); }
+.sched .s { font-family: var(--f-tab); font-size: 0.78rem; color: var(--t2); }
+.sched-live .s, .sched-live .gtag { color: var(--t4); border-color: var(--t4); }
+.sched .gtag { align-self: flex-start; }
+.sched-past { color: var(--t3); }
+.sched-past .s, .sched-past .gtag { color: var(--t3); border-color: var(--t3); }
 
 /* ---------- squad + overlay link ---------- */
 .sq-metrics { margin-bottom: 0.6rem; }
@@ -425,10 +430,18 @@ body.nofx .glow { text-shadow: none; }
 
   // src/treasure.js
   var DAY = 864e5;
+  var eventEnd = (event) => event.endsAt ? Date.parse(event.endsAt) : Date.parse(`${event.end}T23:59:59Z`);
+  function activeBoosts(event, now = /* @__PURE__ */ new Date()) {
+    const t = +now;
+    return (event.boosts ?? []).filter((b) => t >= Date.parse(b.start) && t < Date.parse(b.end));
+  }
+  function boostMultiplier(event, rewardId, now = /* @__PURE__ */ new Date()) {
+    return activeBoosts(event, now).reduce((m, b) => m * (b.multipliers?.[rewardId] ?? 1), 1);
+  }
   function eventWeek(event, now = /* @__PURE__ */ new Date()) {
     const [hh, mm] = (event.weekResetUtc ?? "00:00").split(":").map(Number);
     const start2 = Date.parse(`${event.start}T00:00:00Z`) + (hh * 60 + mm) * 6e4;
-    const end = Date.parse(`${event.end}T23:59:59Z`);
+    const end = eventEnd(event);
     const len = (event.weekLengthDays ?? 7) * DAY;
     const t = Math.min(Math.max(+now, start2), end);
     const weekNumber = Math.floor((t - start2) / len) + 1;
@@ -497,7 +510,9 @@ body.nofx .glow { text-shadow: none; }
     plannedMinutes = 0,
     treasureHourMatches = 0,
     treasureHourMinutes = 0,
-    treasureHour = null
+    treasureHour = null,
+    session = null,
+    now = /* @__PURE__ */ new Date()
   }) {
     const reward = event.rewards.find((r) => r.id === rewardId);
     if (!reward) throw new Error(`Unknown reward: ${rewardId}`);
@@ -506,9 +521,14 @@ body.nofx .glow { text-shadow: none; }
     const base = reward.scope === "week" ? report2.weekChests : report2.seasonChests;
     const planned = chestsFor(plannedMatches, plannedMinutes);
     const thChests = chestsFor(treasureHourMatches, treasureHourMinutes);
-    const mult = treasureHour == null ? 1 : reward.treasureHourMultipliers?.[treasureHour] ?? 1;
+    const s = typeof session === "number" ? event.treasureHours?.[session] : session;
+    let mult = 1;
+    if (s) mult = s.multipliers?.[reward.id] ?? 1;
+    else if (treasureHour != null) mult = reward.treasureHourMultipliers?.[treasureHour] ?? 1;
+    const boost = boostMultiplier(event, reward.id, now);
     const projected = chanceAtLeastOneMixed(reward.odds, [
-      { tries: base + planned, multiplier: 1 },
+      { tries: base, multiplier: 1 },
+      { tries: planned, multiplier: boost },
       { tries: thChests, multiplier: mult }
     ]);
     return {
@@ -518,17 +538,21 @@ body.nofx .glow { text-shadow: none; }
       plannedChests: planned,
       treasureHourChests: thChests,
       treasureHourMultiplier: mult,
+      boostMultiplier: boost,
       projectedTotal: base + planned + thChests,
       projectedChance: projected,
       gain: projected - chanceAtLeastOne(reward.odds, base)
     };
   }
   function treasureHourSessions(event, now = /* @__PURE__ */ new Date()) {
+    return timedStates(event.treasureHours ?? [], now);
+  }
+  function timedStates(list, now = /* @__PURE__ */ new Date()) {
     const t = +now;
     let nextMarked = false;
-    return [...event.treasureHours ?? []].sort((a, b) => Date.parse(a.start) - Date.parse(b.start)).map((s) => {
+    return [...list].sort((a, b) => Date.parse(a.start) - Date.parse(b.start)).map((s) => {
       const start2 = Date.parse(s.start);
-      const end = Date.parse(s.end);
+      const end = s.end ? Date.parse(s.end) : start2;
       let state = "upcoming";
       if (t >= end) state = "past";
       else if (t >= start2) state = "live";
@@ -700,6 +724,18 @@ body.nofx .glow { text-shadow: none; }
       {
         title: "Prima Games: schedule (1 Nov - 5 Dec)",
         url: "https://primagames.com/gaming/complete-fortnite-treasure-chest-rewards-odds-schedule"
+      },
+      {
+        title: "FN Token Odds: Treasure Hours (checked 2 Dec 2026)",
+        url: "https://fntokenodds.com/fortnite-treasure-hours"
+      },
+      {
+        title: "Timesaver: Golden Week odds",
+        url: "https://timesaver.gg/blog/fortnite-golden-week"
+      },
+      {
+        title: "Beebom: Out of Time live event",
+        url: "https://beebom.com/how-to-watch-fortnite-out-of-time-live-event/"
       }
     ],
     treasureHours: [
@@ -725,7 +761,7 @@ body.nofx .glow { text-shadow: none; }
       },
       {
         start: "2026-11-14T19:00:00Z",
-        end: "2026-11-14T21:00:00Z",
+        end: "2026-11-14T23:00:00Z",
         status: "official",
         name: "Cursed"
       },
@@ -738,31 +774,69 @@ body.nofx .glow { text-shadow: none; }
       {
         start: "2026-11-21T19:00:00Z",
         end: "2026-11-21T21:00:00Z",
-        status: "expected"
+        status: "reported"
       },
       {
         start: "2026-11-22T02:00:00Z",
         end: "2026-11-22T04:00:00Z",
-        status: "expected"
+        status: "reported"
       },
       {
         start: "2026-11-28T19:00:00Z",
         end: "2026-11-28T21:00:00Z",
-        status: "expected"
+        status: "reported",
+        name: "Golden Week",
+        multipliers: {
+          "pirate-shop-access": 1.5,
+          "weekly-gold-outfit": 15,
+          "weekly-vehicle-decal": 10
+        }
       },
       {
         start: "2026-11-29T02:00:00Z",
         end: "2026-11-29T04:00:00Z",
-        status: "expected"
+        status: "reported",
+        name: "Golden Week",
+        multipliers: {
+          "pirate-shop-access": 1.5,
+          "weekly-gold-outfit": 15,
+          "weekly-vehicle-decal": 10
+        }
+      },
+      {
+        start: "2026-12-05T16:20:00Z",
+        end: "2026-12-05T18:20:00Z",
+        status: "official",
+        name: "Final",
+        multipliers: {
+          "pirate-shop-access": 10,
+          "weekly-gold-outfit": 20,
+          "weekly-vehicle-decal": 10
+        }
       }
     ],
-    treasureHoursNote: "Times in UTC. 'expected' = Saturday pattern (2-4 PM and 9-11 PM US Eastern), not yet confirmed by Epic. Change status to 'official' and add multipliers when Epic posts the notice."
+    treasureHoursNote: "Times in UTC. official = Epic notice. reported = Epic post quoted by trusted sites, or a third-party schedule. expected = pattern only. Multipliers are per reward id and already include any Golden Week boost. Final session (5 Dec): one 2-hour session only, gold outfit 20x (10x with the 2x Golden Week boost).",
+    endsAt: "2026-12-05T18:20:00Z",
+    endsAtNote: "Reported: the token stops when the final Treasure Hour ends and the Out of Time doors open (1:20 PM ET). Epic-made playlists close when the pre-show starts.",
+    boosts: [
+      {
+        id: "golden-week",
+        name: "Golden Week",
+        status: "official",
+        start: "2026-11-28T14:00:00Z",
+        end: "2026-12-05T18:20:00Z",
+        multipliers: {
+          "weekly-gold-outfit": 2
+        },
+        note: "Epic: gold outfits 2x all week; any treasure in a chest 1 in 21 (was 1 in 62). Other items keep their rates. Treasure Hour boosts already include the 2x."
+      }
+    ]
   };
 
   // data/guide-treasure-hunters-2026.json
   var guide_treasure_hunters_2026_default = {
     event: "treasure-hunters-2026",
-    checked: "2026-11-18",
+    checked: "2026-12-03",
     tags: {
       EPIC: "Said by Epic",
       REPORTED: "Reported by trusted Fortnite sites",
@@ -771,6 +845,73 @@ body.nofx .glow { text-shadow: none; }
       RUMOUR: "Not confirmed"
     },
     sections: [
+      {
+        id: "finale",
+        label: "Last Days",
+        timeline: [
+          {
+            t: "Golden Week: gold outfits 2x. A chest holds a treasure 1 in 21 (was 1 in 62).",
+            start: "2026-11-28T14:00:00Z",
+            end: "2026-12-05T18:20:00Z",
+            tag: "EPIC"
+          },
+          {
+            t: "Golden Community Day: log in for the free Golden Community 'Brella.",
+            start: "2026-12-05T14:00:00Z",
+            end: "2026-12-05T19:00:00Z",
+            tag: "EPIC"
+          },
+          {
+            t: "Twitch Drop: watch a Fortnite stream for the free Golden Jonesy Outfit.",
+            start: "2026-12-05T14:00:00Z",
+            end: "2026-12-07T14:00:00Z",
+            tag: "REPORTED"
+          },
+          {
+            t: "Final Treasure Hour: token 10x, gold outfits 20x, gold vehicles 10x. One session only.",
+            start: "2026-12-05T16:20:00Z",
+            end: "2026-12-05T18:20:00Z",
+            tag: "EPIC"
+          },
+          {
+            t: "Out of Time doors open. Join early, before the event fills.",
+            start: "2026-12-05T18:20:00Z",
+            tag: "EPIC"
+          },
+          {
+            t: "Out of Time live event. Chapter 7 ends. Captain X is revealed.",
+            start: "2026-12-05T19:00:00Z",
+            tag: "EPIC"
+          },
+          {
+            t: "Fortnite Infinite Season 1 starts after the event (time not given). New map, new Battle Pass, Fortnite Crew changes.",
+            start: "2026-12-05T19:30:00Z",
+            tag: "EPIC"
+          }
+        ],
+        lines: [
+          {
+            t: "Australia (AEDT), Sunday 6 Dec: final Treasure Hour 3:20 to 5:20 AM. Doors 5:20 AM. Live event 6:00 AM.",
+            tag: "TIP"
+          },
+          {
+            t: "The final Treasure Hour has the best token odds of the season. Play it in a squad and open every chest.",
+            tag: "TIP"
+          },
+          {
+            t: "The token is reported to stop when the final Treasure Hour ends.",
+            tag: "REPORTED"
+          },
+          {
+            t: "Some sites said the final session starts at 11 AM Eastern. Epic's in-game news says 11:20 AM.",
+            tag: "REPORTED"
+          },
+          {
+            t: "After the event, LOOT odds use the new season's stats. Do not read them as Treasure Hunters odds.",
+            tag: "TIP"
+          }
+        ]
+      },
       {
         id: "plan",
         label: "Game Plan",
@@ -894,6 +1035,10 @@ body.nofx .glow { text-shadow: none; }
             tag: "REPORTED"
           },
           {
+            t: "Golden Week: more Sprite chests, and 2x Sprite XP and Sprite Dust all week.",
+            tag: "REPORTED"
+          },
+          {
             t: "No Sprite changes treasure odds. Sprites only get you to more chests.",
             tag: "TIP"
           }
@@ -905,7 +1050,11 @@ body.nofx .glow { text-shadow: none; }
         schedule: true,
         lines: [
           {
-            t: "Saturdays in the US: 2 to 4 PM and 9 to 11 PM Eastern. In Australia that is Sunday morning and Sunday afternoon.",
+            t: "Saturdays in the US until 28 Nov: 2 to 4 PM and 9 to 11 PM Eastern. In Australia that is Sunday morning and Sunday afternoon.",
+            tag: "EPIC"
+          },
+          {
+            t: "Final session: Saturday 5 Dec, 11:20 AM to 1:20 PM Eastern. Token 10x, gold outfits 20x (10x with the Golden Week 2x), gold vehicles 10x.",
             tag: "EPIC"
           },
           {
@@ -915,6 +1064,10 @@ body.nofx .glow { text-shadow: none; }
           {
             t: "7 Nov boosts: token 1.5x in session 1 and 2x in session 2.",
             tag: "EPIC"
+          },
+          {
+            t: "28 Nov boosts: token 1.5x, gold outfits 15x (7.5x with the Golden Week 2x), vehicles 10x.",
+            tag: "REPORTED"
           },
           {
             t: "Boosts change each week. Read Epic's notice before you play.",
@@ -955,7 +1108,7 @@ body.nofx .glow { text-shadow: none; }
             tag: "REPORTED"
           },
           {
-            t: "The season ends on 5 Dec 2026.",
+            t: "The season ends on 5 Dec 2026 with the Out of Time live event.",
             tag: "EPIC"
           }
         ]
@@ -1037,6 +1190,22 @@ body.nofx .glow { text-shadow: none; }
           {
             title: "Fortnite Wiki: Rarest Item Shop Cosmetics",
             url: "https://fortnite.fandom.com/wiki/Rarest_Item_Shop_Cosmetics"
+          },
+          {
+            title: "Beebom: Out of Time live event times",
+            url: "https://beebom.com/how-to-watch-fortnite-out-of-time-live-event/"
+          },
+          {
+            title: "FN Token Odds: Treasure Hours, final session boosts",
+            url: "https://fntokenodds.com/fortnite-treasure-hours"
+          },
+          {
+            title: "Timesaver: Golden Week odds",
+            url: "https://timesaver.gg/blog/fortnite-golden-week"
+          },
+          {
+            title: "Vice: Fortnite Infinite Season 1",
+            url: "https://www.vice.com/en/article/fortnite-infinite-season-1-new-map/"
           }
         ]
       }
@@ -1376,7 +1545,8 @@ body.nofx .glow { text-shadow: none; }
     acct: ls("acct", "epic"),
     window: "season",
     chest: { method: ls("chestMethod", "minutes"), rate: +ls("chestRate", treasure_hunters_2026_default.chestsPerMinute ?? 2) },
-    plan: { minutes: 60, matches: 0, thMinutes: 0, session: -1 },
+    plan: { minutes: 60, matches: 0, thMinutes: 0, session: "" },
+    // session = start time of the picked Treasure Hour, '' = off
     rare: { view: "today", cat: 0 },
     // cat 0 = TOP 12, then the categories
     squad: { names: cleanSquadNames((() => {
@@ -1805,8 +1975,10 @@ body.nofx .glow { text-shadow: none; }
       if (!r || S.busy.career) return out;
       if (r.error) return out + `<div class="msg alert">ERROR: ${esc(r.error)}</div>`;
       const wk = r.week;
-      out += `<div class="h"><span>${esc(treasure_hunters_2026_default.name)} \xB7 WEEK ${wk.weekNumber}${wk.ended ? " \xB7 ENDED" : ""}</span><span class="s">ENDS ${dmy(treasure_hunters_2026_default.end)}</span></div>`;
+      out += `<div class="h"><span>${esc(treasure_hunters_2026_default.name)} \xB7 WEEK ${wk.weekNumber}${wk.ended ? " \xB7 ENDED" : ""}</span><span class="s">${wk.ended ? "ENDED" : "ENDS"} ${dmy(treasure_hunters_2026_default.endsAt ?? treasure_hunters_2026_default.end)}${treasure_hunters_2026_default.endsAt ? ` ${t12(treasure_hunters_2026_default.endsAt)}` : ""}</span></div>`;
+      out += endedNote(wk);
       out += `<p class="p">Chests: <b>${n(r.seasonChests)}</b> this season, <b>${n(r.weekChests)}</b> this week. Method: ${methodLabel()}.</p>`;
+      out += boostNote();
       const rows = r.rewards.map((w) => ({ l: w.name, r: pct(w.chance), s: w.scope === "week" ? "WEEK" : "" }));
       out += listView("odds", rows, (i) => {
         const w = r.rewards[i];
@@ -1816,6 +1988,7 @@ body.nofx .glow { text-shadow: none; }
         <div class="barrow" style="margin:0.4rem 0 0.7rem">${bar(w.chance)}</div>
         <div class="cards">
           <div class="card"><span class="k">ODDS</span><span>1 IN ${n(w.odds)}</span></div>
+          ${boostMultiplier(treasure_hunters_2026_default, w.id) > 1 ? `<div class="card hi"><span class="k">NOW (${esc(activeBoosts(treasure_hunters_2026_default).map((b) => b.name.toUpperCase()).join(", "))})</span><span>1 IN ${n(Math.round(w.odds / boostMultiplier(treasure_hunters_2026_default, w.id)))}</span></div>` : ""}
           <div class="card"><span class="k">COUNTS</span><span>${w.scope === "week" ? "THIS WEEK" : "WHOLE SEASON"}</span></div>
           <div class="card"><span class="k">CHESTS</span><span>${n(w.chests)}</span></div>
           <div class="card hi"><span class="k">NO DROP</span><span>${pct(w.noChance)}</span></div>
@@ -1832,15 +2005,20 @@ body.nofx .glow { text-shadow: none; }
       const r = report();
       if (!r || S.busy.career) return out;
       if (r.error) return out + `<div class="msg alert">ERROR: ${esc(r.error)}</div>`;
+      if (r.week.ended) return out + endedNote(r.week);
       const rows = r.rewards.map((w) => ({ l: w.name, r: pct(w.chance) }));
+      const open = treasureHourSessions(treasure_hunters_2026_default).filter((x) => x.state !== "past");
+      if (S.plan.session && !open.some((x) => x.start === S.plan.session)) S.plan.session = "";
       out += `<p class="p">Pick a reward. Enter how much more you will play. The result updates as you type.</p>`;
+      out += boostNote();
       out += listView("plan", rows, () => `
       <div class="field"><label for="pMin">EXTRA TIME ALIVE (MIN)</label><input type="number" id="pMin" min="0" step="10" value="${S.plan.minutes}"></div>
       <div class="field"><label for="pMatch">EXTRA MATCHES</label><input type="number" id="pMatch" min="0" step="1" value="${S.plan.matches}">
         <span class="hint">One match = ${n(r.chestsPerMatch, 1)} chests at your average.</span></div>
       <div class="field"><label for="pTh">TREASURE HOUR TIME ALIVE (MIN)</label><input type="number" id="pTh" min="0" step="10" value="${S.plan.thMinutes}"></div>
       <div class="field"><label>TREASURE HOUR SESSION</label><span class="seg" role="group" aria-label="Treasure Hour session">
-        ${[-1, 0, 1].map((v) => `<button data-session="${v}" class="${S.plan.session === v ? "on" : ""}">${v < 0 ? "OFF" : `S${v + 1}`}</button>`).join("")}</span></div>
+        <button data-session="" class="${S.plan.session ? "" : "on"}">OFF</button>${open.map((x) => `<button data-session="${esc(x.start)}" class="${S.plan.session === x.start ? "on" : ""}">${dmy(x.start).toUpperCase()}${x.name ? ` ${esc(x.name.toUpperCase())}` : ""}</button>`).join("")}</span>
+        ${open.length ? `<span class="hint">Boosts come from Epic's notice for that session.</span>` : '<span class="hint">No Treasure Hours left.</span>'}</div>
       <div id="planOut">${planOut(r)}</div>`);
       return out;
     },
@@ -1879,10 +2057,11 @@ body.nofx .glow { text-shadow: none; }
     "loot/GUIDE"() {
       const secs = guide_treasure_hunters_2026_default.sections;
       let out = `<div class="h"><span>${esc(treasure_hunters_2026_default.name)} \xB7 FIELD GUIDE</span><span class="s">CHECKED ${dmy(guide_treasure_hunters_2026_default.checked)}</span></div>`;
-      out += listView("guide", secs.map((s) => ({ l: s.label, r: s.schedule ? nextHourBadge() : "" })), (i) => {
+      out += listView("guide", secs.map((s) => ({ l: s.label, r: s.schedule ? nextHourBadge() : s.timeline ? nextTimelineBadge(s.timeline) : "" })), (i) => {
         const s = secs[i];
-        let d = `<div class="h"><span>${esc(s.label.toUpperCase())}</span>${s.schedule ? '<span class="s">YOUR LOCAL TIME</span>' : ""}</div>`;
+        let d = `<div class="h"><span>${esc(s.label.toUpperCase())}</span>${s.schedule || s.timeline ? '<span class="s">YOUR LOCAL TIME</span>' : ""}</div>`;
         if (s.schedule) d += scheduleHtml();
+        if (s.timeline) d += timelineHtml(s.timeline);
         if (s.lines) {
           d += `<ul class="gsec">${s.lines.map((ln) => `<li class="gline"><span>${esc(ln.t)}</span><span class="gtag${ln.tag === "MYTH" || ln.tag === "RUMOUR" ? " gtag-doubt" : ""}" title="${esc(guide_treasure_hunters_2026_default.tags[ln.tag] ?? "")}">${esc(ln.tag)}</span></li>`).join("")}</ul>`;
         }
@@ -2046,9 +2225,34 @@ body.nofx .glow { text-shadow: none; }
       const state = s.state === "live" ? `LIVE \xB7 ENDS IN ${dhm(s.endsInMs)}` : s.state === "next" ? `NEXT \xB7 IN ${dhm(s.startsInMs)}` : "";
       return `<li class="sched${s.state === "live" ? " sched-live" : ""}${s.state === "next" ? " sched-next" : ""}">
       <span>${when}${s.name ? ` \xB7 ${esc(s.name.toUpperCase())}` : ""}${state ? `<br><b>${state}</b>` : ""}</span>
-      <span class="r">${s.status === "official" ? "OFFICIAL" : "EXPECTED"}${mult ? ` \xB7 TOKEN \xD7${mult}` : ""}</span></li>`;
+      <span class="r">${esc((s.status ?? "expected").toUpperCase())}${mult ? ` \xB7 TOKEN \xD7${mult}` : ""}</span></li>`;
     }).join("");
-    return `<ul class="gsec">${rows}</ul><p class="p">EXPECTED = Saturday pattern, not yet confirmed by Epic.${pastCount ? ` ${pastCount} past sessions hidden.` : ""}</p>`;
+    return `<ul class="gsec">${rows}</ul><p class="p">OFFICIAL = Epic notice. REPORTED = trusted sites. EXPECTED = pattern only.${pastCount ? ` ${pastCount} past sessions hidden.` : ""}</p>`;
+  }
+  function timelineHtml(items) {
+    const all = timedStates(items, /* @__PURE__ */ new Date());
+    const rows = all.map((x) => {
+      const when = `${dmy(x.start)} ${t12(x.start)}${x.end ? `\u2013${dmy(x.end) === dmy(x.start) ? "" : `${dmy(x.end)} `}${t12(x.end)}` : ""}`;
+      const state = x.state === "live" ? x.end ? `ON NOW \xB7 ENDS IN ${dhm(x.endsInMs)}` : "NOW" : x.state === "next" ? `NEXT \xB7 IN ${dhm(x.startsInMs)}` : x.state === "past" ? "DONE" : `IN ${dhm(x.startsInMs)}`;
+      const cls = x.state === "live" ? " sched-live" : x.state === "next" ? " sched-next" : x.state === "past" ? " sched-past" : "";
+      return `<li class="sched${cls}"><span>${esc(x.t)}<br><span class="s">${when}</span>${x.state !== "past" ? `<br><b>${state}</b>` : ""}</span>
+      <span class="gtag${x.tag === "RUMOUR" ? " gtag-doubt" : ""}" title="${esc(guide_treasure_hunters_2026_default.tags[x.tag] ?? "")}">${x.state === "past" ? "DONE" : esc(x.tag)}</span></li>`;
+    }).join("");
+    return `<ul class="gsec">${rows}</ul>`;
+  }
+  function nextTimelineBadge(items) {
+    const x = timedStates(items, /* @__PURE__ */ new Date()).find((y) => y.state === "live" || y.state === "next");
+    if (!x) return "DONE";
+    return x.state === "live" ? "ON NOW" : `IN ${dhm(x.startsInMs)}`;
+  }
+  function endedNote(wk) {
+    if (!wk.ended) return "";
+    return `<div class="msg alert" role="status">${esc(treasure_hunters_2026_default.name.toUpperCase())} HAS ENDED. SEASON STATS NOW COUNT THE NEW SEASON, SO THESE ODDS DO NOT APPLY.</div>`;
+  }
+  function boostNote() {
+    const b = activeBoosts(treasure_hunters_2026_default);
+    if (!b.length) return "";
+    return b.map((x) => `<p class="p"><b>${esc(x.name.toUpperCase())}</b> is on until ${dmy(x.end)} ${t12(x.end)}. ${esc(x.note ?? "")}</p>`).join("");
   }
   function overlayUrl() {
     const base = S.resolved === "worker" ? S.worker || location.origin : S.worker;
@@ -2108,10 +2312,10 @@ body.nofx .glow { text-shadow: none; }
       plannedMinutes: S.plan.minutes,
       plannedMatches: S.plan.matches,
       treasureHourMinutes: S.plan.thMinutes,
-      treasureHour: S.plan.session < 0 ? null : S.plan.session
+      session: treasure_hunters_2026_default.treasureHours.find((x) => x.start === S.plan.session) ?? null
     });
     const before = rows[i].chance;
-    return `<div class="h"><span>${esc(reward.name)}</span><span class="s">${p.treasureHourMultiplier > 1 ? `TREASURE HOUR \xD7${p.treasureHourMultiplier}` : "NORMAL ODDS"}</span></div>
+    return `<div class="h"><span>${esc(reward.name)}</span><span class="s">${[p.boostMultiplier > 1 ? `NOW \xD7${p.boostMultiplier}` : "", p.treasureHourChests && p.treasureHourMultiplier > 1 ? `TREASURE HOUR \xD7${p.treasureHourMultiplier}` : ""].filter(Boolean).join(" \xB7 ") || "NORMAL ODDS"}</span></div>
     <div class="big">${pct(p.projectedChance)}</div>
     <p class="p">Now ${pct(before)}. Gain <b>+${pct(p.gain)}</b> from ${n(p.plannedChests + p.treasureHourChests)} more chests (${n(p.projectedTotal)} total).</p>
     ${chanceChart(r, reward, p.currentChests, p.plannedChests + p.treasureHourChests)}`;
@@ -2292,7 +2496,7 @@ body.nofx .glow { text-shadow: none; }
       return render();
     }
     if (d.session != null) {
-      S.plan.session = +d.session;
+      S.plan.session = d.session;
       return render();
     }
     if (d.method) {

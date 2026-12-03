@@ -11,7 +11,7 @@ import { createFortniteApiCom } from '../src/sources/fortniteApiCom.js';
 import { createEpicStatus } from '../src/sources/epicStatus.js';
 import { fromFortniteApiCom, finishBlock } from '../src/normalize.js';
 import { rankSquad, cleanSquadNames, SQUAD_METRICS, SQUAD_MAX } from '../src/squad.js';
-import { treasureReport, planTreasure, eventWeek, treasureHourSessions } from '../src/treasure.js';
+import { treasureReport, planTreasure, eventWeek, treasureHourSessions, timedStates, activeBoosts, boostMultiplier } from '../src/treasure.js';
 import { chanceAtLeastOneMixed, pct } from '../src/odds.js';
 import { normalizeShop, normalizeNews, normalizeMap } from '../src/content.js';
 import { createCache } from '../src/cache.js';
@@ -51,7 +51,7 @@ const S = {
   acct: ls('acct', 'epic'),
   window: 'season',
   chest: { method: ls('chestMethod', 'minutes'), rate: +ls('chestRate', event.chestsPerMinute ?? 2) },
-  plan: { minutes: 60, matches: 0, thMinutes: 0, session: -1 },
+  plan: { minutes: 60, matches: 0, thMinutes: 0, session: '' }, // session = start time of the picked Treasure Hour, '' = off
   rare: { view: 'today', cat: 0 }, // cat 0 = TOP 12, then the categories
   squad: { names: cleanSquadNames((() => { try { return JSON.parse(ls('squad', '[]')); } catch { return []; } })()), metric: ls('squadMetric', 'wins'), data: {}, busy: false },
   data: { career: null, shop: null, news: null, map: null, status: null, rarest: null },
@@ -419,8 +419,10 @@ const views = {
     if (!r || S.busy.career) return out;
     if (r.error) return out + `<div class="msg alert">ERROR: ${esc(r.error)}</div>`;
     const wk = r.week;
-    out += `<div class="h"><span>${esc(event.name)} · WEEK ${wk.weekNumber}${wk.ended ? ' · ENDED' : ''}</span><span class="s">ENDS ${dmy(event.end)}</span></div>`;
+    out += `<div class="h"><span>${esc(event.name)} · WEEK ${wk.weekNumber}${wk.ended ? ' · ENDED' : ''}</span><span class="s">${wk.ended ? 'ENDED' : 'ENDS'} ${dmy(event.endsAt ?? event.end)}${event.endsAt ? ` ${t12(event.endsAt)}` : ''}</span></div>`;
+    out += endedNote(wk);
     out += `<p class="p">Chests: <b>${n(r.seasonChests)}</b> this season, <b>${n(r.weekChests)}</b> this week. Method: ${methodLabel()}.</p>`;
+    out += boostNote();
     const rows = r.rewards.map((w) => ({ l: w.name, r: pct(w.chance), s: w.scope === 'week' ? 'WEEK' : '' }));
     out += listView('odds', rows, (i) => {
       const w = r.rewards[i];
@@ -430,6 +432,7 @@ const views = {
         <div class="barrow" style="margin:0.4rem 0 0.7rem">${bar(w.chance)}</div>
         <div class="cards">
           <div class="card"><span class="k">ODDS</span><span>1 IN ${n(w.odds)}</span></div>
+          ${boostMultiplier(event, w.id) > 1 ? `<div class="card hi"><span class="k">NOW (${esc(activeBoosts(event).map((b) => b.name.toUpperCase()).join(', '))})</span><span>1 IN ${n(Math.round(w.odds / boostMultiplier(event, w.id)))}</span></div>` : ''}
           <div class="card"><span class="k">COUNTS</span><span>${w.scope === 'week' ? 'THIS WEEK' : 'WHOLE SEASON'}</span></div>
           <div class="card"><span class="k">CHESTS</span><span>${n(w.chests)}</span></div>
           <div class="card hi"><span class="k">NO DROP</span><span>${pct(w.noChance)}</span></div>
@@ -447,15 +450,20 @@ const views = {
     const r = report();
     if (!r || S.busy.career) return out;
     if (r.error) return out + `<div class="msg alert">ERROR: ${esc(r.error)}</div>`;
+    if (r.week.ended) return out + endedNote(r.week);
     const rows = r.rewards.map((w) => ({ l: w.name, r: pct(w.chance) }));
+    const open = treasureHourSessions(event).filter((x) => x.state !== 'past');
+    if (S.plan.session && !open.some((x) => x.start === S.plan.session)) S.plan.session = '';
     out += `<p class="p">Pick a reward. Enter how much more you will play. The result updates as you type.</p>`;
+    out += boostNote();
     out += listView('plan', rows, () => `
       <div class="field"><label for="pMin">EXTRA TIME ALIVE (MIN)</label><input type="number" id="pMin" min="0" step="10" value="${S.plan.minutes}"></div>
       <div class="field"><label for="pMatch">EXTRA MATCHES</label><input type="number" id="pMatch" min="0" step="1" value="${S.plan.matches}">
         <span class="hint">One match = ${n(r.chestsPerMatch, 1)} chests at your average.</span></div>
       <div class="field"><label for="pTh">TREASURE HOUR TIME ALIVE (MIN)</label><input type="number" id="pTh" min="0" step="10" value="${S.plan.thMinutes}"></div>
       <div class="field"><label>TREASURE HOUR SESSION</label><span class="seg" role="group" aria-label="Treasure Hour session">
-        ${[-1, 0, 1].map((v) => `<button data-session="${v}" class="${S.plan.session === v ? 'on' : ''}">${v < 0 ? 'OFF' : `S${v + 1}`}</button>`).join('')}</span></div>
+        <button data-session="" class="${S.plan.session ? '' : 'on'}">OFF</button>${open.map((x) => `<button data-session="${esc(x.start)}" class="${S.plan.session === x.start ? 'on' : ''}">${dmy(x.start).toUpperCase()}${x.name ? ` ${esc(x.name.toUpperCase())}` : ''}</button>`).join('')}</span>
+        ${open.length ? '<span class="hint">Boosts come from Epic\'s notice for that session.</span>' : '<span class="hint">No Treasure Hours left.</span>'}</div>
       <div id="planOut">${planOut(r)}</div>`);
     return out;
   },
@@ -488,10 +496,11 @@ const views = {
   'loot/GUIDE'() {
     const secs = guide.sections;
     let out = `<div class="h"><span>${esc(event.name)} · FIELD GUIDE</span><span class="s">CHECKED ${dmy(guide.checked)}</span></div>`;
-    out += listView('guide', secs.map((s) => ({ l: s.label, r: s.schedule ? nextHourBadge() : '' })), (i) => {
+    out += listView('guide', secs.map((s) => ({ l: s.label, r: s.schedule ? nextHourBadge() : s.timeline ? nextTimelineBadge(s.timeline) : '' })), (i) => {
       const s = secs[i];
-      let d = `<div class="h"><span>${esc(s.label.toUpperCase())}</span>${s.schedule ? '<span class="s">YOUR LOCAL TIME</span>' : ''}</div>`;
+      let d = `<div class="h"><span>${esc(s.label.toUpperCase())}</span>${s.schedule || s.timeline ? '<span class="s">YOUR LOCAL TIME</span>' : ''}</div>`;
       if (s.schedule) d += scheduleHtml();
+      if (s.timeline) d += timelineHtml(s.timeline);
       if (s.lines) {
         d += `<ul class="gsec">${s.lines.map((ln) => `<li class="gline"><span>${esc(ln.t)}</span><span class="gtag${ln.tag === 'MYTH' || ln.tag === 'RUMOUR' ? ' gtag-doubt' : ''}" title="${esc(guide.tags[ln.tag] ?? '')}">${esc(ln.tag)}</span></li>`).join('')}</ul>`;
       }
@@ -654,9 +663,40 @@ function scheduleHtml() {
     const state = s.state === 'live' ? `LIVE · ENDS IN ${dhm(s.endsInMs)}` : s.state === 'next' ? `NEXT · IN ${dhm(s.startsInMs)}` : '';
     return `<li class="sched${s.state === 'live' ? ' sched-live' : ''}${s.state === 'next' ? ' sched-next' : ''}">
       <span>${when}${s.name ? ` · ${esc(s.name.toUpperCase())}` : ''}${state ? `<br><b>${state}</b>` : ''}</span>
-      <span class="r">${s.status === 'official' ? 'OFFICIAL' : 'EXPECTED'}${mult ? ` · TOKEN ×${mult}` : ''}</span></li>`;
+      <span class="r">${esc((s.status ?? 'expected').toUpperCase())}${mult ? ` · TOKEN ×${mult}` : ''}</span></li>`;
   }).join('');
-  return `<ul class="gsec">${rows}</ul><p class="p">EXPECTED = Saturday pattern, not yet confirmed by Epic.${pastCount ? ` ${pastCount} past sessions hidden.` : ''}</p>`;
+  return `<ul class="gsec">${rows}</ul><p class="p">OFFICIAL = Epic notice. REPORTED = trusted sites. EXPECTED = pattern only.${pastCount ? ` ${pastCount} past sessions hidden.` : ''}</p>`;
+}
+
+// Key moments (guide section "timeline"), in the viewer's own time zone. Past items stay, dimmed.
+function timelineHtml(items) {
+  const all = timedStates(items, new Date());
+  const rows = all.map((x) => {
+    const when = `${dmy(x.start)} ${t12(x.start)}${x.end ? `–${dmy(x.end) === dmy(x.start) ? '' : `${dmy(x.end)} `}${t12(x.end)}` : ''}`;
+    const state = x.state === 'live' ? (x.end ? `ON NOW · ENDS IN ${dhm(x.endsInMs)}` : 'NOW') : x.state === 'next' ? `NEXT · IN ${dhm(x.startsInMs)}` : x.state === 'past' ? 'DONE' : `IN ${dhm(x.startsInMs)}`;
+    const cls = x.state === 'live' ? ' sched-live' : x.state === 'next' ? ' sched-next' : x.state === 'past' ? ' sched-past' : '';
+    return `<li class="sched${cls}"><span>${esc(x.t)}<br><span class="s">${when}</span>${x.state !== 'past' ? `<br><b>${state}</b>` : ''}</span>
+      <span class="gtag${x.tag === 'RUMOUR' ? ' gtag-doubt' : ''}" title="${esc(guide.tags[x.tag] ?? '')}">${x.state === 'past' ? 'DONE' : esc(x.tag)}</span></li>`;
+  }).join('');
+  return `<ul class="gsec">${rows}</ul>`;
+}
+function nextTimelineBadge(items) {
+  const x = timedStates(items, new Date()).find((y) => y.state === 'live' || y.state === 'next');
+  if (!x) return 'DONE';
+  return x.state === 'live' ? 'ON NOW' : `IN ${dhm(x.startsInMs)}`;
+}
+
+// Shown when the event is over: season stats now belong to the next season.
+function endedNote(wk) {
+  if (!wk.ended) return '';
+  return `<div class="msg alert" role="status">${esc(event.name.toUpperCase())} HAS ENDED. SEASON STATS NOW COUNT THE NEW SEASON, SO THESE ODDS DO NOT APPLY.</div>`;
+}
+
+// Live boost periods (for example Golden Week).
+function boostNote() {
+  const b = activeBoosts(event);
+  if (!b.length) return '';
+  return b.map((x) => `<p class="p"><b>${esc(x.name.toUpperCase())}</b> is on until ${dmy(x.end)} ${t12(x.end)}. ${esc(x.note ?? '')}</p>`).join('');
 }
 
 // Link for the OBS overlay, built from the scanned player and the current theme.
@@ -718,10 +758,10 @@ function planOut(r) {
   const p = planTreasure({
     event, report: r, rewardId: reward.id,
     plannedMinutes: S.plan.minutes, plannedMatches: S.plan.matches,
-    treasureHourMinutes: S.plan.thMinutes, treasureHour: S.plan.session < 0 ? null : S.plan.session,
+    treasureHourMinutes: S.plan.thMinutes, session: event.treasureHours.find((x) => x.start === S.plan.session) ?? null,
   });
   const before = rows[i].chance;
-  return `<div class="h"><span>${esc(reward.name)}</span><span class="s">${p.treasureHourMultiplier > 1 ? `TREASURE HOUR ×${p.treasureHourMultiplier}` : 'NORMAL ODDS'}</span></div>
+  return `<div class="h"><span>${esc(reward.name)}</span><span class="s">${[p.boostMultiplier > 1 ? `NOW ×${p.boostMultiplier}` : '', p.treasureHourChests && p.treasureHourMultiplier > 1 ? `TREASURE HOUR ×${p.treasureHourMultiplier}` : ''].filter(Boolean).join(' · ') || 'NORMAL ODDS'}</span></div>
     <div class="big">${pct(p.projectedChance)}</div>
     <p class="p">Now ${pct(before)}. Gain <b>+${pct(p.gain)}</b> from ${n(p.plannedChests + p.treasureHourChests)} more chests (${n(p.projectedTotal)} total).</p>
     ${chanceChart(r, reward, p.currentChests, p.plannedChests + p.treasureHourChests)}`;
@@ -830,7 +870,7 @@ document.addEventListener('click', (e) => {
   if (d.list != null) { S.cur[d.list] = +d.i; click(); return render(); }
   if (d.acct) { e.preventDefault(); S.acct = d.acct; lsSet('acct', d.acct); return render(); }
   if (d.window) { S.window = d.window; return render(); }
-  if (d.session != null) { S.plan.session = +d.session; return render(); }
+  if (d.session != null) { S.plan.session = d.session; return render(); }
   if (d.method) { S.chest.method = d.method; lsSet('chestMethod', d.method); return render(); }
   if (d.rareview) { S.rare.view = d.rareview; click(); return render(); }
   if (d.sqmetric) { S.squad.metric = d.sqmetric; lsSet('squadMetric', d.sqmetric); click(); return render(); }

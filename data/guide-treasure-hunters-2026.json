@@ -1,6 +1,6 @@
 {
   "event": "treasure-hunters-2026",
-  "checked": "2026-11-18",
+  "checked": "2026-12-03",
   "tags": {
     "EPIC": "Said by Epic",
     "REPORTED": "Reported by trusted Fortnite sites",
@@ -9,6 +9,73 @@
     "RUMOUR": "Not confirmed"
   },
   "sections": [
+    {
+      "id": "finale",
+      "label": "Last Days",
+      "timeline": [
+        {
+          "t": "Golden Week: gold outfits 2x. A chest holds a treasure 1 in 21 (was 1 in 62).",
+          "start": "2026-11-28T14:00:00Z",
+          "end": "2026-12-05T18:20:00Z",
+          "tag": "EPIC"
+        },
+        {
+          "t": "Golden Community Day: log in for the free Golden Community 'Brella.",
+          "start": "2026-12-05T14:00:00Z",
+          "end": "2026-12-05T19:00:00Z",
+          "tag": "EPIC"
+        },
+        {
+          "t": "Twitch Drop: watch a Fortnite stream for the free Golden Jonesy Outfit.",
+          "start": "2026-12-05T14:00:00Z",
+          "end": "2026-12-07T14:00:00Z",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Final Treasure Hour: token 10x, gold outfits 20x, gold vehicles 10x. One session only.",
+          "start": "2026-12-05T16:20:00Z",
+          "end": "2026-12-05T18:20:00Z",
+          "tag": "EPIC"
+        },
+        {
+          "t": "Out of Time doors open. Join early, before the event fills.",
+          "start": "2026-12-05T18:20:00Z",
+          "tag": "EPIC"
+        },
+        {
+          "t": "Out of Time live event. Chapter 7 ends. Captain X is revealed.",
+          "start": "2026-12-05T19:00:00Z",
+          "tag": "EPIC"
+        },
+        {
+          "t": "Fortnite Infinite Season 1 starts after the event (time not given). New map, new Battle Pass, Fortnite Crew changes.",
+          "start": "2026-12-05T19:30:00Z",
+          "tag": "EPIC"
+        }
+      ],
+      "lines": [
+        {
+          "t": "Australia (AEDT), Sunday 6 Dec: final Treasure Hour 3:20 to 5:20 AM. Doors 5:20 AM. Live event 6:00 AM.",
+          "tag": "TIP"
+        },
+        {
+          "t": "The final Treasure Hour has the best token odds of the season. Play it in a squad and open every chest.",
+          "tag": "TIP"
+        },
+        {
+          "t": "The token is reported to stop when the final Treasure Hour ends.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Some sites said the final session starts at 11 AM Eastern. Epic's in-game news says 11:20 AM.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "After the event, LOOT odds use the new season's stats. Do not read them as Treasure Hunters odds.",
+          "tag": "TIP"
+        }
+      ]
+    },
     {
       "id": "plan",
       "label": "Game Plan",
@@ -132,6 +199,10 @@
           "tag": "REPORTED"
         },
         {
+          "t": "Golden Week: more Sprite chests, and 2x Sprite XP and Sprite Dust all week.",
+          "tag": "REPORTED"
+        },
+        {
           "t": "No Sprite changes treasure odds. Sprites only get you to more chests.",
           "tag": "TIP"
         }
@@ -143,7 +214,11 @@
       "schedule": true,
       "lines": [
         {
-          "t": "Saturdays in the US: 2 to 4 PM and 9 to 11 PM Eastern. In Australia that is Sunday morning and Sunday afternoon.",
+          "t": "Saturdays in the US until 28 Nov: 2 to 4 PM and 9 to 11 PM Eastern. In Australia that is Sunday morning and Sunday afternoon.",
+          "tag": "EPIC"
+        },
+        {
+          "t": "Final session: Saturday 5 Dec, 11:20 AM to 1:20 PM Eastern. Token 10x, gold outfits 20x (10x with the Golden Week 2x), gold vehicles 10x.",
           "tag": "EPIC"
         },
         {
@@ -153,6 +228,10 @@
         {
           "t": "7 Nov boosts: token 1.5x in session 1 and 2x in session 2.",
           "tag": "EPIC"
+        },
+        {
+          "t": "28 Nov boosts: token 1.5x, gold outfits 15x (7.5x with the Golden Week 2x), vehicles 10x.",
+          "tag": "REPORTED"
         },
         {
           "t": "Boosts change each week. Read Epic's notice before you play.",
@@ -193,7 +272,7 @@
           "tag": "REPORTED"
         },
         {
-          "t": "The season ends on 5 Dec 2026.",
+          "t": "The season ends on 5 Dec 2026 with the Out of Time live event.",
           "tag": "EPIC"
         }
       ]
@@ -275,6 +354,22 @@
         {
           "title": "Fortnite Wiki: Rarest Item Shop Cosmetics",
           "url": "https://fortnite.fandom.com/wiki/Rarest_Item_Shop_Cosmetics"
+        },
+        {
+          "title": "Beebom: Out of Time live event times",
+          "url": "https://beebom.com/how-to-watch-fortnite-out-of-time-live-event/"
+        },
+        {
+          "title": "FN Token Odds: Treasure Hours, final session boosts",
+          "url": "https://fntokenodds.com/fortnite-treasure-hours"
+        },
+        {
+          "title": "Timesaver: Golden Week odds",
+          "url": "https://timesaver.gg/blog/fortnite-golden-week"
+        },
+        {
+          "title": "Vice: Fortnite Infinite Season 1",
+          "url": "https://www.vice.com/en/article/fortnite-infinite-season-1-new-map/"
         }
       ]
     }

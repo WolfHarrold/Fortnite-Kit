@@ -35,6 +35,13 @@ const PLAYER_ROUTES = new Set(['stats', 'career', 'treasure', 'plan']); // these
 const DEFAULT_LIMIT = 30; // player lookups per IP per 5 minutes
 let limiter = null;
 
+// ?session= is an index into treasureEvent.treasureHours. Anything else is ignored.
+function sessionIndex(v) {
+  if (v == null || !/^\d{1,2}$/.test(v)) return null;
+  const i = Number(v);
+  return i < (treasureEvent.treasureHours?.length ?? 0) ? i : null;
+}
+
 function kvStore(kv) {
   return { get: (k) => kv.get(k), set: (k, v) => kv.put(k, v, { expirationTtl: 3600 }) };
 }
@@ -139,6 +146,7 @@ export async function handle(request, env = {}, { fetch: f, rateLimiter } = {}) 
           treasureHourMatches: +(q.get('thMatches') ?? 0),
           treasureHourMinutes: +(q.get('thMinutes') ?? 0),
           treasureHour: q.has('th') ? +q.get('th') : null,
+          session: sessionIndex(q.get('session')),
         });
         return json({ player: t.player, ...plan }, 200, cors);
       }
