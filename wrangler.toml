@@ -1,6 +1,8 @@
 name = "fortnite-kit"
 main = "worker/worker.js"
 compatibility_date = "2026-11-01"
+# Keep the public address fortnite-kit.<account>.workers.dev on at every deploy.
+workers_dev = true
 
 # No CORS by default: the Loot Terminal page is served by this Worker (same origin).
 # To let a second site call the API, uncomment:
