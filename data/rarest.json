@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T02:31:41.258Z",
+ "generatedAt": "2026-12-05T22:43:40.885Z",
  "shopDate": "2026-12-05",
  "source": "fortnite-api.com /v2/cosmetics shopHistory",
  "minDaysAway": 500,
@@ -6641,6 +6641,48 @@
    "lastSeenBefore": "2026-11-02",
    "daysAway": 33,
    "stints": 18,
+   "rare": false
+  },
+  {
+   "id": "sid_placeholder_979",
+   "name": "Princess",
+   "type": "Jam Track",
+   "category": "Jam Tracks",
+   "rarity": null,
+   "series": null,
+   "image": "https://cdn.fortnite-api.com/tracks/eeb30ba3cfb8c124.jpg",
+   "isNew": true,
+   "lastSeenBefore": null,
+   "daysAway": null,
+   "stints": 1,
+   "rare": false
+  },
+  {
+   "id": "sid_placeholder_977",
+   "name": "Whisper My Name",
+   "type": "Jam Track",
+   "category": "Jam Tracks",
+   "rarity": null,
+   "series": null,
+   "image": "https://cdn.fortnite-api.com/tracks/8f9e3fefc8b67c84.jpg",
+   "isNew": true,
+   "lastSeenBefore": null,
+   "daysAway": null,
+   "stints": 1,
+   "rare": false
+  },
+  {
+   "id": "sid_placeholder_978",
+   "name": "NOKIA",
+   "type": "Jam Track",
+   "category": "Jam Tracks",
+   "rarity": null,
+   "series": null,
+   "image": "https://cdn.fortnite-api.com/tracks/cf6366cbbaf9dd77.jpg",
+   "isNew": true,
+   "lastSeenBefore": null,
+   "daysAway": null,
+   "stints": 1,
    "rare": false
   }
  ]
