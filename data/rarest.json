@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-09T11:41:34.575Z",
- "shopDate": "2026-12-09",
+ "generatedAt": "2026-12-10T03:19:54.210Z",
+ "shopDate": "2026-12-10",
  "source": "fortnite-api.com /v2/cosmetics shopHistory",
  "minDaysAway": 500,
  "top12": [
@@ -17,7 +17,7 @@
    "lastSeen": "2018-01-02",
    "daysInShop": 1,
    "stints": 1,
-   "daysAway": 3263
+   "daysAway": 3264
   },
   {
    "id": "CID_051_Athena_Commando_M_HolidayElf",
@@ -32,7 +32,7 @@
    "lastSeen": "2018-01-31",
    "daysInShop": 11,
    "stints": 2,
-   "daysAway": 3234
+   "daysAway": 3235
   },
   {
    "id": "BID_027_Scavenger",
@@ -47,7 +47,7 @@
    "lastSeen": "2018-04-19",
    "daysInShop": 7,
    "stints": 1,
-   "daysAway": 3156
+   "daysAway": 3157
   },
   {
    "id": "CID_090_Athena_Commando_M_Tactical",
@@ -62,7 +62,7 @@
    "lastSeen": "2018-09-15",
    "daysInShop": 1,
    "stints": 1,
-   "daysAway": 3007
+   "daysAway": 3008
   },
   {
    "id": "EID_Fresh",
@@ -77,7 +77,7 @@
    "lastSeen": "2018-11-21",
    "daysInShop": 30,
    "stints": 28,
-   "daysAway": 2940
+   "daysAway": 2941
   },
   {
    "id": "EID_WIR",
@@ -92,7 +92,7 @@
    "lastSeen": "2018-11-25",
    "daysInShop": 2,
    "stints": 1,
-   "daysAway": 2936
+   "daysAway": 2937
   },
   {
    "id": "TOY_012_AmericanFootball",
@@ -107,7 +107,7 @@
    "lastSeen": "2019-02-03",
    "daysInShop": 1,
    "stints": 1,
-   "daysAway": 2866
+   "daysAway": 2867
   },
   {
    "id": "Glider_ID_122_Valentines",
@@ -122,7 +122,7 @@
    "lastSeen": "2019-02-16",
    "daysInShop": 3,
    "stints": 1,
-   "daysAway": 2853
+   "daysAway": 2854
   },
   {
    "id": "CID_259_Athena_Commando_M_StreetOps",
@@ -137,7 +137,7 @@
    "lastSeen": "2019-03-04",
    "daysInShop": 2,
    "stints": 1,
-   "daysAway": 2837
+   "daysAway": 2838
   },
   {
    "id": "BannerToken_002_Doggus",
@@ -152,7 +152,7 @@
    "lastSeen": "2019-07-20",
    "daysInShop": 3,
    "stints": 1,
-   "daysAway": 2699
+   "daysAway": 2700
   },
   {
    "id": "BannerToken_001_Cattus",
@@ -167,7 +167,7 @@
    "lastSeen": "2019-07-20",
    "daysInShop": 3,
    "stints": 1,
-   "daysAway": 2699
+   "daysAway": 2700
   },
   {
    "id": "EID_TrophyCelebration",
@@ -182,7 +182,7 @@
    "lastSeen": "2019-07-28",
    "daysInShop": 2,
    "stints": 1,
-   "daysAway": 2691
+   "daysAway": 2692
   }
  ],
  "categories": [
@@ -203,7 +203,7 @@
      "lastSeen": "2018-01-31",
      "daysInShop": 11,
      "stints": 2,
-     "daysAway": 3234
+     "daysAway": 3235
     },
     {
      "id": "CID_090_Athena_Commando_M_Tactical",
@@ -218,7 +218,7 @@
      "lastSeen": "2018-09-15",
      "daysInShop": 1,
      "stints": 1,
-     "daysAway": 3007
+     "daysAway": 3008
     },
     {
      "id": "CID_259_Athena_Commando_M_StreetOps",
@@ -233,7 +233,7 @@
      "lastSeen": "2019-03-04",
      "daysInShop": 2,
      "stints": 1,
-     "daysAway": 2837
+     "daysAway": 2838
     },
     {
      "id": "CID_478_Athena_Commando_F_WorldCup",
@@ -248,7 +248,7 @@
      "lastSeen": "2019-07-28",
      "daysInShop": 3,
      "stints": 1,
-     "daysAway": 2691
+     "daysAway": 2692
     },
     {
      "id": "CID_376_Athena_Commando_M_DarkShaman",
@@ -263,7 +263,7 @@
      "lastSeen": "2019-12-02",
      "daysInShop": 4,
      "stints": 3,
-     "daysAway": 2564
+     "daysAway": 2565
     },
     {
      "id": "CID_210_Athena_Commando_F_FootballGirlA",
@@ -278,7 +278,7 @@
      "lastSeen": "2020-02-03",
      "daysInShop": 13,
      "stints": 4,
-     "daysAway": 2501
+     "daysAway": 2502
     },
     {
      "id": "CID_207_Athena_Commando_M_FootballDudeA",
@@ -293,7 +293,7 @@
      "lastSeen": "2020-02-03",
      "daysInShop": 13,
      "stints": 4,
-     "daysAway": 2501
+     "daysAway": 2502
     },
     {
      "id": "CID_208_Athena_Commando_M_FootballDudeB",
@@ -308,7 +308,7 @@
      "lastSeen": "2020-02-03",
      "daysInShop": 13,
      "stints": 4,
-     "daysAway": 2501
+     "daysAway": 2502
     },
     {
      "id": "CID_212_Athena_Commando_F_FootballGirlC",
@@ -323,7 +323,7 @@
      "lastSeen": "2020-02-03",
      "daysInShop": 13,
      "stints": 4,
-     "daysAway": 2501
+     "daysAway": 2502
     },
     {
      "id": "CID_238_Athena_Commando_F_FootballGirlD",
@@ -338,7 +338,7 @@
      "lastSeen": "2020-02-03",
      "daysInShop": 13,
      "stints": 4,
-     "daysAway": 2501
+     "daysAway": 2502
     },
     {
      "id": "CID_211_Athena_Commando_F_FootballGirlB",
@@ -353,7 +353,7 @@
      "lastSeen": "2020-02-03",
      "daysInShop": 13,
      "stints": 4,
-     "daysAway": 2501
+     "daysAway": 2502
     },
     {
      "id": "CID_209_Athena_Commando_M_FootballDudeC",
@@ -368,7 +368,7 @@
      "lastSeen": "2020-02-03",
      "daysInShop": 13,
      "stints": 4,
-     "daysAway": 2501
+     "daysAway": 2502
     },
     {
      "id": "CID_239_Athena_Commando_M_FootballDudeD",
@@ -383,7 +383,7 @@
      "lastSeen": "2020-02-03",
      "daysInShop": 13,
      "stints": 4,
-     "daysAway": 2501
+     "daysAway": 2502
     },
     {
      "id": "CID_709_Athena_Commando_F_BandolierSlurp",
@@ -398,7 +398,7 @@
      "lastSeen": "2020-03-29",
      "daysInShop": 10,
      "stints": 1,
-     "daysAway": 2446
+     "daysAway": 2447
     },
     {
      "id": "CID_708_Athena_Commando_M_SoldierSlurp",
@@ -413,7 +413,7 @@
      "lastSeen": "2020-03-29",
      "daysInShop": 10,
      "stints": 1,
-     "daysAway": 2446
+     "daysAway": 2447
     },
     {
      "id": "CID_710_Athena_Commando_M_FishheadSlurp",
@@ -428,7 +428,7 @@
      "lastSeen": "2020-03-29",
      "daysInShop": 10,
      "stints": 1,
-     "daysAway": 2446
+     "daysAway": 2447
     },
     {
      "id": "CID_722_Athena_Commando_M_TeriyakiFishAssassin",
@@ -443,7 +443,7 @@
      "lastSeen": "2020-04-03",
      "daysInShop": 18,
      "stints": 1,
-     "daysAway": 2441
+     "daysAway": 2442
     },
     {
      "id": "CID_761_Athena_Commando_M_CycloneSpace",
@@ -458,7 +458,7 @@
      "lastSeen": "2020-04-27",
      "daysInShop": 6,
      "stints": 1,
-     "daysAway": 2417
+     "daysAway": 2418
     },
     {
      "id": "CID_703_Athena_Commando_M_Cyclone",
@@ -473,7 +473,7 @@
      "lastSeen": "2020-04-27",
      "daysInShop": 6,
      "stints": 1,
-     "daysAway": 2417
+     "daysAway": 2418
     },
     {
      "id": "CID_753_Athena_Commando_F_Hostile",
@@ -488,7 +488,7 @@
      "lastSeen": "2020-05-27",
      "daysInShop": 2,
      "stints": 2,
-     "daysAway": 2387
+     "daysAway": 2388
     },
     {
      "id": "CID_964_Athena_Commando_M_Historian_869BC",
@@ -503,7 +503,7 @@
      "lastSeen": "2021-03-19",
      "daysInShop": 33,
      "stints": 3,
-     "daysAway": 2091
+     "daysAway": 2092
     },
     {
      "id": "CID_415_Athena_Commando_F_AssassinSuit",
@@ -518,7 +518,7 @@
      "lastSeen": "2021-03-25",
      "daysInShop": 13,
      "stints": 4,
-     "daysAway": 2085
+     "daysAway": 2086
     },
     {
      "id": "CID_A_106_Athena_Commando_F_FuturePinkGoal",
@@ -533,7 +533,7 @@
      "lastSeen": "2021-05-31",
      "daysInShop": 5,
      "stints": 1,
-     "daysAway": 2018
+     "daysAway": 2019
     },
     {
      "id": "CID_A_006_Athena_Commando_M_ConvoyTarantula_641PZ",
@@ -548,7 +548,7 @@
      "lastSeen": "2021-08-11",
      "daysInShop": 50,
      "stints": 3,
-     "daysAway": 1946
+     "daysAway": 1947
     },
     {
      "id": "CID_A_196_Athena_Commando_F_FNCSGreen",
@@ -563,13 +563,13 @@
      "lastSeen": "2021-09-06",
      "daysInShop": 5,
      "stints": 1,
-     "daysAway": 1920
+     "daysAway": 1921
     }
    ]
   },
   {
    "label": "Back Blings",
-   "total": 204,
+   "total": 203,
    "items": [
     {
      "id": "BID_027_Scavenger",
@@ -584,7 +584,7 @@
      "lastSeen": "2018-04-19",
      "daysInShop": 7,
      "stints": 1,
-     "daysAway": 3156
+     "daysAway": 3157
     },
     {
      "id": "PetCarrier_011_Dog_Raptor",
@@ -599,7 +599,7 @@
      "lastSeen": "2019-08-14",
      "daysInShop": 1,
      "stints": 1,
-     "daysAway": 2674
+     "daysAway": 2675
     },
     {
      "id": "BID_496_TeriyakiFishAssassin",
@@ -614,7 +614,7 @@
      "lastSeen": "2020-04-03",
      "daysInShop": 18,
      "stints": 1,
-     "daysAway": 2441
+     "daysAway": 2442
     },
     {
      "id": "BID_515_Hostile",
@@ -629,7 +629,7 @@
      "lastSeen": "2020-05-27",
      "daysInShop": 1,
      "stints": 1,
-     "daysAway": 2387
+     "daysAway": 2388
     },
     {
      "id": "BID_713_FNCS21",
@@ -644,7 +644,7 @@
      "lastSeen": "2021-03-15",
      "daysInShop": 4,
      "stints": 1,
-     "daysAway": 2095
+     "daysAway": 2096
     },
     {
      "id": "BID_658_Historian_4RCG3",
@@ -659,7 +659,7 @@
      "lastSeen": "2021-03-19",
      "daysInShop": 33,
      "stints": 3,
-     "daysAway": 2091
+     "daysAway": 2092
     },
     {
      "id": "BID_272_AssassinSuitFemale",
@@ -674,7 +674,7 @@
      "lastSeen": "2021-03-25",
      "daysInShop": 9,
      "stints": 2,
-     "daysAway": 2085
+     "daysAway": 2086
     },
     {
      "id": "BID_692_ConvoyTarantula_34ZM0",
@@ -689,7 +689,7 @@
      "lastSeen": "2021-08-11",
      "daysInShop": 50,
      "stints": 3,
-     "daysAway": 1946
+     "daysAway": 1947
     },
     {
      "id": "BID_840_FNCSGreen",
@@ -704,7 +704,7 @@
      "lastSeen": "2021-09-06",
      "daysInShop": 5,
      "stints": 1,
-     "daysAway": 1920
+     "daysAway": 1921
     },
     {
      "id": "BID_832_Lavish_TV630",
@@ -719,7 +719,7 @@
      "lastSeen": "2021-09-29",
      "daysInShop": 10,
      "stints": 2,
-     "daysAway": 1897
+     "daysAway": 1898
     },
     {
      "id": "BID_765_DownpourMale_YLV93",
@@ -734,7 +734,7 @@
      "lastSeen": "2021-11-07",
      "daysInShop": 11,
      "stints": 6,
-     "daysAway": 1858
+     "daysAway": 1859
     },
     {
      "id": "BID_910_FNCS_Purple",
@@ -749,7 +749,7 @@
      "lastSeen": "2021-11-22",
      "daysInShop": 5,
      "stints": 1,
-     "daysAway": 1843
+     "daysAway": 1844
     },
     {
      "id": "BID_634_York_Female",
@@ -764,7 +764,7 @@
      "lastSeen": "2021-12-01",
      "daysInShop": 21,
      "stints": 2,
-     "daysAway": 1834
+     "daysAway": 1835
     },
     {
      "id": "BID_635_York_Male",
@@ -779,7 +779,7 @@
      "lastSeen": "2021-12-01",
      "daysInShop": 21,
      "stints": 2,
-     "daysAway": 1834
+     "daysAway": 1835
     },
     {
      "id": "BID_929_TwentyTwo",
@@ -794,7 +794,7 @@
      "lastSeen": "2022-01-01",
      "daysInShop": 2,
      "stints": 1,
-     "daysAway": 1803
+     "daysAway": 1804
     },
     {
      "id": "BID_955_Trey_18FU6",
@@ -809,7 +809,7 @@
      "lastSeen": "2022-02-23",
      "daysInShop": 8,
      "stints": 1,
-     "daysAway": 1750
+     "daysAway": 1751
     },
     {
      "id": "BID_967_FNCSBlue",
@@ -824,7 +824,7 @@
      "lastSeen": "2022-03-07",
      "daysInShop": 5,
      "stints": 1,
-     "daysAway": 1738
+     "daysAway": 1739
     },
     {
      "id": "BID_909_HasteMale_EPX5A",
@@ -839,7 +839,7 @@
      "lastSeen": "2022-03-26",
      "daysInShop": 13,
      "stints": 2,
-     "daysAway": 1719
+     "daysAway": 1720
     },
     {
      "id": "BID_982_Scrawl_VFI6L",
@@ -854,7 +854,7 @@
      "lastSeen": "2022-04-14",
      "daysInShop": 4,
      "stints": 1,
-     "daysAway": 1700
+     "daysAway": 1701
     },
     {
      "id": "BID_983_ScrawlDino_AD541",
@@ -869,7 +869,7 @@
      "lastSeen": "2022-04-14",
      "daysInShop": 4,
      "stints": 1,
-     "daysAway": 1700
+     "daysAway": 1701
     },
     {
      "id": "BID_997_FNCS20Female",
@@ -884,7 +884,7 @@
      "lastSeen": "2022-05-30",
      "daysInShop": 5,
      "stints": 1,
-     "daysAway": 1654
+     "daysAway": 1655
     },
     {
      "id": "BID_A_010_JumbotronS20Male",
@@ -899,7 +899,7 @@
      "lastSeen": "2022-05-30",
      "daysInShop": 5,
      "stints": 1,
-     "daysAway": 1654
+     "daysAway": 1655
     },
     {
      "id": "BID_A_041_FNCS21Female",
@@ -914,7 +914,7 @@
      "lastSeen": "2022-08-12",
      "daysInShop": 2,
      "stints": 1,
-     "daysAway": 1580
+     "daysAway": 1581
     },
     {
      "id": "BID_A_053_JumbotronS21Male",
@@ -929,7 +929,7 @@
      "lastSeen": "2022-08-17",
      "daysInShop": 7,
      "stints": 1,
-     "daysAway": 1575
+     "daysAway": 1576
     },
     {
      "id": "BID_862_BigBucksBattleship_1JA5G",
@@ -944,13 +944,13 @@
      "lastSeen": "2022-08-22",
      "daysInShop": 5,
      "stints": 4,
-     "daysAway": 1570
+     "daysAway": 1571
     }
    ]
   },
   {
    "label": "Pickaxes",
-   "total": 257,
+   "total": 256,
    "items": [
     {
      "id": "Pickaxe_ID_359_CycloneMale",
@@ -965,7 +965,7 @@
      "lastSeen": "2020-04-27",
      "daysInShop": 6,
      "stints": 1,
-     "daysAway": 2417
+     "daysAway": 2418
     },
     {
      "id": "Pickaxe_ID_508_HistorianMale_6BQSW",
@@ -980,7 +980,7 @@
      "lastSeen": "2021-03-19",
      "daysInShop": 33,
      "stints": 3,
-     "daysAway": 2091
+     "daysAway": 2092
     },
     {
      "id": "Pickaxe_ID_535_ConvoyTarantulaMale_GQ82N",
@@ -995,7 +995,7 @@
      "lastSeen": "2021-08-11",
      "daysInShop": 50,
      "stints": 3,
-     "daysAway": 1946
+     "daysAway": 1947
     },
     {
      "id": "Pickaxe_ID_653_LavishMale1H_SWKJB",
@@ -1010,7 +1010,7 @@
      "lastSeen": "2021-09-29",
      "daysInShop": 10,
      "stints": 2,
-     "daysAway": 1897
+     "daysAway": 1898
     },
     {
      "id": "Pickaxe_ID_478_FlowerSkeletonMale1H",
@@ -1025,7 +1025,7 @@
      "lastSeen": "2021-11-01",
      "daysInShop": 13,
      "stints": 4,
-     "daysAway": 1864
+     "daysAway": 1865
     },
     {
      "id": "Pickaxe_ID_481_SpookyNeonFemale1H",
@@ -1040,7 +1040,7 @@
      "lastSeen": "2021-11-01",
      "daysInShop": 13,
      "stints": 4,
-     "daysAway": 1864
+     "daysAway": 1865
     },
     {
      "id": "Pickaxe_ID_604_DownpourMale_Z48CM",
@@ -1055,7 +1055,7 @@
      "lastSeen": "2021-11-07",
      "daysInShop": 11,
      "stints": 6,
-     "daysAway": 1858
+     "daysAway": 1859
     },
     {
      "id": "Pickaxe_ID_491_YorkMale",
@@ -1070,7 +1070,7 @@
      "lastSeen": "2021-12-01",
      "daysInShop": 21,
      "stints": 2,
-     "daysAway": 1834
+     "daysAway": 1835
     },
     {
      "id": "Pickaxe_ID_107_HalloweenTomato",
@@ -1085,7 +1085,7 @@
      "lastSeen": "2022-06-05",
      "daysInShop": 22,
      "stints": 22,
-     "daysAway": 1648
+     "daysAway": 1649
     },
     {
      "id": "Pickaxe_ID_734_SlitherMale_762K0",
@@ -1100,7 +1100,7 @@
      "lastSeen": "2022-09-10",
      "daysInShop": 19,
      "stints": 4,
-     "daysAway": 1551
+     "daysAway": 1552
     },
     {
      "id": "Pickaxe_ID_733_SlitherFemale_M1YCL",
@@ -1115,7 +1115,7 @@
      "lastSeen": "2022-09-10",
      "daysInShop": 19,
      "stints": 4,
-     "daysAway": 1551
+     "daysAway": 1552
     },
     {
      "id": "Pickaxe_SaharaMale",
@@ -1130,7 +1130,7 @@
      "lastSeen": "2022-11-03",
      "daysInShop": 14,
      "stints": 1,
-     "daysAway": 1497
+     "daysAway": 1498
     },
     {
      "id": "Pickaxe_SpyMale_FNCS_22",
@@ -1145,7 +1145,7 @@
      "lastSeen": "2022-11-16",
      "daysInShop": 7,
      "stints": 1,
-     "daysAway": 1484
+     "daysAway": 1485
     },
     {
      "id": "Pickaxe_ID_636_DojoMale1H",
@@ -1160,7 +1160,7 @@
      "lastSeen": "2022-11-17",
      "daysInShop": 20,
      "stints": 15,
-     "daysAway": 1483
+     "daysAway": 1484
     },
     {
      "id": "Pickaxe_ID_719_RustyBoltFemale_0VJ7J",
@@ -1175,7 +1175,7 @@
      "lastSeen": "2022-12-12",
      "daysInShop": 49,
      "stints": 3,
-     "daysAway": 1458
+     "daysAway": 1459
     },
     {
      "id": "Pickaxe_ID_721_RustyBoltSliceMale_V3A4N",
@@ -1190,7 +1190,7 @@
      "lastSeen": "2022-12-12",
      "daysInShop": 49,
      "stints": 3,
-     "daysAway": 1458
+     "daysAway": 1459
     },
     {
      "id": "Pickaxe_ID_720_RustyBoltMale_UZ5E5",
@@ -1205,7 +1205,7 @@
      "lastSeen": "2022-12-12",
      "daysInShop": 49,
      "stints": 3,
-     "daysAway": 1458
+     "daysAway": 1459
     },
     {
      "id": "Pickaxe_ID_702_GrandeurMale_6UV6L",
@@ -1220,7 +1220,7 @@
      "lastSeen": "2023-01-07",
      "daysInShop": 20,
      "stints": 4,
-     "daysAway": 1432
+     "daysAway": 1433
     },
     {
      "id": "Pickaxe_ID_304_NoshHunter1H",
@@ -1235,7 +1235,7 @@
      "lastSeen": "2023-01-12",
      "daysInShop": 13,
      "stints": 11,
-     "daysAway": 1427
+     "daysAway": 1428
     },
     {
      "id": "Pickaxe_ID_769_JourneyMentorFemale",
@@ -1250,7 +1250,7 @@
      "lastSeen": "2023-02-12",
      "daysInShop": 10,
      "stints": 3,
-     "daysAway": 1396
+     "daysAway": 1397
     },
     {
      "id": "Pickaxe_ID_096_FootballReferee",
@@ -1265,7 +1265,7 @@
      "lastSeen": "2023-02-13",
      "daysInShop": 40,
      "stints": 11,
-     "daysAway": 1395
+     "daysAway": 1396
     },
     {
      "id": "Pickaxe_ID_095_FootballTrophy",
@@ -1280,7 +1280,7 @@
      "lastSeen": "2023-02-13",
      "daysInShop": 40,
      "stints": 11,
-     "daysAway": 1395
+     "daysAway": 1396
     },
     {
      "id": "Pickaxe_ID_147_TechOps",
@@ -1295,7 +1295,7 @@
      "lastSeen": "2023-02-16",
      "daysInShop": 5,
      "stints": 4,
-     "daysAway": 1392
+     "daysAway": 1393
     },
     {
      "id": "Pickaxe_ID_751_RoverFemale_44TG1",
@@ -1310,7 +1310,7 @@
      "lastSeen": "2023-02-17",
      "daysInShop": 35,
      "stints": 5,
-     "daysAway": 1391
+     "daysAway": 1392
     },
     {
      "id": "Pickaxe_ID_752_RoverMale_I98VZ",
@@ -1325,7 +1325,7 @@
      "lastSeen": "2023-02-17",
      "daysInShop": 35,
      "stints": 5,
-     "daysAway": 1391
+     "daysAway": 1392
     }
    ]
   },
@@ -1346,7 +1346,7 @@
      "lastSeen": "2018-01-02",
      "daysInShop": 1,
      "stints": 1,
-     "daysAway": 3263
+     "daysAway": 3264
     },
     {
      "id": "Glider_ID_122_Valentines",
@@ -1361,7 +1361,7 @@
      "lastSeen": "2019-02-16",
      "daysInShop": 3,
      "stints": 1,
-     "daysAway": 2853
+     "daysAway": 2854
     },
     {
      "id": "Glider_ID_257_Historian_VS0BJ",
@@ -1376,7 +1376,7 @@
      "lastSeen": "2021-03-19",
      "daysInShop": 33,
      "stints": 3,
-     "daysAway": 2091
+     "daysAway": 2092
     },
     {
      "id": "Glider_ID_248_York",
@@ -1391,7 +1391,7 @@
      "lastSeen": "2021-12-01",
      "daysInShop": 21,
      "stints": 2,
-     "daysAway": 1834
+     "daysAway": 1835
     },
     {
      "id": "Glider_ID_340_TwentyTwoMale",
@@ -1406,7 +1406,7 @@
      "lastSeen": "2022-01-01",
      "daysInShop": 2,
      "stints": 1,
-     "daysAway": 1803
+     "daysAway": 1804
     },
     {
      "id": "Glider_ID_347_PeachMale",
@@ -1421,7 +1421,7 @@
      "lastSeen": "2022-04-09",
      "daysInShop": 8,
      "stints": 1,
-     "daysAway": 1705
+     "daysAway": 1706
     },
     {
      "id": "Glider_Shark_FNCS",
@@ -1436,7 +1436,7 @@
      "lastSeen": "2022-11-16",
      "daysInShop": 7,
      "stints": 1,
-     "daysAway": 1484
+     "daysAway": 1485
     },
     {
      "id": "Glider_ID_333_RustyBolt_13IXR",
@@ -1451,7 +1451,7 @@
      "lastSeen": "2022-12-12",
      "daysInShop": 49,
      "stints": 3,
-     "daysAway": 1458
+     "daysAway": 1459
     },
     {
      "id": "Glider_ID_192_Present",
@@ -1466,7 +1466,7 @@
      "lastSeen": "2022-12-14",
      "daysInShop": 4,
      "stints": 4,
-     "daysAway": 1456
+     "daysAway": 1457
     },
     {
      "id": "Glider_ID_092_StreetOps",
@@ -1481,7 +1481,7 @@
      "lastSeen": "2022-12-26",
      "daysInShop": 3,
      "stints": 2,
-     "daysAway": 1444
+     "daysAway": 1445
     },
     {
      "id": "Glider_ID_325_GrandeurMale_ES8I4",
@@ -1496,7 +1496,7 @@
      "lastSeen": "2023-01-07",
      "daysInShop": 20,
      "stints": 4,
-     "daysAway": 1432
+     "daysAway": 1433
     },
     {
      "id": "Glider_ID_357_JourneyFemale",
@@ -1511,7 +1511,7 @@
      "lastSeen": "2023-02-12",
      "daysInShop": 10,
      "stints": 3,
-     "daysAway": 1396
+     "daysAway": 1397
     },
     {
      "id": "Glider_ID_350_RoverMale_41XKF",
@@ -1526,7 +1526,7 @@
      "lastSeen": "2023-02-17",
      "daysInShop": 16,
      "stints": 3,
-     "daysAway": 1391
+     "daysAway": 1392
     },
     {
      "id": "Glider_ID_287_Alchemy_W87KL",
@@ -1541,7 +1541,7 @@
      "lastSeen": "2023-03-20",
      "daysInShop": 41,
      "stints": 4,
-     "daysAway": 1360
+     "daysAway": 1361
     },
     {
      "id": "Glider_ID_302_MajestyMale_T1ICF",
@@ -1556,7 +1556,7 @@
      "lastSeen": "2023-04-13",
      "daysInShop": 42,
      "stints": 4,
-     "daysAway": 1336
+     "daysAway": 1337
     },
     {
      "id": "Glider_CoyoteTrail",
@@ -1571,7 +1571,7 @@
      "lastSeen": "2023-04-18",
      "daysInShop": 20,
      "stints": 3,
-     "daysAway": 1331
+     "daysAway": 1332
     },
     {
      "id": "Glider_NightHawk",
@@ -1586,7 +1586,7 @@
      "lastSeen": "2023-04-24",
      "daysInShop": 14,
      "stints": 1,
-     "daysAway": 1325
+     "daysAway": 1326
     },
     {
      "id": "Glider_ID_353_ThriveSpiritFemale",
@@ -1601,7 +1601,7 @@
      "lastSeen": "2023-08-03",
      "daysInShop": 30,
      "stints": 5,
-     "daysAway": 1224
+     "daysAway": 1225
     },
     {
      "id": "Glider_ID_352_ThriveFemale",
@@ -1616,7 +1616,7 @@
      "lastSeen": "2023-08-03",
      "daysInShop": 30,
      "stints": 5,
-     "daysAway": 1224
+     "daysAway": 1225
     },
     {
      "id": "Glider_StallionSmoke",
@@ -1631,7 +1631,7 @@
      "lastSeen": "2023-08-09",
      "daysInShop": 14,
      "stints": 2,
-     "daysAway": 1218
+     "daysAway": 1219
     },
     {
      "id": "Glider_ID_376_ChiselMale",
@@ -1646,7 +1646,7 @@
      "lastSeen": "2023-10-16",
      "daysInShop": 20,
      "stints": 6,
-     "daysAway": 1150
+     "daysAway": 1151
     },
     {
      "id": "Glider_ID_246_BabaYaga",
@@ -1661,7 +1661,7 @@
      "lastSeen": "2023-11-02",
      "daysInShop": 28,
      "stints": 8,
-     "daysAway": 1133
+     "daysAway": 1134
     },
     {
      "id": "Glider_ID_268_SnowGlobeMint",
@@ -1676,7 +1676,7 @@
      "lastSeen": "2023-12-31",
      "daysInShop": 39,
      "stints": 10,
-     "daysAway": 1074
+     "daysAway": 1075
     },
     {
      "id": "Glider_ID_263_FancyCandyMale",
@@ -1691,7 +1691,7 @@
      "lastSeen": "2024-01-10",
      "daysInShop": 35,
      "stints": 10,
-     "daysAway": 1064
+     "daysAway": 1065
     },
     {
      "id": "Glider_Lettuce",
@@ -1706,13 +1706,13 @@
      "lastSeen": "2024-06-12",
      "daysInShop": 39,
      "stints": 5,
-     "daysAway": 910
+     "daysAway": 911
     }
    ]
   },
   {
    "label": "Emotes",
-   "total": 124,
+   "total": 125,
    "items": [
     {
      "id": "EID_Fresh",
@@ -1727,7 +1727,7 @@
      "lastSeen": "2018-11-21",
      "daysInShop": 30,
      "stints": 28,
-     "daysAway": 2940
+     "daysAway": 2941
     },
     {
      "id": "EID_WIR",
@@ -1742,7 +1742,7 @@
      "lastSeen": "2018-11-25",
      "daysInShop": 2,
      "stints": 1,
-     "daysAway": 2936
+     "daysAway": 2937
     },
     {
      "id": "EID_TrophyCelebration",
@@ -1757,7 +1757,7 @@
      "lastSeen": "2019-07-28",
      "daysInShop": 2,
      "stints": 1,
-     "daysAway": 2691
+     "daysAway": 2692
     },
     {
      "id": "EID_ProVisitorProtest",
@@ -1772,7 +1772,7 @@
      "lastSeen": "2019-10-13",
      "daysInShop": 3,
      "stints": 1,
-     "daysAway": 2614
+     "daysAway": 2615
     },
     {
      "id": "EID_CycloneHeadBang",
@@ -1787,7 +1787,7 @@
      "lastSeen": "2020-04-27",
      "daysInShop": 6,
      "stints": 1,
-     "daysAway": 2417
+     "daysAway": 2418
     },
     {
      "id": "EID_LetsPlay",
@@ -1802,7 +1802,7 @@
      "lastSeen": "2020-08-21",
      "daysInShop": 2,
      "stints": 1,
-     "daysAway": 2301
+     "daysAway": 2302
     },
     {
      "id": "EID_RigorMortis",
@@ -1817,7 +1817,7 @@
      "lastSeen": "2020-11-06",
      "daysInShop": 1,
      "stints": 1,
-     "daysAway": 2224
+     "daysAway": 2225
     },
     {
      "id": "EID_HNYGoodRiddance",
@@ -1832,7 +1832,7 @@
      "lastSeen": "2021-01-01",
      "daysInShop": 4,
      "stints": 1,
-     "daysAway": 2168
+     "daysAway": 2169
     },
     {
      "id": "EID_SingAlong",
@@ -1847,7 +1847,7 @@
      "lastSeen": "2021-01-05",
      "daysInShop": 23,
      "stints": 2,
-     "daysAway": 2164
+     "daysAway": 2165
     },
     {
      "id": "EID_RichFam",
@@ -1862,7 +1862,7 @@
      "lastSeen": "2021-08-21",
      "daysInShop": 12,
      "stints": 12,
-     "daysAway": 1936
+     "daysAway": 1937
     },
     {
      "id": "EID_Downward_8GZUA",
@@ -1877,7 +1877,7 @@
      "lastSeen": "2021-09-07",
      "daysInShop": 2,
      "stints": 1,
-     "daysAway": 1919
+     "daysAway": 1920
     },
     {
      "id": "EID_Kilo_VD0PK",
@@ -1892,7 +1892,7 @@
      "lastSeen": "2021-09-27",
      "daysInShop": 12,
      "stints": 3,
-     "daysAway": 1899
+     "daysAway": 1900
     },
     {
      "id": "EID_Eerie_8WGYK",
@@ -1907,7 +1907,7 @@
      "lastSeen": "2021-12-01",
      "daysInShop": 13,
      "stints": 1,
-     "daysAway": 1834
+     "daysAway": 1835
     },
     {
      "id": "EID_Dunk",
@@ -1922,7 +1922,7 @@
      "lastSeen": "2022-03-26",
      "daysInShop": 10,
      "stints": 7,
-     "daysAway": 1719
+     "daysAway": 1720
     },
     {
      "id": "EID_Flex02",
@@ -1937,7 +1937,7 @@
      "lastSeen": "2022-03-26",
      "daysInShop": 9,
      "stints": 6,
-     "daysAway": 1719
+     "daysAway": 1720
     },
     {
      "id": "EID_Laugh",
@@ -1952,7 +1952,7 @@
      "lastSeen": "2022-05-19",
      "daysInShop": 40,
      "stints": 39,
-     "daysAway": 1665
+     "daysAway": 1666
     },
     {
      "id": "EID_Slither_DAXD6",
@@ -1967,7 +1967,7 @@
      "lastSeen": "2022-09-10",
      "daysInShop": 19,
      "stints": 4,
-     "daysAway": 1551
+     "daysAway": 1552
     },
     {
      "id": "EID_Textile_3O8QG",
@@ -1982,7 +1982,7 @@
      "lastSeen": "2022-09-28",
      "daysInShop": 27,
      "stints": 4,
-     "daysAway": 1533
+     "daysAway": 1534
     },
     {
      "id": "EID_ScorecardTomato",
@@ -1997,7 +1997,7 @@
      "lastSeen": "2022-10-08",
      "daysInShop": 12,
      "stints": 11,
-     "daysAway": 1523
+     "daysAway": 1524
     },
     {
      "id": "EID_Martian_SK4J6",
@@ -2012,7 +2012,7 @@
      "lastSeen": "2022-10-12",
      "daysInShop": 41,
      "stints": 12,
-     "daysAway": 1519
+     "daysAway": 1520
     },
     {
      "id": "EID_LogarithmWhoa_T3PF9",
@@ -2027,7 +2027,7 @@
      "lastSeen": "2022-10-14",
      "daysInShop": 18,
      "stints": 9,
-     "daysAway": 1517
+     "daysAway": 1518
     },
     {
      "id": "EID_LogarithmKick_NJVD8",
@@ -2042,7 +2042,7 @@
      "lastSeen": "2022-10-14",
      "daysInShop": 18,
      "stints": 9,
-     "daysAway": 1517
+     "daysAway": 1518
     },
     {
      "id": "EID_Sahara",
@@ -2057,7 +2057,7 @@
      "lastSeen": "2022-11-03",
      "daysInShop": 14,
      "stints": 1,
-     "daysAway": 1497
+     "daysAway": 1498
     },
     {
      "id": "EID_Tidy",
@@ -2072,7 +2072,7 @@
      "lastSeen": "2022-12-06",
      "daysInShop": 12,
      "stints": 12,
-     "daysAway": 1464
+     "daysAway": 1465
     },
     {
      "id": "EID_Zippy",
@@ -2087,7 +2087,7 @@
      "lastSeen": "2022-12-07",
      "daysInShop": 8,
      "stints": 8,
-     "daysAway": 1463
+     "daysAway": 1464
     }
    ]
   },
@@ -2108,7 +2108,7 @@
      "lastSeen": "2025-03-30",
      "daysInShop": 20,
      "stints": 4,
-     "daysAway": 619
+     "daysAway": 620
     },
     {
      "id": "Trails_ID_088_Informer",
@@ -2123,7 +2123,7 @@
      "lastSeen": "2025-05-29",
      "daysInShop": 5,
      "stints": 3,
-     "daysAway": 559
+     "daysAway": 560
     }
    ]
   },
@@ -2144,7 +2144,7 @@
      "lastSeen": "2022-05-30",
      "daysInShop": 5,
      "stints": 1,
-     "daysAway": 1654
+     "daysAway": 1655
     },
     {
      "id": "Emoji_S20_JourneyMentor",
@@ -2159,7 +2159,7 @@
      "lastSeen": "2023-02-12",
      "daysInShop": 10,
      "stints": 3,
-     "daysAway": 1396
+     "daysAway": 1397
     },
     {
      "id": "Emoji_S25_RainbowRoyale",
@@ -2174,7 +2174,7 @@
      "lastSeen": "2023-08-24",
      "daysInShop": 7,
      "stints": 1,
-     "daysAway": 1203
+     "daysAway": 1204
     },
     {
      "id": "Emoji_S26_IWD",
@@ -2189,7 +2189,7 @@
      "lastSeen": "2023-10-09",
      "daysInShop": 11,
      "stints": 1,
-     "daysAway": 1157
+     "daysAway": 1158
     },
     {
      "id": "Emoji_S16_FlapjackWrangler",
@@ -2204,7 +2204,7 @@
      "lastSeen": "2024-09-08",
      "daysInShop": 3,
      "stints": 1,
-     "daysAway": 822
+     "daysAway": 823
     },
     {
      "id": "Emoji_S25_LastVoice",
@@ -2219,7 +2219,7 @@
      "lastSeen": "2024-09-27",
      "daysInShop": 17,
      "stints": 3,
-     "daysAway": 803
+     "daysAway": 804
     },
     {
      "id": "Emoji_S18_ClashV_I1DF9",
@@ -2234,7 +2234,7 @@
      "lastSeen": "2025-03-30",
      "daysInShop": 26,
      "stints": 5,
-     "daysAway": 619
+     "daysAway": 620
     },
     {
      "id": "Emoji_S20_Lyrical",
@@ -2249,7 +2249,7 @@
      "lastSeen": "2025-04-23",
      "daysInShop": 68,
      "stints": 9,
-     "daysAway": 595
+     "daysAway": 596
     },
     {
      "id": "Emoji_S14_Elastic_Water",
@@ -2264,7 +2264,7 @@
      "lastSeen": "2025-05-12",
      "daysInShop": 91,
      "stints": 49,
-     "daysAway": 576
+     "daysAway": 577
     }
    ]
   },
@@ -2285,7 +2285,7 @@
      "lastSeen": "2022-03-14",
      "daysInShop": 7,
      "stints": 1,
-     "daysAway": 1731
+     "daysAway": 1732
     },
     {
      "id": "SPID_333_RustyBoltCreature_ZGF9S",
@@ -2300,7 +2300,7 @@
      "lastSeen": "2022-12-12",
      "daysInShop": 49,
      "stints": 3,
-     "daysAway": 1458
+     "daysAway": 1459
     },
     {
      "id": "SPID_366_JourneyMentor",
@@ -2315,7 +2315,7 @@
      "lastSeen": "2023-02-12",
      "daysInShop": 10,
      "stints": 3,
-     "daysAway": 1396
+     "daysAway": 1397
     },
     {
      "id": "Spray_CoyoteTrail",
@@ -2330,7 +2330,7 @@
      "lastSeen": "2023-04-18",
      "daysInShop": 20,
      "stints": 3,
-     "daysAway": 1331
+     "daysAway": 1332
     },
     {
      "id": "Spray_IWD",
@@ -2345,7 +2345,7 @@
      "lastSeen": "2023-10-09",
      "daysInShop": 11,
      "stints": 1,
-     "daysAway": 1157
+     "daysAway": 1158
     },
     {
      "id": "SPID_421_ALT_Barium",
@@ -2360,7 +2360,7 @@
      "lastSeen": "2024-07-21",
      "daysInShop": 7,
      "stints": 5,
-     "daysAway": 871
+     "daysAway": 872
     },
     {
      "id": "Spray_LastVoice",
@@ -2375,7 +2375,7 @@
      "lastSeen": "2024-09-27",
      "daysInShop": 17,
      "stints": 3,
-     "daysAway": 803
+     "daysAway": 804
     },
     {
      "id": "Spray_VaultBreakers_Snake",
@@ -2390,7 +2390,7 @@
      "lastSeen": "2024-11-02",
      "daysInShop": 18,
      "stints": 4,
-     "daysAway": 767
+     "daysAway": 768
     },
     {
      "id": "Spray_Elevate",
@@ -2405,7 +2405,7 @@
      "lastSeen": "2025-02-18",
      "daysInShop": 5,
      "stints": 1,
-     "daysAway": 659
+     "daysAway": 660
     },
     {
      "id": "Spray_Elevate2",
@@ -2420,7 +2420,7 @@
      "lastSeen": "2025-02-18",
      "daysInShop": 5,
      "stints": 1,
-     "daysAway": 659
+     "daysAway": 660
     },
     {
      "id": "SPID_403_Lyrical_BoomBox",
@@ -2435,7 +2435,7 @@
      "lastSeen": "2025-04-23",
      "daysInShop": 68,
      "stints": 9,
-     "daysAway": 595
+     "daysAway": 596
     },
     {
      "id": "Spray_FirstClass_BattleBus",
@@ -2450,7 +2450,7 @@
      "lastSeen": "2025-05-20",
      "daysInShop": 18,
      "stints": 4,
-     "daysAway": 568
+     "daysAway": 569
     },
     {
      "id": "Spray_FirstClass_CourtniteMares",
@@ -2465,7 +2465,7 @@
      "lastSeen": "2025-05-20",
      "daysInShop": 18,
      "stints": 4,
-     "daysAway": 568
+     "daysAway": 569
     },
     {
      "id": "Spray_FirstClass_Cuddle",
@@ -2480,7 +2480,7 @@
      "lastSeen": "2025-05-20",
      "daysInShop": 18,
      "stints": 4,
-     "daysAway": 568
+     "daysAway": 569
     },
     {
      "id": "Spray_FirstClass_DriftRifts",
@@ -2495,7 +2495,7 @@
      "lastSeen": "2025-05-20",
      "daysInShop": 18,
      "stints": 4,
-     "daysAway": 568
+     "daysAway": 569
     },
     {
      "id": "Spray_FirstClass_Goat",
@@ -2510,7 +2510,7 @@
      "lastSeen": "2025-05-20",
      "daysInShop": 18,
      "stints": 4,
-     "daysAway": 568
+     "daysAway": 569
     },
     {
      "id": "Spray_FirstClass_Knights",
@@ -2525,7 +2525,7 @@
      "lastSeen": "2025-05-20",
      "daysInShop": 18,
      "stints": 4,
-     "daysAway": 568
+     "daysAway": 569
     },
     {
      "id": "Spray_FirstClass_LayupLlamas",
@@ -2540,7 +2540,7 @@
      "lastSeen": "2025-05-20",
      "daysInShop": 18,
      "stints": 4,
-     "daysAway": 568
+     "daysAway": 569
     },
     {
      "id": "Spray_FirstClass_Peelers",
@@ -2555,7 +2555,7 @@
      "lastSeen": "2025-05-20",
      "daysInShop": 18,
      "stints": 4,
-     "daysAway": 568
+     "daysAway": 569
     },
     {
      "id": "Spray_FirstClass_Raven",
@@ -2570,7 +2570,7 @@
      "lastSeen": "2025-05-20",
      "daysInShop": 18,
      "stints": 4,
-     "daysAway": 568
+     "daysAway": 569
     }
    ]
   },
@@ -2591,7 +2591,7 @@
      "lastSeen": "2019-02-03",
      "daysInShop": 1,
      "stints": 1,
-     "daysAway": 2866
+     "daysAway": 2867
     },
     {
      "id": "TOY_Basketball_Hookshot_LUWQ6",
@@ -2606,7 +2606,7 @@
      "lastSeen": "2022-12-27",
      "daysInShop": 29,
      "stints": 5,
-     "daysAway": 1443
+     "daysAway": 1444
     }
    ]
   },
@@ -2627,7 +2627,7 @@
      "lastSeen": "2019-07-20",
      "daysInShop": 3,
      "stints": 1,
-     "daysAway": 2699
+     "daysAway": 2700
     },
     {
      "id": "BannerToken_001_Cattus",
@@ -2642,7 +2642,7 @@
      "lastSeen": "2019-07-20",
      "daysInShop": 3,
      "stints": 1,
-     "daysAway": 2699
+     "daysAway": 2700
     },
     {
      "id": "BannerToken_003_2019WorldCup",
@@ -2657,7 +2657,7 @@
      "lastSeen": "2019-07-28",
      "daysInShop": 3,
      "stints": 1,
-     "daysAway": 2691
+     "daysAway": 2692
     },
     {
      "id": "BannerToken_015_GalileoA_0W6VH",
@@ -2672,7 +2672,7 @@
      "lastSeen": "2020-01-02",
      "daysInShop": 8,
      "stints": 4,
-     "daysAway": 2533
+     "daysAway": 2534
     },
     {
      "id": "BannerToken_018_GalileoD_5XXFQ",
@@ -2687,7 +2687,7 @@
      "lastSeen": "2020-01-02",
      "daysInShop": 8,
      "stints": 4,
-     "daysAway": 2533
+     "daysAway": 2534
     },
     {
      "id": "BannerToken_045_S12_BrazilToucan",
@@ -2702,7 +2702,7 @@
      "lastSeen": "2020-02-24",
      "daysInShop": 1,
      "stints": 1,
-     "daysAway": 2480
+     "daysAway": 2481
     },
     {
      "id": "BannerToken_075_S20_JourneyMentor",
@@ -2717,7 +2717,7 @@
      "lastSeen": "2023-02-12",
      "daysInShop": 4,
      "stints": 2,
-     "daysAway": 1396
+     "daysAway": 1397
     },
     {
      "id": "BannerToken_S26_IWD",
@@ -2732,7 +2732,7 @@
      "lastSeen": "2023-10-09",
      "daysInShop": 11,
      "stints": 1,
-     "daysAway": 1157
+     "daysAway": 1158
     },
     {
      "id": "BannerToken_077_S20_NeonCatSpeed",
@@ -2747,7 +2747,7 @@
      "lastSeen": "2025-04-05",
      "daysInShop": 15,
      "stints": 15,
-     "daysAway": 613
+     "daysAway": 614
     },
     {
      "id": "BannerToken_076_S20_Lyrical",
@@ -2762,7 +2762,7 @@
      "lastSeen": "2025-04-23",
      "daysInShop": 68,
      "stints": 9,
-     "daysAway": 595
+     "daysAway": 596
     },
     {
      "id": "BannerToken_S28_Tactic_Tank",
@@ -2777,7 +2777,7 @@
      "lastSeen": "2025-05-14",
      "daysInShop": 4,
      "stints": 2,
-     "daysAway": 574
+     "daysAway": 575
     },
     {
      "id": "BannerToken_S28_Tactic_Banana",
@@ -2792,7 +2792,7 @@
      "lastSeen": "2025-05-18",
      "daysInShop": 4,
      "stints": 2,
-     "daysAway": 570
+     "daysAway": 571
     },
     {
      "id": "BannerToken_S28_Tactic_Heart",
@@ -2807,7 +2807,7 @@
      "lastSeen": "2025-07-17",
      "daysInShop": 7,
      "stints": 5,
-     "daysAway": 510
+     "daysAway": 511
     },
     {
      "id": "BannerToken_S28_Tactic_Swirl",
@@ -2822,7 +2822,7 @@
      "lastSeen": "2025-07-21",
      "daysInShop": 6,
      "stints": 4,
-     "daysAway": 506
+     "daysAway": 507
     }
    ]
   },
@@ -2843,7 +2843,7 @@
      "lastSeen": "2025-05-20",
      "daysInShop": 3,
      "stints": 1,
-     "daysAway": 568
+     "daysAway": 569
     },
     {
      "id": "Shoes_SprawlBringJay",
@@ -2858,7 +2858,7 @@
      "lastSeen": "2025-05-30",
      "daysInShop": 8,
      "stints": 1,
-     "daysAway": 558
+     "daysAway": 559
     },
     {
      "id": "Shoes_TunaCabinCanola",
@@ -2873,7 +2873,7 @@
      "lastSeen": "2025-06-28",
      "daysInShop": 19,
      "stints": 3,
-     "daysAway": 529
+     "daysAway": 530
     }
    ]
   },
@@ -2894,7 +2894,7 @@
      "lastSeen": "2019-07-28",
      "daysInShop": 3,
      "stints": 1,
-     "daysAway": 2691
+     "daysAway": 2692
     },
     {
      "id": "Wrap_210_Thermal",
@@ -2909,7 +2909,7 @@
      "lastSeen": "2020-04-27",
      "daysInShop": 6,
      "stints": 1,
-     "daysAway": 2417
+     "daysAway": 2418
     },
     {
      "id": "Wrap_448_WomensDay1",
@@ -2924,7 +2924,7 @@
      "lastSeen": "2022-03-14",
      "daysInShop": 7,
      "stints": 1,
-     "daysAway": 1731
+     "daysAway": 1732
     },
     {
      "id": "Wrap_162_PumpkinPattern",
@@ -2939,7 +2939,7 @@
      "lastSeen": "2022-11-01",
      "daysInShop": 15,
      "stints": 7,
-     "daysAway": 1499
+     "daysAway": 1500
     },
     {
      "id": "Wrap_315_NeonXmasSign",
@@ -2954,7 +2954,7 @@
      "lastSeen": "2022-12-25",
      "daysInShop": 27,
      "stints": 6,
-     "daysAway": 1445
+     "daysAway": 1446
     },
     {
      "id": "Wrap_297_Chip",
@@ -2969,7 +2969,7 @@
      "lastSeen": "2022-12-29",
      "daysInShop": 4,
      "stints": 2,
-     "daysAway": 1441
+     "daysAway": 1442
     },
     {
      "id": "Wrap_469_Trainer",
@@ -2984,7 +2984,7 @@
      "lastSeen": "2023-02-22",
      "daysInShop": 10,
      "stints": 7,
-     "daysAway": 1386
+     "daysAway": 1387
     },
     {
      "id": "Wrap_437_SneakerPrint",
@@ -2999,7 +2999,7 @@
      "lastSeen": "2023-02-22",
      "daysInShop": 13,
      "stints": 10,
-     "daysAway": 1386
+     "daysAway": 1387
     },
     {
      "id": "Wrap_280_Gel",
@@ -3014,7 +3014,7 @@
      "lastSeen": "2023-03-09",
      "daysInShop": 3,
      "stints": 3,
-     "daysAway": 1371
+     "daysAway": 1372
     },
     {
      "id": "Wrap_342_Mustang",
@@ -3029,7 +3029,7 @@
      "lastSeen": "2023-03-12",
      "daysInShop": 3,
      "stints": 3,
-     "daysAway": 1368
+     "daysAway": 1369
     },
     {
      "id": "Wrap_348_Alchemy_FYA4I",
@@ -3044,7 +3044,7 @@
      "lastSeen": "2023-03-20",
      "daysInShop": 41,
      "stints": 4,
-     "daysAway": 1360
+     "daysAway": 1361
     },
     {
      "id": "Wrap_290_Newspaper",
@@ -3059,7 +3059,7 @@
      "lastSeen": "2023-03-29",
      "daysInShop": 4,
      "stints": 4,
-     "daysAway": 1351
+     "daysAway": 1352
     },
     {
      "id": "Wrap_169_JetSki",
@@ -3074,7 +3074,7 @@
      "lastSeen": "2023-04-01",
      "daysInShop": 4,
      "stints": 4,
-     "daysAway": 1348
+     "daysAway": 1349
     },
     {
      "id": "Wrap_341_Koi",
@@ -3089,7 +3089,7 @@
      "lastSeen": "2023-04-03",
      "daysInShop": 5,
      "stints": 5,
-     "daysAway": 1346
+     "daysAway": 1347
     },
     {
      "id": "Wrap_048_Bunny2",
@@ -3104,7 +3104,7 @@
      "lastSeen": "2023-04-10",
      "daysInShop": 11,
      "stints": 4,
-     "daysAway": 1339
+     "daysAway": 1340
     },
     {
      "id": "Wrap_283_Plasticine",
@@ -3119,7 +3119,7 @@
      "lastSeen": "2023-04-11",
      "daysInShop": 4,
      "stints": 4,
-     "daysAway": 1338
+     "daysAway": 1339
     },
     {
      "id": "Wrap_353_Nautical",
@@ -3134,7 +3134,7 @@
      "lastSeen": "2023-04-17",
      "daysInShop": 7,
      "stints": 7,
-     "daysAway": 1332
+     "daysAway": 1333
     },
     {
      "id": "Wrap_CoyoteTrail",
@@ -3149,7 +3149,7 @@
      "lastSeen": "2023-04-18",
      "daysInShop": 20,
      "stints": 3,
-     "daysAway": 1331
+     "daysAway": 1332
     },
     {
      "id": "Wrap_331_Hazard",
@@ -3164,7 +3164,7 @@
      "lastSeen": "2023-04-22",
      "daysInShop": 3,
      "stints": 3,
-     "daysAway": 1327
+     "daysAway": 1328
     },
     {
      "id": "Wrap_064_Raptor",
@@ -3179,7 +3179,7 @@
      "lastSeen": "2023-04-23",
      "daysInShop": 4,
      "stints": 3,
-     "daysAway": 1326
+     "daysAway": 1327
     },
     {
      "id": "Wrap_117_Asteroid",
@@ -3194,7 +3194,7 @@
      "lastSeen": "2023-04-28",
      "daysInShop": 5,
      "stints": 5,
-     "daysAway": 1321
+     "daysAway": 1322
     },
     {
      "id": "Wrap_231_TargetPractice",
@@ -3209,7 +3209,7 @@
      "lastSeen": "2023-05-01",
      "daysInShop": 4,
      "stints": 4,
-     "daysAway": 1318
+     "daysAway": 1319
     },
     {
      "id": "Wrap_028_DevilLace",
@@ -3224,7 +3224,7 @@
      "lastSeen": "2023-05-04",
      "daysInShop": 18,
      "stints": 16,
-     "daysAway": 1315
+     "daysAway": 1316
     },
     {
      "id": "Wrap_126_CircleFade",
@@ -3239,7 +3239,7 @@
      "lastSeen": "2023-05-12",
      "daysInShop": 4,
      "stints": 2,
-     "daysAway": 1307
+     "daysAway": 1308
     },
     {
      "id": "Wrap_Comp24",
@@ -3254,7 +3254,7 @@
      "lastSeen": "2023-05-15",
      "daysInShop": 5,
      "stints": 1,
-     "daysAway": 1304
+     "daysAway": 1305
     }
    ]
   },
@@ -3275,7 +3275,7 @@
      "lastSeen": "2019-08-07",
      "daysInShop": 3,
      "stints": 3,
-     "daysAway": 2681
+     "daysAway": 2682
     },
     {
      "id": "MusicPack_045_Carnaval",
@@ -3290,7 +3290,7 @@
      "lastSeen": "2020-02-25",
      "daysInShop": 1,
      "stints": 1,
-     "daysAway": 2479
+     "daysAway": 2480
     },
     {
      "id": "MusicPack_064_FortniteFright",
@@ -3305,7 +3305,7 @@
      "lastSeen": "2020-10-31",
      "daysInShop": 1,
      "stints": 1,
-     "daysAway": 2230
+     "daysAway": 2231
     },
     {
      "id": "MusicPack_066_ComicBookTrack",
@@ -3320,7 +3320,7 @@
      "lastSeen": "2020-12-01",
      "daysInShop": 2,
      "stints": 1,
-     "daysAway": 2199
+     "daysAway": 2200
     },
     {
      "id": "MusicPack_010_RunningMan",
@@ -3335,7 +3335,7 @@
      "lastSeen": "2021-02-15",
      "daysInShop": 4,
      "stints": 4,
-     "daysAway": 2123
+     "daysAway": 2124
     },
     {
      "id": "MusicPack_049_BalletSpinRemix",
@@ -3350,7 +3350,7 @@
      "lastSeen": "2021-03-11",
      "daysInShop": 2,
      "stints": 2,
-     "daysAway": 2099
+     "daysAway": 2100
     },
     {
      "id": "MusicPack_079_S16_Cine",
@@ -3365,7 +3365,7 @@
      "lastSeen": "2021-03-23",
      "daysInShop": 1,
      "stints": 1,
-     "daysAway": 2087
+     "daysAway": 2088
     },
     {
      "id": "MusicPack_060_TakeTheW",
@@ -3380,7 +3380,7 @@
      "lastSeen": "2021-04-28",
      "daysInShop": 3,
      "stints": 3,
-     "daysAway": 2051
+     "daysAway": 2052
     },
     {
      "id": "MusicPack_017_PhoneItIn",
@@ -3395,7 +3395,7 @@
      "lastSeen": "2021-06-01",
      "daysInShop": 14,
      "stints": 14,
-     "daysAway": 2017
+     "daysAway": 2018
     },
     {
      "id": "MusicPack_027_LasagnaDope",
@@ -3410,7 +3410,7 @@
      "lastSeen": "2021-06-13",
      "daysInShop": 13,
      "stints": 4,
-     "daysAway": 2005
+     "daysAway": 2006
     },
     {
      "id": "MusicPack_026_LasagnaChill",
@@ -3425,7 +3425,7 @@
      "lastSeen": "2021-06-13",
      "daysInShop": 13,
      "stints": 4,
-     "daysAway": 2005
+     "daysAway": 2006
     },
     {
      "id": "MusicPack_092_Cine",
@@ -3440,7 +3440,7 @@
      "lastSeen": "2021-06-27",
      "daysInShop": 1,
      "stints": 1,
-     "daysAway": 1991
+     "daysAway": 1992
     },
     {
      "id": "MusicPack_099_FNCS",
@@ -3455,7 +3455,7 @@
      "lastSeen": "2021-09-06",
      "daysInShop": 5,
      "stints": 1,
-     "daysAway": 1920
+     "daysAway": 1921
     },
     {
      "id": "MusicPack_041_Slick",
@@ -3470,7 +3470,7 @@
      "lastSeen": "2021-11-21",
      "daysInShop": 4,
      "stints": 4,
-     "daysAway": 1844
+     "daysAway": 1845
     },
     {
      "id": "MusicPack_113_S18_FNCS",
@@ -3485,7 +3485,7 @@
      "lastSeen": "2021-11-22",
      "daysInShop": 5,
      "stints": 1,
-     "daysAway": 1843
+     "daysAway": 1844
     },
     {
      "id": "MusicPack_106_Bistro_DQZH0",
@@ -3500,7 +3500,7 @@
      "lastSeen": "2021-11-28",
      "daysInShop": 2,
      "stints": 2,
-     "daysAway": 1837
+     "daysAway": 1838
     },
     {
      "id": "MusicPack_071_FortniteCarollingRemix",
@@ -3515,7 +3515,7 @@
      "lastSeen": "2021-12-20",
      "daysInShop": 6,
      "stints": 4,
-     "daysAway": 1815
+     "daysAway": 1816
     },
     {
      "id": "MusicPack_119_CH1_DefaultMusic",
@@ -3530,7 +3530,7 @@
      "lastSeen": "2022-01-31",
      "daysInShop": 1,
      "stints": 1,
-     "daysAway": 1773
+     "daysAway": 1774
     },
     {
      "id": "MusicPack_112_Uproar_59WME",
@@ -3545,7 +3545,7 @@
      "lastSeen": "2022-02-05",
      "daysInShop": 21,
      "stints": 2,
-     "daysAway": 1768
+     "daysAway": 1769
     },
     {
      "id": "MusicPack_125_S19_FNCS",
@@ -3560,7 +3560,7 @@
      "lastSeen": "2022-03-07",
      "daysInShop": 5,
      "stints": 1,
-     "daysAway": 1738
+     "daysAway": 1739
     },
     {
      "id": "MusicPack_126_Woman",
@@ -3575,7 +3575,7 @@
      "lastSeen": "2022-03-14",
      "daysInShop": 7,
      "stints": 1,
-     "daysAway": 1731
+     "daysAway": 1732
     },
     {
      "id": "MusicPack_131_MC",
@@ -3590,7 +3590,7 @@
      "lastSeen": "2022-05-01",
      "daysInShop": 3,
      "stints": 1,
-     "daysAway": 1683
+     "daysAway": 1684
     },
     {
      "id": "MusicPack_134_FNCS20",
@@ -3605,7 +3605,7 @@
      "lastSeen": "2022-05-30",
      "daysInShop": 5,
      "stints": 1,
-     "daysAway": 1654
+     "daysAway": 1655
     },
     {
      "id": "MusicPack_086_Hype",
@@ -3620,7 +3620,7 @@
      "lastSeen": "2022-06-07",
      "daysInShop": 5,
      "stints": 5,
-     "daysAway": 1646
+     "daysAway": 1647
     },
     {
      "id": "MusicPack_143_S21_FNCS",
@@ -3635,7 +3635,7 @@
      "lastSeen": "2022-08-17",
      "daysInShop": 7,
      "stints": 1,
-     "daysAway": 1575
+     "daysAway": 1576
     }
    ]
   },
@@ -3656,7 +3656,7 @@
      "lastSeen": "2020-05-28",
      "daysInShop": 3,
      "stints": 1,
-     "daysAway": 2386
+     "daysAway": 2387
     },
     {
      "id": "LSID_305_Downpour_CHB8O",
@@ -3671,7 +3671,7 @@
      "lastSeen": "2021-11-07",
      "daysInShop": 11,
      "stints": 6,
-     "daysAway": 1858
+     "daysAway": 1859
     },
     {
      "id": "LSID_367_Paperbag_3WGO8",
@@ -3686,7 +3686,7 @@
      "lastSeen": "2021-11-22",
      "daysInShop": 4,
      "stints": 1,
-     "daysAway": 1843
+     "daysAway": 1844
     },
     {
      "id": "LSID_350_CerealBoxParade",
@@ -3701,7 +3701,7 @@
      "lastSeen": "2021-11-25",
      "daysInShop": 2,
      "stints": 1,
-     "daysAway": 1840
+     "daysAway": 1841
     },
     {
      "id": "LSID_374_GuavaKey_IY0H9",
@@ -3716,7 +3716,7 @@
      "lastSeen": "2021-12-07",
      "daysInShop": 3,
      "stints": 1,
-     "daysAway": 1828
+     "daysAway": 1829
     },
     {
      "id": "LSID_405_FNCS_Iris",
@@ -3731,7 +3731,7 @@
      "lastSeen": "2022-03-07",
      "daysInShop": 5,
      "stints": 1,
-     "daysAway": 1738
+     "daysAway": 1739
     },
     {
      "id": "LoadingScreen_Sahara",
@@ -3746,7 +3746,7 @@
      "lastSeen": "2022-11-03",
      "daysInShop": 14,
      "stints": 1,
-     "daysAway": 1497
+     "daysAway": 1498
     },
     {
      "id": "LSID_372_Grandeur_UOK4E",
@@ -3761,7 +3761,7 @@
      "lastSeen": "2023-01-07",
      "daysInShop": 20,
      "stints": 4,
-     "daysAway": 1432
+     "daysAway": 1433
     },
     {
      "id": "LSID_421_SCRN_JourneyMentor",
@@ -3776,7 +3776,7 @@
      "lastSeen": "2023-02-12",
      "daysInShop": 10,
      "stints": 3,
-     "daysAway": 1396
+     "daysAway": 1397
     },
     {
      "id": "LSID_294_Alchemy_09U3R",
@@ -3791,7 +3791,7 @@
      "lastSeen": "2023-03-20",
      "daysInShop": 41,
      "stints": 4,
-     "daysAway": 1360
+     "daysAway": 1361
     },
     {
      "id": "LSID_323_Majesty_0P2RG",
@@ -3806,7 +3806,7 @@
      "lastSeen": "2023-04-13",
      "daysInShop": 42,
      "stints": 4,
-     "daysAway": 1336
+     "daysAway": 1337
     },
     {
      "id": "LoadingScreen_NightHawk",
@@ -3821,7 +3821,7 @@
      "lastSeen": "2023-04-24",
      "daysInShop": 14,
      "stints": 1,
-     "daysAway": 1325
+     "daysAway": 1326
     },
     {
      "id": "LoadingScreen_Stallion",
@@ -3836,7 +3836,7 @@
      "lastSeen": "2023-08-09",
      "daysInShop": 14,
      "stints": 2,
-     "daysAway": 1218
+     "daysAway": 1219
     },
     {
      "id": "LoadingScreen_Possession",
@@ -3851,7 +3851,7 @@
      "lastSeen": "2023-09-14",
      "daysInShop": 8,
      "stints": 7,
-     "daysAway": 1182
+     "daysAway": 1183
     },
     {
      "id": "LoadingScreen_Veiled",
@@ -3866,7 +3866,7 @@
      "lastSeen": "2023-10-02",
      "daysInShop": 13,
      "stints": 11,
-     "daysAway": 1164
+     "daysAway": 1165
     },
     {
      "id": "LoadingScreen_SCRN_Veiled",
@@ -3881,7 +3881,7 @@
      "lastSeen": "2023-10-02",
      "daysInShop": 13,
      "stints": 11,
-     "daysAway": 1164
+     "daysAway": 1165
     },
     {
      "id": "LoadingScreen_Mirage",
@@ -3896,7 +3896,7 @@
      "lastSeen": "2023-11-23",
      "daysInShop": 8,
      "stints": 6,
-     "daysAway": 1112
+     "daysAway": 1113
     },
     {
      "id": "LSID_287_BuffCatComic_JBE9O",
@@ -3911,7 +3911,7 @@
      "lastSeen": "2023-11-24",
      "daysInShop": 30,
      "stints": 28,
-     "daysAway": 1111
+     "daysAway": 1112
     },
     {
      "id": "LoadingScreen_Sunburst_KeyArt",
@@ -3926,7 +3926,7 @@
      "lastSeen": "2023-11-29",
      "daysInShop": 53,
      "stints": 6,
-     "daysAway": 1106
+     "daysAway": 1107
     },
     {
      "id": "LoadingScreen_HeadHunter",
@@ -3941,7 +3941,7 @@
      "lastSeen": "2024-04-02",
      "daysInShop": 12,
      "stints": 8,
-     "daysAway": 981
+     "daysAway": 982
     },
     {
      "id": "LoadingScreen_Mochi",
@@ -3956,7 +3956,7 @@
      "lastSeen": "2024-05-09",
      "daysInShop": 12,
      "stints": 11,
-     "daysAway": 944
+     "daysAway": 945
     },
     {
      "id": "LSID_477_RainbowRoyale",
@@ -3971,7 +3971,7 @@
      "lastSeen": "2024-07-02",
      "daysInShop": 29,
      "stints": 4,
-     "daysAway": 890
+     "daysAway": 891
     },
     {
      "id": "LSID_473_Barium",
@@ -3986,7 +3986,7 @@
      "lastSeen": "2024-07-21",
      "daysInShop": 7,
      "stints": 5,
-     "daysAway": 871
+     "daysAway": 872
     },
     {
      "id": "LoadingScreen_BoneMarrow",
@@ -4001,7 +4001,7 @@
      "lastSeen": "2024-08-02",
      "daysInShop": 14,
      "stints": 7,
-     "daysAway": 859
+     "daysAway": 860
     },
     {
      "id": "LoadingScreen_ArcticIce",
@@ -4016,7 +4016,7 @@
      "lastSeen": "2024-08-16",
      "daysInShop": 40,
      "stints": 6,
-     "daysAway": 845
+     "daysAway": 846
     }
    ]
   },
@@ -4037,7 +4037,7 @@
      "lastSeen": "2025-01-30",
      "daysInShop": 1,
      "stints": 1,
-     "daysAway": 678
+     "daysAway": 679
     },
     {
      "id": "CarBody_Sassy",
@@ -4052,7 +4052,7 @@
      "lastSeen": "2025-03-25",
      "daysInShop": 28,
      "stints": 3,
-     "daysAway": 624
+     "daysAway": 625
     }
    ]
   },
@@ -4073,7 +4073,7 @@
      "lastSeen": "2024-08-17",
      "daysInShop": 2,
      "stints": 1,
-     "daysAway": 844
+     "daysAway": 845
     },
     {
      "id": "ID_Skin_Octane_Lightning",
@@ -4088,7 +4088,7 @@
      "lastSeen": "2024-08-17",
      "daysInShop": 2,
      "stints": 1,
-     "daysAway": 844
+     "daysAway": 845
     },
     {
      "id": "ID_Skin_Octane_Stripes",
@@ -4103,7 +4103,7 @@
      "lastSeen": "2024-08-17",
      "daysInShop": 2,
      "stints": 1,
-     "daysAway": 844
+     "daysAway": 845
     },
     {
      "id": "ID_Skin_Octane_Wings",
@@ -4118,7 +4118,7 @@
      "lastSeen": "2024-08-17",
      "daysInShop": 2,
      "stints": 1,
-     "daysAway": 844
+     "daysAway": 845
     },
     {
      "id": "CarSkin_SassyFlames",
@@ -4133,7 +4133,7 @@
      "lastSeen": "2025-03-25",
      "daysInShop": 28,
      "stints": 3,
-     "daysAway": 624
+     "daysAway": 625
     },
     {
      "id": "CarSkin_SassyLightning",
@@ -4148,7 +4148,7 @@
      "lastSeen": "2025-03-25",
      "daysInShop": 28,
      "stints": 3,
-     "daysAway": 624
+     "daysAway": 625
     },
     {
      "id": "CarSkin_SassyStripes",
@@ -4163,7 +4163,7 @@
      "lastSeen": "2025-03-25",
      "daysInShop": 28,
      "stints": 3,
-     "daysAway": 624
+     "daysAway": 625
     },
     {
      "id": "CarSkin_SassyWings",
@@ -4178,7 +4178,7 @@
      "lastSeen": "2025-03-25",
      "daysInShop": 28,
      "stints": 3,
-     "daysAway": 624
+     "daysAway": 625
     }
    ]
   },
@@ -4199,7 +4199,7 @@
      "lastSeen": "2024-08-22",
      "daysInShop": 15,
      "stints": 1,
-     "daysAway": 839
+     "daysAway": 840
     },
     {
      "id": "Wheel_Law",
@@ -4214,7 +4214,7 @@
      "lastSeen": "2024-08-22",
      "daysInShop": 15,
      "stints": 1,
-     "daysAway": 839
+     "daysAway": 840
     },
     {
      "id": "Wheel_SassyA",
@@ -4229,7 +4229,7 @@
      "lastSeen": "2025-03-25",
      "daysInShop": 28,
      "stints": 3,
-     "daysAway": 624
+     "daysAway": 625
     },
     {
      "id": "Wheel_Gray",
@@ -4244,7 +4244,7 @@
      "lastSeen": "2025-06-06",
      "daysInShop": 20,
      "stints": 2,
-     "daysAway": 551
+     "daysAway": 552
     },
     {
      "id": "Wheel_Aglet02",
@@ -4259,7 +4259,7 @@
      "lastSeen": "2025-07-09",
      "daysInShop": 14,
      "stints": 1,
-     "daysAway": 518
+     "daysAway": 519
     },
     {
      "id": "Wheel_Aglet05",
@@ -4274,7 +4274,7 @@
      "lastSeen": "2025-07-09",
      "daysInShop": 14,
      "stints": 1,
-     "daysAway": 518
+     "daysAway": 519
     },
     {
      "id": "Wheel_Aglet04",
@@ -4289,7 +4289,7 @@
      "lastSeen": "2025-07-09",
      "daysInShop": 14,
      "stints": 1,
-     "daysAway": 518
+     "daysAway": 519
     },
     {
      "id": "Wheel_Aglet03",
@@ -4304,7 +4304,7 @@
      "lastSeen": "2025-07-09",
      "daysInShop": 14,
      "stints": 1,
-     "daysAway": 518
+     "daysAway": 519
     }
    ]
   },
@@ -4325,7 +4325,7 @@
      "lastSeen": "2024-02-13",
      "daysInShop": 7,
      "stints": 1,
-     "daysAway": 1030
+     "daysAway": 1031
     },
     {
      "id": "ID_Booster_Starbeam",
@@ -4340,7 +4340,7 @@
      "lastSeen": "2024-02-13",
      "daysInShop": 7,
      "stints": 1,
-     "daysAway": 1030
+     "daysAway": 1031
     },
     {
      "id": "ID_Booster_AW",
@@ -4355,7 +4355,7 @@
      "lastSeen": "2024-08-22",
      "daysInShop": 15,
      "stints": 1,
-     "daysAway": 839
+     "daysAway": 840
     },
     {
      "id": "ID_Booster_Pumpkin",
@@ -4370,7 +4370,7 @@
      "lastSeen": "2024-11-01",
      "daysInShop": 17,
      "stints": 1,
-     "daysAway": 768
+     "daysAway": 769
     },
     {
      "id": "ID_Booster_Meteors",
@@ -4385,7 +4385,7 @@
      "lastSeen": "2024-12-10",
      "daysInShop": 9,
      "stints": 1,
-     "daysAway": 729
+     "daysAway": 730
     },
     {
      "id": "ID_Booster_EvilOrnament02",
@@ -4400,7 +4400,7 @@
      "lastSeen": "2025-05-16",
      "daysInShop": 14,
      "stints": 1,
-     "daysAway": 572
+     "daysAway": 573
     },
     {
      "id": "ID_Booster_Gray",
@@ -4415,7 +4415,7 @@
      "lastSeen": "2025-06-06",
      "daysInShop": 20,
      "stints": 2,
-     "daysAway": 551
+     "daysAway": 552
     }
    ]
   },
@@ -4436,7 +4436,7 @@
      "lastSeen": "2024-08-02",
      "daysInShop": 1,
      "stints": 1,
-     "daysAway": 859
+     "daysAway": 860
     },
     {
      "id": "sid_placeholder_475",
@@ -4451,7 +4451,7 @@
      "lastSeen": "2025-01-07",
      "daysInShop": 18,
      "stints": 1,
-     "daysAway": 701
+     "daysAway": 702
     },
     {
      "id": "sid_placeholder_138",
@@ -4466,7 +4466,7 @@
      "lastSeen": "2025-01-23",
      "daysInShop": 50,
      "stints": 7,
-     "daysAway": 685
+     "daysAway": 686
     },
     {
      "id": "sid_placeholder_527",
@@ -4481,7 +4481,7 @@
      "lastSeen": "2025-02-28",
      "daysInShop": 1,
      "stints": 1,
-     "daysAway": 649
+     "daysAway": 650
     },
     {
      "id": "sid_placeholder_525",
@@ -4496,7 +4496,7 @@
      "lastSeen": "2025-04-01",
      "daysInShop": 7,
      "stints": 1,
-     "daysAway": 617
+     "daysAway": 618
     },
     {
      "id": "sid_placeholder_583",
@@ -4511,7 +4511,7 @@
      "lastSeen": "2025-05-15",
      "daysInShop": 3,
      "stints": 1,
-     "daysAway": 573
+     "daysAway": 574
     }
    ]
   },
@@ -4532,7 +4532,7 @@
      "lastSeen": "2024-03-24",
      "daysInShop": 11,
      "stints": 1,
-     "daysAway": 990
+     "daysAway": 991
     },
     {
      "id": "Sparks_Guitar_ShakeCrunch",
@@ -4547,7 +4547,7 @@
      "lastSeen": "2025-02-28",
      "daysInShop": 20,
      "stints": 3,
-     "daysAway": 649
+     "daysAway": 650
     },
     {
      "id": "Sparks_Guitar_BandageTime",
@@ -4562,7 +4562,7 @@
      "lastSeen": "2025-03-31",
      "daysInShop": 10,
      "stints": 2,
-     "daysAway": 618
+     "daysAway": 619
     },
     {
      "id": "Sparks_Guitar_PastaSauce",
@@ -4577,7 +4577,7 @@
      "lastSeen": "2025-04-21",
      "daysInShop": 7,
      "stints": 2,
-     "daysAway": 597
+     "daysAway": 598
     },
     {
      "id": "Sparks_Guitar_WidePlane",
@@ -4592,7 +4592,7 @@
      "lastSeen": "2025-05-10",
      "daysInShop": 8,
      "stints": 2,
-     "daysAway": 578
+     "daysAway": 579
     },
     {
      "id": "Sparks_Guitar_PCB",
@@ -4607,7 +4607,7 @@
      "lastSeen": "2025-05-17",
      "daysInShop": 22,
      "stints": 6,
-     "daysAway": 571
+     "daysAway": 572
     },
     {
      "id": "Sparks_Guitar_Insectoid",
@@ -4622,7 +4622,7 @@
      "lastSeen": "2025-07-05",
      "daysInShop": 35,
      "stints": 8,
-     "daysAway": 522
+     "daysAway": 523
     },
     {
      "id": "Sparks_Guitar_PlasticGradient",
@@ -4637,7 +4637,7 @@
      "lastSeen": "2025-07-07",
      "daysInShop": 1,
      "stints": 1,
-     "daysAway": 520
+     "daysAway": 521
     },
     {
      "id": "Sparks_Guitar_QuietPeanuts",
@@ -4652,7 +4652,7 @@
      "lastSeen": "2025-07-15",
      "daysInShop": 62,
      "stints": 8,
-     "daysAway": 512
+     "daysAway": 513
     }
    ]
   },
@@ -4673,7 +4673,7 @@
      "lastSeen": "2024-03-24",
      "daysInShop": 11,
      "stints": 1,
-     "daysAway": 990
+     "daysAway": 991
     },
     {
      "id": "Sparks_Bass_SpeedDial",
@@ -4688,7 +4688,7 @@
      "lastSeen": "2025-02-10",
      "daysInShop": 7,
      "stints": 2,
-     "daysAway": 667
+     "daysAway": 668
     },
     {
      "id": "Sparks_Bass_PastaSauce",
@@ -4703,7 +4703,7 @@
      "lastSeen": "2025-04-16",
      "daysInShop": 83,
      "stints": 6,
-     "daysAway": 602
+     "daysAway": 603
     },
     {
      "id": "Sparks_Bass_Jungle",
@@ -4718,7 +4718,7 @@
      "lastSeen": "2025-06-30",
      "daysInShop": 67,
      "stints": 14,
-     "daysAway": 527
+     "daysAway": 528
     },
     {
      "id": "Sparks_Bass_MarkOne",
@@ -4733,7 +4733,7 @@
      "lastSeen": "2025-07-01",
      "daysInShop": 21,
      "stints": 7,
-     "daysAway": 526
+     "daysAway": 527
     },
     {
      "id": "Sparks_Bass_PowerfulDozen",
@@ -4748,7 +4748,7 @@
      "lastSeen": "2025-07-15",
      "daysInShop": 62,
      "stints": 8,
-     "daysAway": 512
+     "daysAway": 513
     }
    ]
   },
@@ -4769,7 +4769,7 @@
      "lastSeen": "2024-10-15",
      "daysInShop": 5,
      "stints": 1,
-     "daysAway": 785
+     "daysAway": 786
     },
     {
      "id": "Sparks_Drum_Orb",
@@ -4784,7 +4784,7 @@
      "lastSeen": "2025-03-14",
      "daysInShop": 9,
      "stints": 2,
-     "daysAway": 635
+     "daysAway": 636
     },
     {
      "id": "Sparks_Drum_FanFavorite",
@@ -4799,7 +4799,7 @@
      "lastSeen": "2025-03-26",
      "daysInShop": 4,
      "stints": 1,
-     "daysAway": 623
+     "daysAway": 624
     },
     {
      "id": "Sparks_Drum_WidePlane",
@@ -4814,7 +4814,7 @@
      "lastSeen": "2025-05-10",
      "daysInShop": 28,
      "stints": 3,
-     "daysAway": 578
+     "daysAway": 579
     },
     {
      "id": "Sparks_Drum_HoneyBear",
@@ -4829,7 +4829,7 @@
      "lastSeen": "2025-05-19",
      "daysInShop": 5,
      "stints": 2,
-     "daysAway": 569
+     "daysAway": 570
     },
     {
      "id": "Sparks_Drum_CheckMate",
@@ -4844,7 +4844,7 @@
      "lastSeen": "2025-06-04",
      "daysInShop": 32,
      "stints": 9,
-     "daysAway": 553
+     "daysAway": 554
     },
     {
      "id": "Sparks_Drum_CeremonialGuard",
@@ -4859,7 +4859,7 @@
      "lastSeen": "2025-06-29",
      "daysInShop": 37,
      "stints": 9,
-     "daysAway": 528
+     "daysAway": 529
     },
     {
      "id": "Sparks_Drum_Insectoid",
@@ -4874,7 +4874,7 @@
      "lastSeen": "2025-07-03",
      "daysInShop": 41,
      "stints": 9,
-     "daysAway": 524
+     "daysAway": 525
     },
     {
      "id": "Sparks_Drum_Jungle",
@@ -4889,7 +4889,7 @@
      "lastSeen": "2025-07-04",
      "daysInShop": 14,
      "stints": 6,
-     "daysAway": 523
+     "daysAway": 524
     },
     {
      "id": "Sparks_Drum_SpaceAge",
@@ -4904,7 +4904,7 @@
      "lastSeen": "2025-07-10",
      "daysInShop": 7,
      "stints": 3,
-     "daysAway": 517
+     "daysAway": 518
     },
     {
      "id": "Sparks_Drum_PlasticGradient",
@@ -4919,7 +4919,7 @@
      "lastSeen": "2025-07-12",
      "daysInShop": 1,
      "stints": 1,
-     "daysAway": 515
+     "daysAway": 516
     },
     {
      "id": "Sparks_Drum_JunkPunk",
@@ -4934,7 +4934,7 @@
      "lastSeen": "2025-07-19",
      "daysInShop": 12,
      "stints": 5,
-     "daysAway": 508
+     "daysAway": 509
     }
    ]
   },
@@ -4955,7 +4955,7 @@
      "lastSeen": "2025-04-21",
      "daysInShop": 7,
      "stints": 2,
-     "daysAway": 597
+     "daysAway": 598
     },
     {
      "id": "Sparks_Keytar_Insectoid",
@@ -4970,7 +4970,7 @@
      "lastSeen": "2025-05-09",
      "daysInShop": 18,
      "stints": 5,
-     "daysAway": 579
+     "daysAway": 580
     },
     {
      "id": "Sparks_Keytar_WidePlane",
@@ -4985,7 +4985,7 @@
      "lastSeen": "2025-05-10",
      "daysInShop": 32,
      "stints": 4,
-     "daysAway": 578
+     "daysAway": 579
     },
     {
      "id": "Sparks_Keytar_PhoneCharger",
@@ -5000,7 +5000,7 @@
      "lastSeen": "2025-05-20",
      "daysInShop": 7,
      "stints": 2,
-     "daysAway": 568
+     "daysAway": 569
     },
     {
      "id": "Sparks_Keytar_Wafer",
@@ -5015,7 +5015,7 @@
      "lastSeen": "2025-06-25",
      "daysInShop": 36,
      "stints": 8,
-     "daysAway": 532
+     "daysAway": 533
     },
     {
      "id": "Sparks_Keytar_QualityCreek",
@@ -5030,7 +5030,7 @@
      "lastSeen": "2025-07-15",
      "daysInShop": 62,
      "stints": 8,
-     "daysAway": 512
+     "daysAway": 513
     },
     {
      "id": "Sparks_Keytar_DrinkUp",
@@ -5045,7 +5045,7 @@
      "lastSeen": "2025-07-19",
      "daysInShop": 10,
      "stints": 3,
-     "daysAway": 508
+     "daysAway": 509
     }
    ]
   },
@@ -5066,7 +5066,7 @@
      "lastSeen": "2025-02-10",
      "daysInShop": 7,
      "stints": 2,
-     "daysAway": 667
+     "daysAway": 668
     },
     {
      "id": "Sparks_Mic_ElegantLily_Plush",
@@ -5081,7 +5081,7 @@
      "lastSeen": "2025-03-26",
      "daysInShop": 74,
      "stints": 2,
-     "daysAway": 623
+     "daysAway": 624
     },
     {
      "id": "Sparks_Mic_PastaSauce",
@@ -5096,7 +5096,7 @@
      "lastSeen": "2025-04-16",
      "daysInShop": 83,
      "stints": 6,
-     "daysAway": 602
+     "daysAway": 603
     },
     {
      "id": "Sparks_Mic_PhoneCharger",
@@ -5111,7 +5111,7 @@
      "lastSeen": "2025-05-20",
      "daysInShop": 7,
      "stints": 2,
-     "daysAway": 568
+     "daysAway": 569
     },
     {
      "id": "Sparks_Mic_NewSchool",
@@ -5126,7 +5126,7 @@
      "lastSeen": "2025-07-13",
      "daysInShop": 9,
      "stints": 3,
-     "daysAway": 514
+     "daysAway": 515
     },
     {
      "id": "Sparks_Mic_JoyfulGrin",
@@ -5141,7 +5141,7 @@
      "lastSeen": "2025-07-15",
      "daysInShop": 63,
      "stints": 9,
-     "daysAway": 512
+     "daysAway": 513
     },
     {
      "id": "Sparks_InflateMate_Mic",
@@ -5156,7 +5156,7 @@
      "lastSeen": "2025-07-21",
      "daysInShop": 3,
      "stints": 1,
-     "daysAway": 506
+     "daysAway": 507
     },
     {
      "id": "Sparks_Mic_IceWater",
@@ -5171,7 +5171,7 @@
      "lastSeen": "2025-07-22",
      "daysInShop": 9,
      "stints": 3,
-     "daysAway": 505
+     "daysAway": 506
     }
    ]
   },
@@ -5192,7 +5192,7 @@
      "lastSeen": "2024-08-13",
      "daysInShop": 55,
      "stints": 8,
-     "daysAway": 848
+     "daysAway": 849
     },
     {
      "id": "JBSID_LK_Castle_Large_01",
@@ -5207,7 +5207,7 @@
      "lastSeen": "2024-08-13",
      "daysInShop": 55,
      "stints": 8,
-     "daysAway": 848
+     "daysAway": 849
     },
     {
      "id": "JBSID_LK_Keep_Medium_01",
@@ -5222,7 +5222,7 @@
      "lastSeen": "2024-08-13",
      "daysInShop": 55,
      "stints": 8,
-     "daysAway": 848
+     "daysAway": 849
     },
     {
      "id": "JBSID_LK_Def_Tower_Small_01",
@@ -5237,7 +5237,7 @@
      "lastSeen": "2024-08-13",
      "daysInShop": 55,
      "stints": 8,
-     "daysAway": 848
+     "daysAway": 849
     },
     {
      "id": "JBSID_LK_Def_TowerCrnStair_Small_01",
@@ -5252,7 +5252,7 @@
      "lastSeen": "2024-08-13",
      "daysInShop": 55,
      "stints": 8,
-     "daysAway": 848
+     "daysAway": 849
     },
     {
      "id": "JBSID_LK_Def_Wall_Small_01",
@@ -5267,7 +5267,7 @@
      "lastSeen": "2024-08-13",
      "daysInShop": 55,
      "stints": 8,
-     "daysAway": 848
+     "daysAway": 849
     },
     {
      "id": "JBSID_LK_Def_Corner_Small_01",
@@ -5282,7 +5282,7 @@
      "lastSeen": "2024-08-13",
      "daysInShop": 55,
      "stints": 8,
-     "daysAway": 848
+     "daysAway": 849
     },
     {
      "id": "JBSID_LK_Def_WallStair_Small_01",
@@ -5297,7 +5297,7 @@
      "lastSeen": "2024-08-13",
      "daysInShop": 55,
      "stints": 8,
-     "daysAway": 848
+     "daysAway": 849
     },
     {
      "id": "JBSID_DB_ShopMed_01",
@@ -5312,7 +5312,7 @@
      "lastSeen": "2024-08-24",
      "daysInShop": 69,
      "stints": 10,
-     "daysAway": 837
+     "daysAway": 838
     },
     {
      "id": "JBSID_LK_WizardTower_Medium_01",
@@ -5327,7 +5327,7 @@
      "lastSeen": "2025-03-19",
      "daysInShop": 69,
      "stints": 10,
-     "daysAway": 630
+     "daysAway": 631
     },
     {
      "id": "JBSID_LK_Workshop_Medium_01",
@@ -5342,7 +5342,7 @@
      "lastSeen": "2025-03-19",
      "daysInShop": 69,
      "stints": 10,
-     "daysAway": 630
+     "daysAway": 631
     },
     {
      "id": "JBSID_NYA_Apartment_01",
@@ -5357,7 +5357,7 @@
      "lastSeen": "2025-03-26",
      "daysInShop": 28,
      "stints": 3,
-     "daysAway": 623
+     "daysAway": 624
     },
     {
      "id": "JBSID_NPB_TheDailyBugle",
@@ -5372,7 +5372,7 @@
      "lastSeen": "2025-03-26",
      "daysInShop": 28,
      "stints": 3,
-     "daysAway": 623
+     "daysAway": 624
     },
     {
      "id": "JBSID_DB_ShopMed_02",
@@ -5387,7 +5387,7 @@
      "lastSeen": "2025-06-05",
      "daysInShop": 88,
      "stints": 13,
-     "daysAway": 552
+     "daysAway": 553
     },
     {
      "id": "JBSID_DB_ShopSm_01",
@@ -5402,7 +5402,7 @@
      "lastSeen": "2025-06-05",
      "daysInShop": 88,
      "stints": 13,
-     "daysAway": 552
+     "daysAway": 553
     }
    ]
   },
@@ -5423,7 +5423,7 @@
      "lastSeen": "2024-08-13",
      "daysInShop": 55,
      "stints": 8,
-     "daysAway": 848
+     "daysAway": 849
     },
     {
      "id": "JBPID_LK_DefWell",
@@ -5438,7 +5438,7 @@
      "lastSeen": "2024-08-13",
      "daysInShop": 55,
      "stints": 8,
-     "daysAway": 848
+     "daysAway": 849
     },
     {
      "id": "JBPID_LK_DefFlags",
@@ -5453,7 +5453,7 @@
      "lastSeen": "2024-08-13",
      "daysInShop": 55,
      "stints": 8,
-     "daysAway": 848
+     "daysAway": 849
     },
     {
      "id": "JBPID_LK_Def",
@@ -5468,7 +5468,7 @@
      "lastSeen": "2024-08-13",
      "daysInShop": 55,
      "stints": 8,
-     "daysAway": 848
+     "daysAway": 849
     },
     {
      "id": "JBPID_PT_CaptainsCabin",
@@ -5483,7 +5483,7 @@
      "lastSeen": "2024-09-03",
      "daysInShop": 15,
      "stints": 2,
-     "daysAway": 827
+     "daysAway": 828
     },
     {
      "id": "JBPID_PT_SeaportStyle",
@@ -5498,7 +5498,7 @@
      "lastSeen": "2024-09-03",
      "daysInShop": 15,
      "stints": 2,
-     "daysAway": 827
+     "daysAway": 828
     },
     {
      "id": "JBPID_COL_WeaponXBedroom",
@@ -5513,7 +5513,7 @@
      "lastSeen": "2024-10-04",
      "daysInShop": 14,
      "stints": 1,
-     "daysAway": 796
+     "daysAway": 797
     },
     {
      "id": "JBPID_COL_WeaponXLaboratory",
@@ -5528,7 +5528,7 @@
      "lastSeen": "2024-10-04",
      "daysInShop": 14,
      "stints": 1,
-     "daysAway": 796
+     "daysAway": 797
     },
     {
      "id": "JBPID_COL_WeaponXLaboratoryBroken",
@@ -5543,7 +5543,7 @@
      "lastSeen": "2024-10-04",
      "daysInShop": 14,
      "stints": 1,
-     "daysAway": 796
+     "daysAway": 797
     },
     {
      "id": "JBPID_BBS_BattleBusBedroom",
@@ -5558,7 +5558,7 @@
      "lastSeen": "2024-10-11",
      "daysInShop": 10,
      "stints": 1,
-     "daysAway": 789
+     "daysAway": 790
     },
     {
      "id": "JBPID_BBS_BattleBusBreakroom",
@@ -5573,7 +5573,7 @@
      "lastSeen": "2024-10-11",
      "daysInShop": 10,
      "stints": 1,
-     "daysAway": 789
+     "daysAway": 790
     },
     {
      "id": "JBPID_LK_Workshop",
@@ -5588,7 +5588,7 @@
      "lastSeen": "2025-03-19",
      "daysInShop": 69,
      "stints": 10,
-     "daysAway": 630
+     "daysAway": 631
     },
     {
      "id": "JBPID_LK_WizardTower",
@@ -5603,7 +5603,7 @@
      "lastSeen": "2025-03-19",
      "daysInShop": 69,
      "stints": 10,
-     "daysAway": 630
+     "daysAway": 631
     },
     {
      "id": "JBPID_NPB_Essentials",
@@ -5618,7 +5618,7 @@
      "lastSeen": "2025-03-26",
      "daysInShop": 28,
      "stints": 3,
-     "daysAway": 623
+     "daysAway": 624
     },
     {
      "id": "JBPID_NPB_AssistantsOffice",
@@ -5633,7 +5633,7 @@
      "lastSeen": "2025-03-26",
      "daysInShop": 28,
      "stints": 3,
-     "daysAway": 623
+     "daysAway": 624
     },
     {
      "id": "JBPID_NYA_FriendlyNeighborhoodBodega",
@@ -5648,7 +5648,7 @@
      "lastSeen": "2025-03-26",
      "daysInShop": 28,
      "stints": 3,
-     "daysAway": 623
+     "daysAway": 624
     },
     {
      "id": "JBPID_NYA_FriendlyNeighborhoodEssentials",
@@ -5663,7 +5663,7 @@
      "lastSeen": "2025-03-26",
      "daysInShop": 28,
      "stints": 3,
-     "daysAway": 623
+     "daysAway": 624
     },
     {
      "id": "JBPID_NPB_JamesonsOffice",
@@ -5678,7 +5678,7 @@
      "lastSeen": "2025-03-26",
      "daysInShop": 28,
      "stints": 3,
-     "daysAway": 623
+     "daysAway": 624
     },
     {
      "id": "JBPID_NPB_Mailroom",
@@ -5693,7 +5693,7 @@
      "lastSeen": "2025-03-26",
      "daysInShop": 28,
      "stints": 3,
-     "daysAway": 623
+     "daysAway": 624
     },
     {
      "id": "JBPID_NYA_SpiderDen",
@@ -5708,7 +5708,7 @@
      "lastSeen": "2025-03-26",
      "daysInShop": 28,
      "stints": 3,
-     "daysAway": 623
+     "daysAway": 624
     },
     {
      "id": "JBPID_NYA_SpideyInTheCity",
@@ -5723,7 +5723,7 @@
      "lastSeen": "2025-03-26",
      "daysInShop": 28,
      "stints": 3,
-     "daysAway": 623
+     "daysAway": 624
     },
     {
      "id": "JBPID_NPB_Lobby",
@@ -5738,7 +5738,7 @@
      "lastSeen": "2025-03-26",
      "daysInShop": 28,
      "stints": 3,
-     "daysAway": 623
+     "daysAway": 624
     },
     {
      "id": "JBPID_DB_Restaurant",
@@ -5753,7 +5753,7 @@
      "lastSeen": "2025-06-05",
      "daysInShop": 88,
      "stints": 13,
-     "daysAway": 552
+     "daysAway": 553
     },
     {
      "id": "JBPID_DB_Kitchen",
@@ -5768,7 +5768,7 @@
      "lastSeen": "2025-06-05",
      "daysInShop": 88,
      "stints": 13,
-     "daysAway": 552
+     "daysAway": 553
     },
     {
      "id": "JBPID_DB_Outdoor",
@@ -5783,934 +5783,528 @@
      "lastSeen": "2025-06-05",
      "daysInShop": 88,
      "stints": 13,
-     "daysAway": 552
+     "daysAway": 553
     }
    ]
   }
  ],
  "today": [
   {
-   "id": "Pickaxe_ID_155_ValentinesFrozen",
-   "name": "Cold Hearted",
+   "id": "Pickaxe_ID_472_TeriyakiFishPrincessFemale",
+   "name": "Water Wand",
    "type": "Pickaxe",
    "category": "Pickaxes",
-   "rarity": "Frozen Series",
-   "series": "Frozen Series",
-   "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_155_valentinesfrozen/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2025-12-18",
-   "daysAway": 356,
-   "stints": 4,
-   "rare": false
-  },
-  {
-   "id": "Pickaxe_ID_156_RavenQuillFrozen",
-   "name": "Frozen Beak",
-   "type": "Pickaxe",
-   "category": "Pickaxes",
-   "rarity": "Frozen Series",
-   "series": "Frozen Series",
-   "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_156_ravenquillfrozen/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2025-12-18",
-   "daysAway": 356,
-   "stints": 3,
-   "rare": false
-  },
-  {
-   "id": "Glider_ID_119_ReaperFrozen",
-   "name": "Frozen Feathers",
-   "type": "Glider",
-   "category": "Gliders",
-   "rarity": "Frozen Series",
-   "series": "Frozen Series",
-   "image": "https://fortnite-api.com/images/cosmetics/br/glider_id_119_reaperfrozen/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2025-12-18",
-   "daysAway": 356,
-   "stints": 3,
-   "rare": false
-  },
-  {
-   "id": "Shoes_NumbGulpThimble",
-   "name": "Converse Chuck 70 Hi Canvas 'Enamel Red'",
-   "type": "Shoes",
-   "category": "Kicks",
-   "rarity": "Uncommon",
+   "rarity": "Rare",
    "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/shoes_numbgulpthimble/smallicon.png",
+   "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_472_teriyakifishprincessfemale/smallicon.png",
    "isNew": false,
-   "lastSeenBefore": "2026-01-29",
-   "daysAway": 314,
-   "stints": 4,
-   "rare": false
+   "lastSeenBefore": "2024-12-23",
+   "daysAway": 717,
+   "stints": 7,
+   "rare": true
   },
   {
-   "id": "Wrap_Virtuous",
-   "name": "Silver Dirge",
+   "id": "Wrap_347_TeriyakiFishPrincess",
+   "name": "Aqua Royal",
    "type": "Wrap",
    "category": "Wraps",
-   "rarity": "Uncommon",
+   "rarity": "Rare",
    "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/wrap_virtuous/smallicon.png",
+   "image": "https://fortnite-api.com/images/cosmetics/br/wrap_347_teriyakifishprincess/smallicon.png",
    "isNew": false,
-   "lastSeenBefore": "2026-02-19",
-   "daysAway": 293,
-   "stints": 16,
-   "rare": false
+   "lastSeenBefore": "2024-12-23",
+   "daysAway": 717,
+   "stints": 8,
+   "rare": true
   },
   {
-   "id": "Wrap_GreenGlass",
-   "name": "Viridescent",
-   "type": "Wrap",
-   "category": "Wraps",
-   "rarity": "Uncommon",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/wrap_greenglass/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-02-23",
-   "daysAway": 289,
-   "stints": 14,
-   "rare": false
-  },
-  {
-   "id": "Backpack_LunarGum",
-   "name": "Shot Rock Tote",
+   "id": "Backpack_MetroPunk",
+   "name": "Arctic Hardcase",
    "type": "Back Bling",
    "category": "Back Blings",
    "rarity": "Rare",
    "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/backpack_lunargum/smallicon.png",
+   "image": "https://fortnite-api.com/images/cosmetics/br/backpack_metropunk/smallicon.png",
    "isNew": false,
-   "lastSeenBefore": "2026-05-17",
-   "daysAway": 206,
-   "stints": 3,
-   "rare": false
+   "lastSeenBefore": "2025-05-12",
+   "daysAway": 577,
+   "stints": 2,
+   "rare": true
   },
   {
-   "id": "Character_LunarGum",
-   "name": "Froststorm Bomber",
+   "id": "Pickaxe_MetroPunk",
+   "name": "Arctic Cutter",
+   "type": "Pickaxe",
+   "category": "Pickaxes",
+   "rarity": "Rare",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_metropunk/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2025-05-12",
+   "daysAway": 577,
+   "stints": 2,
+   "rare": true
+  },
+  {
+   "id": "Character_MetroPunk",
+   "name": "Snowcarver",
    "type": "Outfit",
    "category": "Outfits",
    "rarity": "Epic",
    "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/character_lunargum/smallicon.png",
+   "image": "https://fortnite-api.com/images/cosmetics/br/character_metropunk/smallicon.png",
    "isNew": false,
-   "lastSeenBefore": "2026-05-28",
-   "daysAway": 195,
-   "stints": 7,
+   "lastSeenBefore": "2025-12-29",
+   "daysAway": 346,
+   "stints": 3,
    "rare": false
   },
   {
-   "id": "EID_Noodles_X6R9E",
-   "name": "Chicken Wing It",
+   "id": "Pickaxe_IceRetreat",
+   "name": "Icy Peace Axes",
+   "type": "Pickaxe",
+   "category": "Pickaxes",
+   "rarity": "Uncommon",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_iceretreat/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-07-05",
+   "daysAway": 158,
+   "stints": 12,
+   "rare": false
+  },
+  {
+   "id": "Backpack_ClaimReflect_DrumStick",
+   "name": "Warthog Beat",
+   "type": "Back Bling",
+   "category": "Back Blings",
+   "rarity": "Gaming Legends Series",
+   "series": "Gaming Legends Series",
+   "image": "https://fortnite-api.com/images/cosmetics/br/backpack_claimreflect_drumstick/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-08-31",
+   "daysAway": 101,
+   "stints": 4,
+   "rare": false
+  },
+  {
+   "id": "Pickaxe_ClaimReflect_DrumStick",
+   "name": "Warthog Beat",
+   "type": "Pickaxe",
+   "category": "Pickaxes",
+   "rarity": "Gaming Legends Series",
+   "series": "Gaming Legends Series",
+   "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_claimreflect_drumstick/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-08-31",
+   "daysAway": 101,
+   "stints": 4,
+   "rare": false
+  },
+  {
+   "id": "Sparks_ClaimReflect_DrumKit",
+   "name": "Warthog Beat",
+   "type": "Drums",
+   "category": "Drums",
+   "rarity": "Gaming Legends Series",
+   "series": "Gaming Legends Series",
+   "image": "https://fortnite-api.com/images/cosmetics/instruments/sparks_claimreflect_drumkit/small.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-08-31",
+   "daysAway": 101,
+   "stints": 4,
+   "rare": false
+  },
+  {
+   "id": "EID_Jupiter_7JZ9R",
+   "name": "Lil' Warthog",
    "type": "Emote",
    "category": "Emotes",
-   "rarity": "Icon Series",
-   "series": "Icon Series",
-   "image": "https://fortnite-api.com/images/cosmetics/br/eid_noodles_x6r9e/smallicon.png",
+   "rarity": "Gaming Legends Series",
+   "series": "Gaming Legends Series",
+   "image": "https://fortnite-api.com/images/cosmetics/br/eid_jupiter_7jz9r/smallicon.png",
    "isNew": false,
-   "lastSeenBefore": "2026-05-30",
-   "daysAway": 193,
+   "lastSeenBefore": "2026-08-31",
+   "daysAway": 101,
+   "stints": 11,
+   "rare": false
+  },
+  {
+   "id": "Glider_ID_258_JupiterMale_LB0TE",
+   "name": "UNSC Pelican",
+   "type": "Glider",
+   "category": "Gliders",
+   "rarity": "Gaming Legends Series",
+   "series": "Gaming Legends Series",
+   "image": "https://fortnite-api.com/images/cosmetics/br/glider_id_258_jupitermale_lb0te/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-08-31",
+   "daysAway": 101,
+   "stints": 11,
+   "rare": false
+  },
+  {
+   "id": "BID_665_Jupiter_XD7AK",
+   "name": "Battle Legend",
+   "type": "Back Bling",
+   "category": "Back Blings",
+   "rarity": "Gaming Legends Series",
+   "series": "Gaming Legends Series",
+   "image": "https://fortnite-api.com/images/cosmetics/br/bid_665_jupiter_xd7ak/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-08-31",
+   "daysAway": 101,
+   "stints": 11,
+   "rare": false
+  },
+  {
+   "id": "CID_971_Athena_Commando_M_Jupiter_S0Z6M",
+   "name": "Master Chief",
+   "type": "Outfit",
+   "category": "Outfits",
+   "rarity": "Gaming Legends Series",
+   "series": "Gaming Legends Series",
+   "image": "https://fortnite-api.com/images/cosmetics/br/cid_971_athena_commando_m_jupiter_s0z6m/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-08-31",
+   "daysAway": 101,
+   "stints": 11,
+   "rare": false
+  },
+  {
+   "id": "Pickaxe_ID_510_JupiterMale_G035V",
+   "name": "Gravity Hammer",
+   "type": "Pickaxe",
+   "category": "Pickaxes",
+   "rarity": "Gaming Legends Series",
+   "series": "Gaming Legends Series",
+   "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_510_jupitermale_g035v/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-08-31",
+   "daysAway": 101,
+   "stints": 11,
+   "rare": false
+  },
+  {
+   "id": "EID_ClaimReflect_Barn",
+   "name": "Halo Ring",
+   "type": "Emote",
+   "category": "Emotes",
+   "rarity": "Gaming Legends Series",
+   "series": "Gaming Legends Series",
+   "image": "https://fortnite-api.com/images/cosmetics/br/eid_claimreflect_barn/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-08-31",
+   "daysAway": 101,
+   "stints": 4,
+   "rare": false
+  },
+  {
+   "id": "Character_ToffeeMood",
+   "name": "Excalibur",
+   "type": "Outfit",
+   "category": "Outfits",
+   "rarity": "Gaming Legends Series",
+   "series": "Gaming Legends Series",
+   "image": "https://fortnite-api.com/images/cosmetics/br/character_toffeemood/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-09-08",
+   "daysAway": 93,
+   "stints": 3,
+   "rare": false
+  },
+  {
+   "id": "EID_PenguinWalk",
+   "name": "Waddle Away",
+   "type": "Emote",
+   "category": "Emotes",
+   "rarity": "Uncommon",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/eid_penguinwalk/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-09-22",
+   "daysAway": 79,
    "stints": 33,
    "rare": false
   },
   {
-   "id": "CarSkin_JinnFlamesTierall",
-   "name": "Flames",
-   "type": "Skin",
-   "category": "Decals",
-   "rarity": "Common",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/cars/carskin_jinnflamestierall/small.png",
+   "id": "Character_BentCarpet",
+   "name": "Hiroshi Jackson",
+   "type": "Outfit",
+   "category": "Outfits",
+   "rarity": "Gaming Legends Series",
+   "series": "Gaming Legends Series",
+   "image": "https://fortnite-api.com/images/cosmetics/br/character_bentcarpet/smallicon.png",
    "isNew": false,
-   "lastSeenBefore": "2026-06-23",
-   "daysAway": 169,
-   "stints": 4,
+   "lastSeenBefore": "2026-09-22",
+   "daysAway": 79,
+   "stints": 2,
    "rare": false
   },
   {
-   "id": "CarSkin_JinnLightningTierall",
-   "name": "Lightning",
-   "type": "Skin",
-   "category": "Decals",
-   "rarity": "Common",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/cars/carskin_jinnlightningtierall/small.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-06-23",
-   "daysAway": 169,
-   "stints": 4,
-   "rare": false
-  },
-  {
-   "id": "CarSkin_JinnStripesTierall",
-   "name": "Stripes",
-   "type": "Skin",
-   "category": "Decals",
-   "rarity": "Common",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/cars/carskin_jinnstripestierall/small.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-06-23",
-   "daysAway": 169,
-   "stints": 4,
-   "rare": false
-  },
-  {
-   "id": "CarSkin_JinnTechTierall",
-   "name": "Tech",
-   "type": "Skin",
-   "category": "Decals",
-   "rarity": "Common",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/cars/carskin_jinntechtierall/small.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-06-23",
-   "daysAway": 169,
-   "stints": 4,
-   "rare": false
-  },
-  {
-   "id": "CarSkin_JinnWingsTierall",
-   "name": "Wings",
-   "type": "Skin",
-   "category": "Decals",
-   "rarity": "Common",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/cars/carskin_jinnwingstierall/small.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-06-23",
-   "daysAway": 169,
-   "stints": 4,
-   "rare": false
-  },
-  {
-   "id": "Pickaxe_LunarGum",
-   "name": "Curling Broom Basher",
+   "id": "Pickaxe_SolveSolid",
+   "name": "Kliff's Sword",
    "type": "Pickaxe",
    "category": "Pickaxes",
-   "rarity": "Rare",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_lunargum/smallicon.png",
+   "rarity": "Gaming Legends Series",
+   "series": "Gaming Legends Series",
+   "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_solvesolid/smallicon.png",
    "isNew": false,
-   "lastSeenBefore": "2026-06-30",
-   "daysAway": 162,
-   "stints": 4,
+   "lastSeenBefore": "2026-09-27",
+   "daysAway": 74,
+   "stints": 3,
    "rare": false
   },
   {
-   "id": "Backpack_FlakeSlide",
-   "name": "Pingwin's Ski Pack",
+   "id": "Backpack_SolveSolid",
+   "name": "Kliff's Shield",
    "type": "Back Bling",
    "category": "Back Blings",
-   "rarity": "Rare",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/backpack_flakeslide/smallicon.png",
+   "rarity": "Gaming Legends Series",
+   "series": "Gaming Legends Series",
+   "image": "https://fortnite-api.com/images/cosmetics/br/backpack_solvesolid/smallicon.png",
    "isNew": false,
-   "lastSeenBefore": "2026-07-15",
-   "daysAway": 147,
-   "stints": 4,
+   "lastSeenBefore": "2026-09-27",
+   "daysAway": 74,
+   "stints": 3,
    "rare": false
   },
   {
-   "id": "Character_FlakeSlide",
-   "name": "Pingwin",
+   "id": "Spray_SolveSolid",
+   "name": "Force Palm",
+   "type": "Spray",
+   "category": "Sprays",
+   "rarity": "Gaming Legends Series",
+   "series": "Gaming Legends Series",
+   "image": "https://fortnite-api.com/images/cosmetics/br/spray_solvesolid/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-09-27",
+   "daysAway": 74,
+   "stints": 3,
+   "rare": false
+  },
+  {
+   "id": "Emoticon_SolveSolid",
+   "name": "Kliff's Focus",
+   "type": "Emoticon",
+   "category": "Emoticons",
+   "rarity": "Gaming Legends Series",
+   "series": "Gaming Legends Series",
+   "image": "https://fortnite-api.com/images/cosmetics/br/emoticon_solvesolid/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-09-27",
+   "daysAway": 74,
+   "stints": 3,
+   "rare": false
+  },
+  {
+   "id": "Character_SolveSolid",
+   "name": "Kliff",
    "type": "Outfit",
    "category": "Outfits",
-   "rarity": "Epic",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/character_flakeslide/smallicon.png",
+   "rarity": "Gaming Legends Series",
+   "series": "Gaming Legends Series",
+   "image": "https://fortnite-api.com/images/cosmetics/br/character_solvesolid/smallicon.png",
    "isNew": false,
-   "lastSeenBefore": "2026-07-15",
-   "daysAway": 147,
-   "stints": 4,
+   "lastSeenBefore": "2026-09-27",
+   "daysAway": 74,
+   "stints": 3,
    "rare": false
   },
   {
-   "id": "Pickaxe_FlakeSlide",
-   "name": "Flopper's Folly",
-   "type": "Pickaxe",
-   "category": "Pickaxes",
-   "rarity": "Rare",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_flakeslide/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-07-15",
-   "daysAway": 147,
-   "stints": 4,
-   "rare": false
-  },
-  {
-   "id": "Wrap_FlakeSlide",
-   "name": "You're a Guinner!",
-   "type": "Wrap",
-   "category": "Wraps",
-   "rarity": "Rare",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/wrap_flakeslide/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-07-15",
-   "daysAway": 147,
-   "stints": 4,
-   "rare": false
-  },
-  {
-   "id": "CarBody_Macht",
-   "name": "Mercedes-AMG GT 63 S",
-   "type": "Body",
-   "category": "Cars",
-   "rarity": "Epic",
-   "series": "MERCEDES-BENZ SERIES",
-   "image": "https://fortnite-api.com/images/cosmetics/cars/carbody_macht/small.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-07-15",
-   "daysAway": 147,
-   "stints": 5,
-   "rare": false
-  },
-  {
-   "id": "CarSkin_MachtLivery1",
-   "name": "Matte Black",
-   "type": "Skin",
-   "category": "Decals",
-   "rarity": "Uncommon",
-   "series": "MERCEDES-BENZ SERIES",
-   "image": "https://fortnite-api.com/images/cosmetics/cars/carskin_machtlivery1/small.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-07-15",
-   "daysAway": 147,
-   "stints": 5,
-   "rare": false
-  },
-  {
-   "id": "CarSkin_MachtLivery2",
-   "name": "Kai Cenat",
-   "type": "Skin",
-   "category": "Decals",
-   "rarity": "Uncommon",
-   "series": "MERCEDES-BENZ SERIES",
-   "image": "https://fortnite-api.com/images/cosmetics/cars/carskin_machtlivery2/small.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-07-15",
-   "daysAway": 147,
-   "stints": 5,
-   "rare": false
-  },
-  {
-   "id": "CarSkin_MachtLivery3",
-   "name": "AMG",
-   "type": "Skin",
-   "category": "Decals",
-   "rarity": "Uncommon",
-   "series": "MERCEDES-BENZ SERIES",
-   "image": "https://fortnite-api.com/images/cosmetics/cars/carskin_machtlivery3/small.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-07-15",
-   "daysAway": 147,
-   "stints": 5,
-   "rare": false
-  },
-  {
-   "id": "Wheel_Macht01",
-   "name": "Mercedes-AMG GT 63 S",
-   "type": "Wheel",
-   "category": "Wheels",
-   "rarity": "Uncommon",
-   "series": "MERCEDES-BENZ SERIES",
-   "image": "https://fortnite-api.com/images/cosmetics/cars/wheel_macht01/small.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-07-15",
-   "daysAway": 147,
-   "stints": 5,
-   "rare": false
-  },
-  {
-   "id": "EID_SoccerJuggling",
-   "name": "Kick Ups",
-   "type": "Emote",
-   "category": "Emotes",
-   "rarity": "Rare",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/eid_soccerjuggling/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-07-21",
-   "daysAway": 141,
-   "stints": 55,
-   "rare": false
-  },
-  {
-   "id": "EID_Tonal_51QI9",
-   "name": "Dance Monkey",
-   "type": "Emote",
-   "category": "Emotes",
-   "rarity": "Icon Series",
-   "series": "Icon Series",
-   "image": "https://fortnite-api.com/images/cosmetics/br/eid_tonal_51qi9/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-07-23",
-   "daysAway": 139,
-   "stints": 23,
-   "rare": false
-  },
-  {
-   "id": "CID_803_Athena_Commando_F_SharkSuit",
-   "name": "Cozy Chomps",
+   "id": "Character_NoonDoctor",
+   "name": "Dylan Faden",
    "type": "Outfit",
    "category": "Outfits",
-   "rarity": "Rare",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/cid_803_athena_commando_f_sharksuit/smallicon.png",
+   "rarity": "Gaming Legends Series",
+   "series": "Gaming Legends Series",
+   "image": "https://fortnite-api.com/images/cosmetics/br/character_noondoctor/smallicon.png",
    "isNew": false,
-   "lastSeenBefore": "2026-08-05",
-   "daysAway": 126,
-   "stints": 51,
+   "lastSeenBefore": "2026-10-01",
+   "daysAway": 70,
+   "stints": 2,
    "rare": false
   },
   {
-   "id": "BID_557_SharkSuitFemale",
-   "name": "Sharky Shawl",
-   "type": "Back Bling",
-   "category": "Back Blings",
-   "rarity": "Rare",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/bid_557_sharksuitfemale/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-08-05",
-   "daysAway": 126,
-   "stints": 51,
-   "rare": false
-  },
-  {
-   "id": "CID_658_Athena_Commando_F_ToyMonkey",
-   "name": "Monks",
+   "id": "Character_GongFiddle",
+   "name": "Grace Ashcroft",
    "type": "Outfit",
    "category": "Outfits",
-   "rarity": "Rare",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/cid_658_athena_commando_f_toymonkey/smallicon.png",
+   "rarity": "Gaming Legends Series",
+   "series": "Gaming Legends Series",
+   "image": "https://fortnite-api.com/images/cosmetics/br/character_gongfiddle/smallicon.png",
    "isNew": false,
-   "lastSeenBefore": "2026-08-17",
-   "daysAway": 114,
-   "stints": 67,
+   "lastSeenBefore": "2026-10-03",
+   "daysAway": 68,
+   "stints": 3,
    "rare": false
   },
   {
-   "id": "BID_447_ToyMonkey",
-   "name": "Peel Pack",
-   "type": "Back Bling",
-   "category": "Back Blings",
-   "rarity": "Rare",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/bid_447_toymonkey/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-08-17",
-   "daysAway": 114,
-   "stints": 63,
-   "rare": false
-  },
-  {
-   "id": "EID_Sublime",
-   "name": "Looking Good",
-   "type": "Emote",
-   "category": "Emotes",
-   "rarity": "Icon Series",
-   "series": "Icon Series",
-   "image": "https://fortnite-api.com/images/cosmetics/br/eid_sublime/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-08-20",
-   "daysAway": 111,
-   "stints": 9,
-   "rare": false
-  },
-  {
-   "id": "Companion_ViperBucket",
-   "name": "Direwolf Pup",
+   "id": "Companion_PinkySight",
+   "name": "The Knight",
    "type": "Sidekick",
    "category": "Sidekicks",
-   "rarity": "Uncommon",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/companion_viperbucket/smallicon.png",
+   "rarity": "Gaming Legends Series",
+   "series": "Gaming Legends Series",
+   "image": "https://fortnite-api.com/images/cosmetics/br/companion_pinkysight/smallicon.png",
    "isNew": false,
-   "lastSeenBefore": "2026-08-29",
-   "daysAway": 102,
+   "lastSeenBefore": "2026-10-14",
+   "daysAway": 57,
    "stints": 2,
    "rare": false
   },
   {
-   "id": "Glider_OutlineLove",
-   "name": "Drogon",
-   "type": "Glider",
-   "category": "Gliders",
-   "rarity": "Epic",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/glider_outlinelove/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-08-29",
-   "daysAway": 102,
-   "stints": 4,
-   "rare": false
-  },
-  {
-   "id": "Character_OutlineLove",
-   "name": "Daenerys Targaryen",
-   "type": "Outfit",
-   "category": "Outfits",
-   "rarity": "Epic",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/character_outlinelove/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-08-29",
-   "daysAway": 102,
-   "stints": 4,
-   "rare": false
-  },
-  {
-   "id": "Backpack_OutlineLove",
-   "name": "Dragon's Eggs",
+   "id": "Backpack_PinkySight",
+   "name": "Hallownest Grub",
    "type": "Back Bling",
    "category": "Back Blings",
-   "rarity": "Rare",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/backpack_outlinelove/smallicon.png",
+   "rarity": "Gaming Legends Series",
+   "series": "Gaming Legends Series",
+   "image": "https://fortnite-api.com/images/cosmetics/br/backpack_pinkysight/smallicon.png",
    "isNew": false,
-   "lastSeenBefore": "2026-08-29",
-   "daysAway": 102,
-   "stints": 4,
-   "rare": false
-  },
-  {
-   "id": "Pickaxe_OutlineLove",
-   "name": "Dragonglass Blade",
-   "type": "Pickaxe",
-   "category": "Pickaxes",
-   "rarity": "Rare",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_outlinelove/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-08-29",
-   "daysAway": 102,
-   "stints": 4,
-   "rare": false
-  },
-  {
-   "id": "Character_CurbRestore",
-   "name": "Jon Snow",
-   "type": "Outfit",
-   "category": "Outfits",
-   "rarity": "Epic",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/character_curbrestore/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-08-29",
-   "daysAway": 102,
-   "stints": 4,
-   "rare": false
-  },
-  {
-   "id": "Backpack_CurbRestore",
-   "name": "House Stark Shield",
-   "type": "Back Bling",
-   "category": "Back Blings",
-   "rarity": "Rare",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/backpack_curbrestore/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-08-29",
-   "daysAway": 102,
-   "stints": 4,
-   "rare": false
-  },
-  {
-   "id": "Pickaxe_CurbRestore",
-   "name": "Longclaw",
-   "type": "Pickaxe",
-   "category": "Pickaxes",
-   "rarity": "Rare",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_curbrestore/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-08-29",
-   "daysAway": 102,
-   "stints": 4,
-   "rare": false
-  },
-  {
-   "id": "Character_FamilyPoll",
-   "name": "Night King",
-   "type": "Outfit",
-   "category": "Outfits",
-   "rarity": "Epic",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/character_familypoll/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-08-29",
-   "daysAway": 102,
-   "stints": 4,
-   "rare": false
-  },
-  {
-   "id": "Pickaxe_FamilyPoll",
-   "name": "Night King's Falx",
-   "type": "Pickaxe",
-   "category": "Pickaxes",
-   "rarity": "Rare",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_familypoll/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-08-29",
-   "daysAway": 102,
-   "stints": 4,
-   "rare": false
-  },
-  {
-   "id": "Backpack_FamilyPoll",
-   "name": "Night King's Falx",
-   "type": "Back Bling",
-   "category": "Back Blings",
-   "rarity": "Rare",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/backpack_familypoll/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-08-29",
-   "daysAway": 102,
-   "stints": 4,
-   "rare": false
-  },
-  {
-   "id": "EID_OutlineLove",
-   "name": "Mother of Dragons",
-   "type": "Emote",
-   "category": "Emotes",
-   "rarity": "Uncommon",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/eid_outlinelove/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-08-29",
-   "daysAway": 102,
-   "stints": 4,
-   "rare": false
-  },
-  {
-   "id": "EID_CurbRestore",
-   "name": "Claim The Throne",
-   "type": "Emote",
-   "category": "Emotes",
-   "rarity": "Uncommon",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/eid_curbrestore/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-08-29",
-   "daysAway": 102,
-   "stints": 4,
-   "rare": false
-  },
-  {
-   "id": "Pickaxe_ID_625_HenchmanSummerMale",
-   "name": "Sandy Shoveler",
-   "type": "Pickaxe",
-   "category": "Pickaxes",
-   "rarity": "Rare",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_625_henchmansummermale/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-08-30",
-   "daysAway": 101,
-   "stints": 15,
-   "rare": false
-  },
-  {
-   "id": "Pickaxe_EssayViewPier",
-   "name": "Pyro Rocket",
-   "type": "Pickaxe",
-   "category": "Pickaxes",
-   "rarity": "Icon Series",
-   "series": "Icon Series",
-   "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_essayviewpier/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-09-04",
-   "daysAway": 96,
-   "stints": 7,
-   "rare": false
-  },
-  {
-   "id": "Shoes_BalletChockOstrich",
-   "name": "Air Jordan 4 Retro OG 'Bred'",
-   "type": "Shoes",
-   "category": "Kicks",
-   "rarity": "Uncommon",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/shoes_balletchockostrich/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-09-04",
-   "daysAway": 96,
-   "stints": 7,
-   "rare": false
-  },
-  {
-   "id": "EID_EssayViewPier",
-   "name": "Rocket Recline",
-   "type": "Emote",
-   "category": "Emotes",
-   "rarity": "Icon Series",
-   "series": "Icon Series",
-   "image": "https://fortnite-api.com/images/cosmetics/br/eid_essayviewpier/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-09-04",
-   "daysAway": 96,
-   "stints": 7,
-   "rare": false
-  },
-  {
-   "id": "Character_EssayViewPier",
-   "name": "AMP KAI",
-   "type": "Outfit",
-   "category": "Outfits",
-   "rarity": "Icon Series",
-   "series": "Icon Series",
-   "image": "https://fortnite-api.com/images/cosmetics/br/character_essayviewpier/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-09-04",
-   "daysAway": 96,
-   "stints": 7,
-   "rare": false
-  },
-  {
-   "id": "EID_EssayViewMyth",
-   "name": "The Tylil Dance",
-   "type": "Emote",
-   "category": "Emotes",
-   "rarity": "Icon Series",
-   "series": "Icon Series",
-   "image": "https://fortnite-api.com/images/cosmetics/br/eid_essayviewmyth/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-09-04",
-   "daysAway": 96,
-   "stints": 7,
-   "rare": false
-  },
-  {
-   "id": "Wrap_EssayView",
-   "name": "AMP",
-   "type": "Wrap",
-   "category": "Wraps",
-   "rarity": "Icon Series",
-   "series": "Icon Series",
-   "image": "https://fortnite-api.com/images/cosmetics/br/wrap_essayview/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-09-04",
-   "daysAway": 96,
-   "stints": 7,
-   "rare": false
-  },
-  {
-   "id": "Backpack_EssayViewPier",
-   "name": "Fire Hazard",
-   "type": "Back Bling",
-   "category": "Back Blings",
-   "rarity": "Icon Series",
-   "series": "Icon Series",
-   "image": "https://fortnite-api.com/images/cosmetics/br/backpack_essayviewpier/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-09-04",
-   "daysAway": 96,
-   "stints": 7,
-   "rare": false
-  },
-  {
-   "id": "Character_EssayViewMyth",
-   "name": "Kai Cenat",
-   "type": "Outfit",
-   "category": "Outfits",
-   "rarity": "Icon Series",
-   "series": "Icon Series",
-   "image": "https://fortnite-api.com/images/cosmetics/br/character_essayviewmyth/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-09-04",
-   "daysAway": 96,
-   "stints": 7,
-   "rare": false
-  },
-  {
-   "id": "Backpack_EssayViewMyth",
-   "name": "Lil' Cenat",
-   "type": "Back Bling",
-   "category": "Back Blings",
-   "rarity": "Icon Series",
-   "series": "Icon Series",
-   "image": "https://fortnite-api.com/images/cosmetics/br/backpack_essayviewmyth/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-09-04",
-   "daysAway": 96,
-   "stints": 7,
-   "rare": false
-  },
-  {
-   "id": "Pickaxe_EssayViewMyth",
-   "name": "AMP Zap",
-   "type": "Pickaxe",
-   "category": "Pickaxes",
-   "rarity": "Icon Series",
-   "series": "Icon Series",
-   "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_essayviewmyth/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-09-04",
-   "daysAway": 96,
-   "stints": 7,
-   "rare": false
-  },
-  {
-   "id": "Character_CaneAxl",
-   "name": "Wave Rider Axo",
-   "type": "Outfit",
-   "category": "Outfits",
-   "rarity": "Epic",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/character_caneaxl/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-09-07",
-   "daysAway": 93,
-   "stints": 7,
-   "rare": false
-  },
-  {
-   "id": "Backpack_Impulse",
-   "name": "Top Trophy",
-   "type": "Back Bling",
-   "category": "Back Blings",
-   "rarity": "Rare",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/backpack_impulse/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-09-29",
-   "daysAway": 71,
-   "stints": 13,
-   "rare": false
-  },
-  {
-   "id": "Shoes_RallyShinySleet",
-   "name": "Nike Dunk Hi 'Halloween Green'",
-   "type": "Shoes",
-   "category": "Kicks",
-   "rarity": "Uncommon",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/shoes_rallyshinysleet/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-10-16",
-   "daysAway": 54,
+   "lastSeenBefore": "2026-10-14",
+   "daysAway": 57,
    "stints": 2,
    "rare": false
   },
   {
-   "id": "Shoes_RareNailCrest",
-   "name": "Air Jordan 1 Retro High OG 'Shattered Backboard 3.0'",
-   "type": "Shoes",
-   "category": "Kicks",
-   "rarity": "Uncommon",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/shoes_rarenailcrest/smallicon.png",
+   "id": "Pickaxe_PinkySight",
+   "name": "The Knight's Nail",
+   "type": "Pickaxe",
+   "category": "Pickaxes",
+   "rarity": "Gaming Legends Series",
+   "series": "Gaming Legends Series",
+   "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_pinkysight/smallicon.png",
    "isNew": false,
-   "lastSeenBefore": "2026-10-31",
-   "daysAway": 39,
+   "lastSeenBefore": "2026-10-14",
+   "daysAway": 57,
    "stints": 2,
    "rare": false
   },
   {
-   "id": "Shoes_RallyShinyChunk",
-   "name": "Converse Chuck 70 'Day Of The Dead'",
-   "type": "Shoes",
-   "category": "Kicks",
-   "rarity": "Uncommon",
+   "id": "Pickaxe_SubtleSilly",
+   "name": "Sanguine",
+   "type": "Pickaxe",
+   "category": "Pickaxes",
+   "rarity": "Rare",
    "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/shoes_rallyshinychunk/smallicon.png",
+   "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_subtlesilly/smallicon.png",
    "isNew": false,
-   "lastSeenBefore": "2026-11-04",
+   "lastSeenBefore": "2026-11-05",
    "daysAway": 35,
    "stints": 2,
    "rare": false
   },
   {
-   "id": "Glider_CyberFuGlitch",
-   "name": "Vision Board",
-   "type": "Glider",
-   "category": "Gliders",
-   "rarity": "Rare",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/glider_cyberfuglitch/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-11-05",
-   "daysAway": 34,
-   "stints": 20,
-   "rare": false
-  },
-  {
-   "id": "Character_Virtuous",
-   "name": "Graveheart",
-   "type": "Outfit",
-   "category": "Outfits",
-   "rarity": "Rare",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/character_virtuous/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-11-07",
-   "daysAway": 32,
-   "stints": 21,
-   "rare": false
-  },
-  {
-   "id": "Backpack_Virtuous",
-   "name": "Wings of Woe",
+   "id": "Backpack_SubtleSilly",
+   "name": "Sanguine",
    "type": "Back Bling",
    "category": "Back Blings",
    "rarity": "Rare",
    "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/backpack_virtuous/smallicon.png",
+   "image": "https://fortnite-api.com/images/cosmetics/br/backpack_subtlesilly/smallicon.png",
    "isNew": false,
-   "lastSeenBefore": "2026-11-07",
-   "daysAway": 32,
-   "stints": 21,
+   "lastSeenBefore": "2026-11-05",
+   "daysAway": 35,
+   "stints": 2,
    "rare": false
   },
   {
-   "id": "PIckaxe_Virtuous",
-   "name": "Plumed Talon",
-   "type": "Pickaxe",
-   "category": "Pickaxes",
-   "rarity": "Uncommon",
+   "id": "Character_SubtleSilly",
+   "name": "Soul",
+   "type": "Outfit",
+   "category": "Outfits",
+   "rarity": "Epic",
    "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_virtuous/smallicon.png",
+   "image": "https://fortnite-api.com/images/cosmetics/br/character_subtlesilly/smallicon.png",
    "isNew": false,
-   "lastSeenBefore": "2026-11-07",
-   "daysAway": 32,
-   "stints": 16,
+   "lastSeenBefore": "2026-11-05",
+   "daysAway": 35,
+   "stints": 2,
    "rare": false
   },
   {
-   "id": "Shoes_BarkBanquet",
-   "name": "Hot Dawgs",
-   "type": "Shoes",
-   "category": "Kicks",
-   "rarity": "Uncommon",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/shoes_barkbanquet/smallicon.png",
+   "id": "Character_GraphShook",
+   "name": "Perlica",
+   "type": "Outfit",
+   "category": "Outfits",
+   "rarity": "Gaming Legends Series",
+   "series": "Gaming Legends Series",
+   "image": "https://fortnite-api.com/images/cosmetics/br/character_graphshook/smallicon.png",
    "isNew": false,
-   "lastSeenBefore": "2026-11-20",
-   "daysAway": 19,
+   "lastSeenBefore": "2026-11-06",
+   "daysAway": 34,
    "stints": 4,
    "rare": false
   },
   {
-   "id": "EID_CleverMagnet",
-   "name": "Me Rehúso",
-   "type": "Emote",
-   "category": "Emotes",
-   "rarity": "Icon Series",
-   "series": "Icon Series",
-   "image": "https://fortnite-api.com/images/cosmetics/br/eid_clevermagnet/smallicon.png",
-   "isNew": true,
-   "lastSeenBefore": null,
-   "daysAway": null,
-   "stints": 1,
+   "id": "Backpack_IceRetreat",
+   "name": "Crossrider",
+   "type": "Back Bling",
+   "category": "Back Blings",
+   "rarity": "Rare",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/backpack_iceretreat/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-11-14",
+   "daysAway": 26,
+   "stints": 16,
+   "rare": false
+  },
+  {
+   "id": "Character_IceRetreat",
+   "name": "Summitseeker Evie",
+   "type": "Outfit",
+   "category": "Outfits",
+   "rarity": "Rare",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/character_iceretreat/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-11-14",
+   "daysAway": 26,
+   "stints": 16,
+   "rare": false
+  },
+  {
+   "id": "CID_883_Athena_Commando_M_ChOneJonesy",
+   "name": "Jonesy The First",
+   "type": "Outfit",
+   "category": "Outfits",
+   "rarity": "Uncommon",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/cid_883_athena_commando_m_chonejonesy/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-11-19",
+   "daysAway": 21,
+   "stints": 49,
+   "rare": false
+  },
+  {
+   "id": "BID_620_TeriyakiFishPrincess",
+   "name": "Flutterfish",
+   "type": "Back Bling",
+   "category": "Back Blings",
+   "rarity": "Rare",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/bid_620_teriyakifishprincess/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-11-20",
+   "daysAway": 20,
+   "stints": 22,
+   "rare": false
+  },
+  {
+   "id": "CID_872_Athena_Commando_F_TeriyakiFishPrincess",
+   "name": "Princess Felicity Fish",
+   "type": "Outfit",
+   "category": "Outfits",
+   "rarity": "Rare",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/cid_872_athena_commando_f_teriyakifishprincess/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-11-20",
+   "daysAway": 20,
+   "stints": 22,
    "rare": false
   }
  ]
