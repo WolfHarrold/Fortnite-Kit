@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.8.0 — 13 Dec 2026
+New season: Fortnite Infinite Season 1 (v44.00, Barrier Bay). Treasure Hunters ended on 5 Dec 2026.
+- LOOT tabs are now GUIDE, RESULTS, METHOD. ODDS and PLANNER are removed (no drop-odds event this season).
+- LOOT > GUIDE: new `data/guide-infinite-s1.json`, checked 13 Dec 2026. Sections: This Season (timeline: season start, Mjolnir, Sprite returns, Infinite Hours, Pirate Shop deadline, Winterfest, season end), Infinite Runs, Where To Land (chest counts), Quieter Routes, Weapons And Healing, Sprites, Modes, Myths And Rumours, Sources. Upcoming items show first. Date-only items show the date as written.
+- LOOT > RESULTS: Treasure Hunters final chances from whole-season numbers (`seasonResults` in `src/treasure.js`). Starts from the last reading for LilAvlis (3 Dec: 642 matches, 7,537 alive minutes). Inputs: alive minutes, matches (FUNAGLET method), minutes in the final Treasure Hour (token ×10), squad size 1–4 (treasure was shared with the party). Pirate Shop Access deadline alert (15 Dec, 7 pm US Eastern time). What Happened summary.
+- New `data/season-infinite-s1.json` and `src/season.js` (`seasonProgress`). STAT > SEASON shows the season clock in place of the treasure block. LOOT footer: SEASON / DAY / LEFT.
+- Overlay: TOKEN cell removed; default cells wins, kd, winrate, kills. Old links with `token` still work.
+- `/api/health` adds `season` and `eventStatus`.
+- HCD-100 / ASD-100 pass on the new parts: 44 × 44 px targets, `aria-live` results, `aria-pressed` squad buttons, plain text (no contractions, active voice, "7 pm" times).
+- Tests: 46 (new `test/season.test.js`).
+
 ## 0.7.2 — 3 Dec 2026
 - Amber is the default theme (page and `/overlay`). AMBER is first in SYS > SETTINGS > THEME. A theme already saved on a device stays.
 

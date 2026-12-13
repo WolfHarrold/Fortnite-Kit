@@ -24,11 +24,14 @@ Read first: `docs/HOW-FUNAGLET-WORKS.md` (the reverse engineering) and `docs/DAT
 | `src/sources/oliTracker.js` | OliTracker adapter — **endpoints still to confirm** |
 | `src/normalize.js` | Converts any source to `PlayerStats` |
 | `src/odds.js` | Generic "1 in X" drop maths |
-| `src/treasure.js` | Treasure report, weeks, planner, Treasure Hours |
+| `src/treasure.js` | Treasure report, weeks, planner, Treasure Hours, final season results |
+| `src/season.js` | Season clock (day, days left) |
 | `src/cache.js` | TTL cache with refresh cooldown |
 | `data/rarest.json` | Rarest shop items, rebuilt daily by `.github/workflows/rarest.yml` (do not edit by hand) |
-| `data/guide-treasure-hunters-2026.json` | LOOT > GUIDE text (edit to update the guide) |
-| `data/treasure-hunters-2026.json` | Event odds, dates, multipliers, chest rate (2 per alive minute), presets |
+| `data/guide-infinite-s1.json` | LOOT > GUIDE text for the current season (edit to update the guide) |
+| `data/season-infinite-s1.json` | Current season name, start and end |
+| `data/guide-treasure-hunters-2026.json` | Old Treasure Hunters guide (kept for reference) |
+| `data/treasure-hunters-2026.json` | Treasure Hunters odds, dates, boosts, chest rate (2 per alive minute), final results block (ended 5 Dec 2026) |
 | `worker/` | Cloudflare Worker proxy |
 | `wrangler.toml` | Worker config (repo root, used by Workers Builds and `npx wrangler deploy`) |
 | `ui/` | Loot Terminal page source (Phosphor design): `app.js`, `template.html`, `demo-data.js`, `build.mjs` |
@@ -105,7 +108,7 @@ To let a second site (for example GitHub Pages) use the API, set the var `ALLOWE
 |---|---|
 | `/api/stats/:name?window=season\|lifetime` | `PlayerStats` + cache info |
 | `/api/career/:name` | season + lifetime |
-| `/api/treasure/:name` | treasure report (alive minutes × 2). Options: `?chestsPerMinute=N` or `?chestsPerMatch=funaglet\|N` |
+| `/api/treasure/:name` | treasure report (Treasure Hunters has ended: this uses the current season's stats) (alive minutes × 2). Options: `?chestsPerMinute=N` or `?chestsPerMatch=funaglet\|N` |
 | `/api/plan/:name?reward=&matches=&minutes=&thMatches=&thMinutes=&th=` | planner result |
 | `/api/shop`, `/api/news/:mode`, `/api/cosmetics/new`, `/api/map`, `/api/status` | content feeds |
 | `/api/islands`, `/api/islands/:code`, `/api/islands/:code/metrics/:interval` | island analytics |

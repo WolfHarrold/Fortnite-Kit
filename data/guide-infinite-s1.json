@@ -1,0 +1,369 @@
+{
+  "event": "infinite-s1",
+  "title": "Fortnite Infinite Season 1",
+  "checked": "2026-12-13",
+  "tags": {
+    "EPIC": "Said by Epic",
+    "REPORTED": "Reported by trusted Fortnite sites",
+    "TIP": "Our advice from the data",
+    "MYTH": "Claim with no support",
+    "RUMOUR": "Not confirmed"
+  },
+  "sections": [
+    {
+      "id": "now",
+      "label": "This Season",
+      "timeline": [
+        {
+          "t": "Season 1 starts (update v44.00). New map: Barrier Bay.",
+          "start": "2026-12-06T00:55:00Z",
+          "tag": "EPIC"
+        },
+        {
+          "t": "Mjolnir unlocked for everyone after the first 22-win Infinite Run.",
+          "date": "2026-12-06",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Sprites back: Air, Seven, Aura and Zero Point.",
+          "date": "2026-12-12",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Infinite Hours, session 1: everyone starts with an Infinite Stampede SMG.",
+          "start": "2026-12-12T19:00:00Z",
+          "end": "2026-12-12T21:00:00Z",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Infinite Hours, session 2.",
+          "start": "2026-12-13T02:00:00Z",
+          "end": "2026-12-13T04:00:00Z",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Last day to activate a 2026 Pirate Shop Access token (7 pm US Eastern time).",
+          "start": "2026-12-16T00:00:00Z",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Winterfest 2026 begins: free presents in the lodge.",
+          "date": "2026-12-17",
+          "tag": "EPIC"
+        },
+        {
+          "t": "Winterfest ends (reported as 7 or 8 Jan).",
+          "date": "2027-01-07",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Season 1 ends (date on the Battle Pass screen).",
+          "date": "2027-03-03",
+          "tag": "REPORTED"
+        }
+      ],
+      "lines": [
+        {
+          "t": "No drop-odds event runs this season, so LOOT has no live odds. Last season's results are in LOOT > RESULTS.",
+          "tag": "TIP"
+        },
+        {
+          "t": "Infinite Hours replace Treasure Hours: Saturday sessions with boosts, 2 pm to 4 pm and 9 pm to 11 pm US Eastern time. In Australia that is Sunday 6 am to 8 am and 1 pm to 3 pm.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "12 Dec Infinite Hours: everyone started with an Infinite Stampede SMG and 3 Shockwave Grenades. Infinite Level started at 5, so rarer Infinite Sprites spawned.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Epic posts each Infinite Hours on X and in the game news. Check before you plan a session.",
+          "tag": "TIP"
+        },
+        {
+          "t": "Season 1 runs about 90 days.",
+          "tag": "REPORTED"
+        }
+      ]
+    },
+    {
+      "id": "runs",
+      "label": "Infinite Runs",
+      "lines": [
+        {
+          "t": "Win a Battle Royale match to become an Infinite. Continue Run drops you into a match in progress with your loadout and extra Shield.",
+          "tag": "EPIC"
+        },
+        {
+          "t": "Each win raises your Infinite Level. A higher level means better loot in the match you land in.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "When an Infinite lands, that match's Infinite Vaults and Towers open for everyone. Vaults need no keys this season.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "One elimination ends the Run. An Infinite Anchor Gizmo keeps your Run level and starting loadout for that one match.",
+          "tag": "EPIC"
+        },
+        {
+          "t": "An Anchor is used up even if you win. Save it for a long Run.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "In a squad, only the player with the Anchor keeps their level. Many players protect long Runs in Solo.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Pause Run takes you to the lobby and keeps your Run for later.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Every 10 Infinite eliminations unlocks a reward, including Infinite Anchors. Check Season > Infinite Royale.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Runs count in Battle Royale, Zero Build and First-Person.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Players in your match can see the vault markers you open. Take the vault loot fast, then move.",
+          "tag": "TIP"
+        }
+      ]
+    },
+    {
+      "id": "land",
+      "label": "Where To Land",
+      "lines": [
+        {
+          "t": "Most chest spots within 250 m: Hungry Heights 90, Rifted Relics 80, Weeping Waters 76, Wallside Watch 71, Bluebell Bluffs 63.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Hungry Heights has the most chests. It suits a full squad.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Rifted Relics has the most ammo boxes (69) and sits near two Infinite Ruins.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Free specialists to hire: Rosie at Weeping Waters, Vexx at Slurp Station.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Boss weapons: Wall Warden Peely at Peely's Point (Wall Warden DMR). Brite Warden at Pitcher's Pit (Epic shotgun).",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Biters Bay has the most rare-chest spots (2).",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Chest spots are places a chest can spawn. Not every spot has a chest every match.",
+          "tag": "TIP"
+        }
+      ]
+    },
+    {
+      "id": "quiet",
+      "label": "Quieter Routes",
+      "lines": [
+        {
+          "t": "Smaller towns: Ruins Reef (30 chest spots), Ripe Retreat (35), Biters Bay (38), Burdies (45). Fewer chests, usually fewer players.",
+          "tag": "TIP"
+        },
+        {
+          "t": "Land away from the Battle Bus path. Big towns on the path fill first.",
+          "tag": "TIP"
+        },
+        {
+          "t": "The Storm can split the map into separate safe zones, each with its own winner. Pick the zone with fewer players.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Loot normal gear first. Go to vault or tower icons when they open, and check the Storm before you travel.",
+          "tag": "REPORTED"
+        }
+      ]
+    },
+    {
+      "id": "loadout",
+      "label": "Weapons And Healing",
+      "lines": [
+        {
+          "t": "Best mid-range gun: Crown Holder AR (assault rifle). Most players agree, early in the season.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Suggested loadout: Crown Holder AR, Thunder Shotgun, Stampede SMG, Wall Walkers, Small Shield Potions.",
+          "tag": "TIP"
+        },
+        {
+          "t": "Open ground: swap the Thunder Shotgun for the Shatterpoint. Endgame: swap the Stampede for the Wall Warden DMR.",
+          "tag": "TIP"
+        },
+        {
+          "t": "Infinite rarity is above Mythic. Find it in Infinite Vaults and Towers. You carry one Infinite item, or two with the Fin Sprite.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Small Shield Potions now go past 50 Shield. Bandages now go past 75 Health.",
+          "tag": "EPIC"
+        },
+        {
+          "t": "You cannot carry Victory Crowns. When you pick one up, it fully restores your Health and Shield.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Marvel items: Thor's Stormbreaker (flight, slam), Gambit's Deck (homing cards, double jump), Cyclops' Visor (optic blast).",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Mjolnir: only players on an Infinite Run can lift it.",
+          "tag": "REPORTED"
+        }
+      ]
+    },
+    {
+      "id": "sprites",
+      "label": "Sprites",
+      "lines": [
+        {
+          "t": "10 new Sprites: Fin, Nox, Stitchup, Fixem, Dirk, Maddival, Specks, Burdie, Durrry and Cammo.",
+          "tag": "EPIC"
+        },
+        {
+          "t": "Fin (Mythic): as a max-level Infinite, carry 2 Infinite rarity items. Rarest: it appears after a level-10 Infinite lands.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Nox: shorter cooldowns and recharge times. Stitchup: healing heals more. Dirk: cloak after you stay crouched. Fixem: tougher vehicles, less fuel use. Specks: shares Sprite XP.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Infinite variants also earn Sprite Dust at Infinite places on the map. An Infinite Sprite Chest always gives an Infinite variant.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Back since launch: Water, Ghost, Peeky Peely (5 Dec); Air, Seven, Aura, Zero Point (12 Dec).",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Returning Sprites level 10% faster while equipped. A Sprite you maxed before comes back maxed.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Pick by plan: fights and abilities, Nox. Long fights, Stitchup. Quiet routes, Dirk. Infinite Runs, Fin.",
+          "tag": "TIP"
+        }
+      ]
+    },
+    {
+      "id": "modes",
+      "label": "Modes",
+      "lines": [
+        {
+          "t": "Battle Royale First-Person: limited-time, 100 players, Zero Build only. You can become an Infinite in it.",
+          "tag": "EPIC"
+        },
+        {
+          "t": "Season guides list Reload, Blitz and LEGO Fortnite. Fortnite OG ended on 5 Dec with the Chapter 7 finale.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Ranked: full reset to Bronze. Unreal can now be demoted.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Battle Pass: 800 V-Bucks or with Fortnite Crew. Rosie unlocks on purchase. Doomsday Thor at level 85.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Weekly quests give 10,000 XP each. Level 1 to 2 needs 80,000 XP.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Fastest XP: weekly quests first, then double-XP days when Epic runs them.",
+          "tag": "TIP"
+        }
+      ]
+    },
+    {
+      "id": "myths",
+      "label": "Myths And Rumours",
+      "lines": [
+        {
+          "t": "You need keys for vaults. False this season: vaults open when an Infinite lands in your match.",
+          "tag": "MYTH"
+        },
+        {
+          "t": "Treasure tokens still drop. False: the Pirate Shop Token was vaulted on 5 Dec.",
+          "tag": "MYTH"
+        },
+        {
+          "t": "Epic's patch notes give no Infinite Level cap.",
+          "tag": "REPORTED"
+        },
+        {
+          "t": "Epic has not said if a loss that an Anchor covers breaks a streak goal, like Mjolnir's 22 wins.",
+          "tag": "RUMOUR"
+        },
+        {
+          "t": "Winterfest free skins include a Santa Peter Griffin. Epic has not confirmed this.",
+          "tag": "RUMOUR"
+        },
+        {
+          "t": "Sites report Fortnite x Final Fantasy VII Remake for January 2027.",
+          "tag": "RUMOUR"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "label": "Sources",
+      "links": [
+        {
+          "title": "Outputlag: Fortnite Infinite Season 1 guide",
+          "url": "https://outputlag.com/guides/fortnite-infinite-guide/"
+        },
+        {
+          "title": "The Click: landing spots and chest counts",
+          "url": "https://www.theclick.gg/fortnite-infinite-landing-spots/"
+        },
+        {
+          "title": "The Click: Infinite Hours, 12 Dec",
+          "url": "https://www.theclick.gg/fortnite-infinite-hours/"
+        },
+        {
+          "title": "Neon Lights Media: best weapons",
+          "url": "https://www.neonlightsmedia.com/blog/fortnite-infinite-season-1-best-weapons"
+        },
+        {
+          "title": "Beebom: new Sprites",
+          "url": "https://beebom.com/fortnite-infinite-season-1-new-sprites/"
+        },
+        {
+          "title": "Beebom: Infinite Royale guide",
+          "url": "https://beebom.com/fortnite-infinite-royale-guide/"
+        },
+        {
+          "title": "Rosenberry Rooms: Infinite Anchors",
+          "url": "https://www.rosenberryrooms.com/how-to-get-and-use-infinite-anchors-in-fortnite/"
+        },
+        {
+          "title": "Timesaver: Winterfest 2026",
+          "url": "https://timesaver.gg/blog/fortnite-winterfest"
+        },
+        {
+          "title": "Fortnite on YouTube: Winterfest 2026 trailer",
+          "url": "https://www.youtube.com/watch?v=c-cwALLuNqs"
+        },
+        {
+          "title": "The Spike: Fortnite Infinite launch",
+          "url": "https://www.thespike.gg/fortnite/beginner-guides/fortnite-infinite-guide"
+        }
+      ]
+    }
+  ]
+}

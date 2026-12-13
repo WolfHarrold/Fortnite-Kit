@@ -101,6 +101,18 @@
     {
       "title": "Beebom: Out of Time live event",
       "url": "https://beebom.com/how-to-watch-fortnite-out-of-time-live-event/"
+    },
+    {
+      "title": "Fortnite: Out of Time Chapter Finale Event (28 Nov 2026)",
+      "url": "https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5"
+    },
+    {
+      "title": "games.gg: Pirate Shop Access deadline",
+      "url": "https://games.gg/fortnite/guides/fortnite-pirate-shop-explained/"
+    },
+    {
+      "title": "Wikipedia: Pirate Shop Token",
+      "url": "https://en.wikipedia.org/wiki/Pirate_Shop_Token"
     }
   ],
   "treasureHours": [
@@ -195,5 +207,58 @@
       },
       "note": "Epic: gold outfits 2x all week; any treasure in a chest 1 in 21 (was 1 in 62). Other items keep their rates. Treasure Hour boosts already include the 2x."
     }
-  ]
+  ],
+  "results": {
+    "status": "ended",
+    "endedAt": "2026-12-05T18:20:00Z",
+    "checked": "2026-12-13",
+    "pirateShop": {
+      "deadline2026": "2026-12-16T00:00:00Z",
+      "deadlineNote": "Activate a 2026 Pirate Shop Access token by 15 Dec 2026, 7 pm US Eastern time (reported in-game deadline).",
+      "window2027": "1 Jan to 15 Dec 2027",
+      "tag": "REPORTED"
+    },
+    "summary": [
+      {
+        "t": "Treasure Hunters ended on 5 Dec 2026. The Out of Time live event closed Chapter 7.",
+        "tag": "EPIC"
+      },
+      {
+        "t": "The event showed that Captain X was Drake.",
+        "tag": "REPORTED"
+      },
+      {
+        "t": "The Pirate Shop Token is vaulted. No treasure drops now.",
+        "tag": "REPORTED"
+      },
+      {
+        "t": "Pirate Shop Access gives two 14-day free Item Shop windows: one in 2026 and one in 2027.",
+        "tag": "REPORTED"
+      },
+      {
+        "t": "2026 token: activate it by 15 Dec 2026, 7 pm US Eastern time. 2027 token: activate it from 1 Jan to 15 Dec 2027.",
+        "tag": "REPORTED"
+      },
+      {
+        "t": "Items you claim in the Pirate Shop stay in your Locker after the 14 days.",
+        "tag": "REPORTED"
+      },
+      {
+        "t": "Odds were 1 in 137,500 per chest for Pirate Shop Access. Every player in the party got each reward.",
+        "tag": "REPORTED"
+      }
+    ],
+    "lastReadings": [
+      {
+        "name": "LilAvlis",
+        "at": "2026-12-03T08:58:58Z",
+        "matches": 642,
+        "wins": 133,
+        "kills": 1726,
+        "minutesPlayed": 7537,
+        "note": "Last reading before the season ended (live Worker, 3 Dec). Play on 3 to 5 Dec is not in it."
+      }
+    ],
+    "statsNote": "Season stats reset when Fortnite Infinite Season 1 started. No source we can read keeps last season's numbers, so enter your final alive minutes if you know them."
+  }
 }

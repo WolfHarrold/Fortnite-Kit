@@ -4,16 +4,14 @@
 //   name=<Epic name>               player to show
 //   acct=epic|psn|xbl              platform (default epic)
 //   theme=green|amber|blue|white   Phosphor preset (default amber)
-//   fields=wins,kd,winrate,token   cells to show, in order. Choices: wins, kd, winrate, kills,
-//                                  matches, time, kpm, token
+//   fields=wins,kd,winrate,kills   cells to show, in order. Choices: wins, kd, winrate, kills,
+//                                  matches, time, kpm. (token was removed when Treasure Hunters
+//                                  ended on 5 Dec 2026; an old link with token still works without it.)
 //   refresh=10                     minutes between updates (5 to 60; stats are cached 20 min anyway)
 //   scale=1                        size multiplier (0.5 to 3)
 //   bg=solid                       black background instead of transparent
 
 import { getJson } from '../src/http.js';
-import { treasureReport } from '../src/treasure.js';
-import { pct } from '../src/odds.js';
-import event from '../data/treasure-hunters-2026.json';
 
 const q = new URLSearchParams(location.search);
 const pick = (v, list, d) => (list.includes(v) ? v : d);
@@ -30,9 +28,8 @@ const FIELDS = {
   matches: { k: 'MATCHES', v: (o) => fmt(o.matches) },
   time: { k: 'TIME ALIVE', v: (o) => `${Math.floor(o.minutesPlayed / 60)}H` },
   kpm: { k: 'KILLS/MATCH', v: (o) => fmt(o.killsPerMatch, 2) },
-  token: { k: 'TOKEN', v: (o) => tokenChance(o) },
 };
-const fields = (q.get('fields') ?? 'wins,kd,winrate,token').split(',').map((s) => s.trim().toLowerCase()).filter((f) => FIELDS[f]).slice(0, 6);
+const fields = (q.get('fields') ?? 'wins,kd,winrate,kills').split(',').map((s) => s.trim().toLowerCase()).filter((f) => FIELDS[f]).slice(0, 6);
 
 document.documentElement.dataset.ph = theme;
 document.documentElement.style.setProperty('--scale', String(scale));
@@ -41,10 +38,6 @@ if (q.get('bg') === 'solid') document.body.classList.add('ovl-solid');
 const el = document.getElementById('ovl');
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 function fmt(x, dp = 0) { return x == null || Number.isNaN(+x) ? '—' : (+x).toLocaleString('en-AU', { maximumFractionDigits: dp, minimumFractionDigits: dp }); }
-function tokenChance(o) {
-  try { return pct(treasureReport({ event, matches: o.matches, minutesPlayed: o.minutesPlayed }).rewards[0].chance); }
-  catch { return '—'; }
-}
 
 function show(html) { el.innerHTML = html; }
 

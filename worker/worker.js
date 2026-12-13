@@ -25,6 +25,7 @@ import { createFortniteKit } from '../src/kit.js';
 import { FortniteKitError } from '../src/http.js';
 import { validName, corsHeaders, fetchSiteAllowed, createRateLimiter } from './guard.js';
 import treasureEvent from '../data/treasure-hunters-2026.json' with { type: 'json' };
+import season from '../data/season-infinite-s1.json' with { type: 'json' };
 import page from './page.generated.js'; // Loot Terminal page, made by ui/build.mjs
 import overlayPage from './overlay.generated.js'; // stream overlay, made by ui/build.mjs
 import pkg from '../package.json' with { type: 'json' };
@@ -129,7 +130,7 @@ export async function handle(request, env = {}, { fetch: f, rateLimiter } = {}) 
   try {
     switch (route) {
       case 'health':
-        return json({ ok: true, version: pkg.version, event: treasureEvent.id, hasStatsKey: Boolean(env.FORTNITE_API_COM_KEY) }, 200, cors);
+        return json({ ok: true, version: pkg.version, season: season.id, event: treasureEvent.id, eventStatus: treasureEvent.results?.status ?? 'live', hasStatsKey: Boolean(env.FORTNITE_API_COM_KEY) }, 200, cors);
       case 'stats':
         return json(await kit.stats(a, { timeWindow: q.get('window') === 'lifetime' ? 'lifetime' : 'season', accountType: acct }), 200, cors);
       case 'career':

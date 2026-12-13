@@ -169,3 +169,37 @@ export function timedStates(list, now = new Date()) {
       return { ...s, state, startsInMs: Math.max(0, start - t), endsInMs: Math.max(0, end - t) };
     });
 }
+
+// Final results for an ended event, from whole-season numbers the player gives.
+//   minutesPlayed      = the event season's alive minutes (method 'minutes')
+//   matches            = the event season's matches (method 'matches', for example FUNAGLET 50/match)
+//   finalHourMinutes   = alive minutes inside the boosted session `session` (default: the session named 'Final')
+//   squad              = party size. Treasure was reported as shared with the party, so chests add up.
+//                        Assumes each player opened as many chests as you.
+// Every reward is "at least one over the whole season". For weekly rewards that means at least
+// one of the weekly items in any week: 1 - (1 - p)^(all chests), because each week has the same odds.
+export function seasonResults({
+  event, minutesPlayed = 0, matches = 0, chestsPerMatch, chestsPerMinute,
+  finalHourMinutes = 0, squad = 1, session,
+}) {
+  const model = resolveChestModel(event, { chestsPerMatch, chestsPerMinute });
+  const perMinute = model.method === 'minutes' ? model.rate : (minutesPlayed && matches ? (model.rate * matches) / minutesPlayed : 0);
+  const own = Math.round(model.method === 'minutes' ? minutesPlayed * model.rate : matches * model.rate);
+  const s = session === undefined ? (event.treasureHours ?? []).find((x) => x.name === 'Final') ?? null : session;
+  const boosted = Math.min(own, Math.round(Math.max(0, finalHourMinutes) * perMinute));
+  const party = Math.min(Math.max(Math.round(squad) || 1, 1), 4);
+  const normal = (own - boosted) * party;
+  const hour = boosted * party;
+  return {
+    method: model.method, rate: model.rate, chests: own, finalHourChests: boosted, squad: party, partyChests: own * party,
+    rewards: event.rewards.map((r) => {
+      const mult = s?.multipliers?.[r.id] ?? 1;
+      const segments = [{ tries: normal, multiplier: 1 }, { tries: hour, multiplier: mult }];
+      return {
+        id: r.id, name: r.name, odds: r.odds, scope: r.scope, repeatable: r.repeatable, finalHourMultiplier: mult,
+        chance: chanceAtLeastOneMixed(r.odds, segments),
+        expected: expectedDrops(r.odds, normal) + expectedDrops(r.odds, hour, mult),
+      };
+    }),
+  };
+}
