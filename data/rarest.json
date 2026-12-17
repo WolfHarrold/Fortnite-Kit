@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T06:06:38.578Z",
+ "generatedAt": "2026-12-17T15:12:05.996Z",
  "shopDate": "2026-12-17",
  "source": "fortnite-api.com /v2/cosmetics shopHistory",
  "minDaysAway": 500,
@@ -1712,7 +1712,7 @@
   },
   {
    "label": "Emotes",
-   "total": 124,
+   "total": 123,
    "items": [
     {
      "id": "EID_Fresh",
@@ -5839,34 +5839,6 @@
    "rare": true
   },
   {
-   "id": "Character_LettuceCat",
-   "name": "MrBeast6000",
-   "type": "Outfit",
-   "category": "Outfits",
-   "rarity": "Icon Series",
-   "series": "Icon Series",
-   "image": "https://fortnite-api.com/images/cosmetics/br/character_lettucecat/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2024-06-12",
-   "daysAway": 918,
-   "stints": 6,
-   "rare": true
-  },
-  {
-   "id": "Backpack_LettuceCat",
-   "name": "Prize Package",
-   "type": "Back Bling",
-   "category": "Back Blings",
-   "rarity": "Icon Series",
-   "series": "Icon Series",
-   "image": "https://fortnite-api.com/images/cosmetics/br/backpack_lettucecat/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2024-06-12",
-   "daysAway": 918,
-   "stints": 6,
-   "rare": true
-  },
-  {
    "id": "Character_Lettuce",
    "name": "MrBeast",
    "type": "Outfit",
@@ -5937,17 +5909,59 @@
    "rare": true
   },
   {
-   "id": "CID_323_Athena_Commando_M_Barbarian",
-   "name": "Jaeger",
+   "id": "Character_LettuceCat",
+   "name": "MrBeast6000",
    "type": "Outfit",
    "category": "Outfits",
-   "rarity": "Epic",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/cid_323_athena_commando_m_barbarian/smallicon.png",
+   "rarity": "Icon Series",
+   "series": "Icon Series",
+   "image": "https://fortnite-api.com/images/cosmetics/br/character_lettucecat/smallicon.png",
    "isNew": false,
-   "lastSeenBefore": "2026-03-27",
-   "daysAway": 265,
-   "stints": 20,
+   "lastSeenBefore": "2024-06-12",
+   "daysAway": 918,
+   "stints": 6,
+   "rare": true
+  },
+  {
+   "id": "Backpack_LettuceCat",
+   "name": "Prize Package",
+   "type": "Back Bling",
+   "category": "Back Blings",
+   "rarity": "Icon Series",
+   "series": "Icon Series",
+   "image": "https://fortnite-api.com/images/cosmetics/br/backpack_lettucecat/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2024-06-12",
+   "daysAway": 918,
+   "stints": 6,
+   "rare": true
+  },
+  {
+   "id": "EID_Drum_Sparklers",
+   "name": "Drumbells",
+   "type": "Emote",
+   "category": "Emotes",
+   "rarity": "Common",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/eid_drum_sparklers/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2025-07-21",
+   "daysAway": 514,
+   "stints": 2,
+   "rare": true
+  },
+  {
+   "id": "EID_CrackshotClock",
+   "name": "Around the Clock",
+   "type": "Emote",
+   "category": "Emotes",
+   "rarity": "Rare",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/eid_crackshotclock/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2025-10-28",
+   "daysAway": 415,
+   "stints": 14,
    "rare": false
   },
   {
@@ -5962,6 +5976,34 @@
    "lastSeenBefore": "2026-03-27",
    "daysAway": 265,
    "stints": 16,
+   "rare": false
+  },
+  {
+   "id": "Glider_ID_113_Barbarian",
+   "name": "Tusk",
+   "type": "Glider",
+   "category": "Gliders",
+   "rarity": "Uncommon",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/glider_id_113_barbarian/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-03-27",
+   "daysAway": 265,
+   "stints": 15,
+   "rare": false
+  },
+  {
+   "id": "CID_323_Athena_Commando_M_Barbarian",
+   "name": "Jaeger",
+   "type": "Outfit",
+   "category": "Outfits",
+   "rarity": "Epic",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/cid_323_athena_commando_m_barbarian/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-03-27",
+   "daysAway": 265,
+   "stints": 20,
    "rare": false
   },
   {
@@ -5993,17 +6035,17 @@
    "rare": false
   },
   {
-   "id": "Glider_ID_113_Barbarian",
-   "name": "Tusk",
-   "type": "Glider",
-   "category": "Gliders",
+   "id": "Shoes_StemDotTwirl",
+   "name": "Nike Air Max 90 'Nordic'",
+   "type": "Shoes",
+   "category": "Kicks",
    "rarity": "Uncommon",
    "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/glider_id_113_barbarian/smallicon.png",
+   "image": "https://fortnite-api.com/images/cosmetics/br/shoes_stemdottwirl/smallicon.png",
    "isNew": false,
-   "lastSeenBefore": "2026-03-27",
-   "daysAway": 265,
-   "stints": 15,
+   "lastSeenBefore": "2026-04-16",
+   "daysAway": 245,
+   "stints": 6,
    "rare": false
   },
   {
@@ -6018,6 +6060,20 @@
    "lastSeenBefore": "2026-05-16",
    "daysAway": 215,
    "stints": 22,
+   "rare": false
+  },
+  {
+   "id": "EID_Spyglass",
+   "name": "Spyglass",
+   "type": "Emote",
+   "category": "Emotes",
+   "rarity": "Rare",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/eid_spyglass/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-05-23",
+   "daysAway": 208,
+   "stints": 15,
    "rare": false
   },
   {
@@ -6091,20 +6147,6 @@
    "rare": false
   },
   {
-   "id": "BID_072_VikingMale",
-   "name": "Enduring Cape",
-   "type": "Back Bling",
-   "category": "Back Blings",
-   "rarity": "Legendary",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/bid_072_vikingmale/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-07-14",
-   "daysAway": 156,
-   "stints": 27,
-   "rare": false
-  },
-  {
    "id": "CID_164_Athena_Commando_M_Viking",
    "name": "Magnus",
    "type": "Outfit",
@@ -6119,6 +6161,34 @@
    "rare": false
   },
   {
+   "id": "BID_072_VikingMale",
+   "name": "Enduring Cape",
+   "type": "Back Bling",
+   "category": "Back Blings",
+   "rarity": "Legendary",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/bid_072_vikingmale/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-07-14",
+   "daysAway": 156,
+   "stints": 27,
+   "rare": false
+  },
+  {
+   "id": "Wrap_082_PlasticArmyGreen",
+   "name": "Green Toy",
+   "type": "Wrap",
+   "category": "Wraps",
+   "rarity": "Uncommon",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/wrap_082_plasticarmygreen/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-07-17",
+   "daysAway": 153,
+   "stints": 50,
+   "rare": false
+  },
+  {
    "id": "EID_Chew",
    "name": "Tootsee",
    "type": "Emote",
@@ -6130,6 +6200,20 @@
    "lastSeenBefore": "2026-08-02",
    "daysAway": 137,
    "stints": 16,
+   "rare": false
+  },
+  {
+   "id": "CID_440_Athena_Commando_F_BullseyeGreenPlastic",
+   "name": "Toy Trooper",
+   "type": "Outfit",
+   "category": "Outfits",
+   "rarity": "Uncommon",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/cid_440_athena_commando_f_bullseyegreenplastic/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-08-17",
+   "daysAway": 122,
+   "stints": 61,
    "rare": false
   },
   {
@@ -6161,6 +6245,118 @@
    "rare": false
   },
   {
+   "id": "CID_435_Athena_Commando_M_MunitionsExpertGreenPlastic",
+   "name": "Plastic Patroller",
+   "type": "Outfit",
+   "category": "Outfits",
+   "rarity": "Uncommon",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/cid_435_athena_commando_m_munitionsexpertgreenplastic/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-10-05",
+   "daysAway": 73,
+   "stints": 58,
+   "rare": false
+  },
+  {
+   "id": "Pickaxe_ID_137_NutCracker",
+   "name": "Snow Globe",
+   "type": "Pickaxe",
+   "category": "Pickaxes",
+   "rarity": "Rare",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_137_nutcracker/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-10-20",
+   "daysAway": 58,
+   "stints": 23,
+   "rare": false
+  },
+  {
+   "id": "BID_182_NutcrackerMale",
+   "name": "Birdshot",
+   "type": "Back Bling",
+   "category": "Back Blings",
+   "rarity": "Legendary",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/bid_182_nutcrackermale/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-10-20",
+   "daysAway": 58,
+   "stints": 16,
+   "rare": false
+  },
+  {
+   "id": "BID_183_NutcrackerFemale",
+   "name": "Snackshot",
+   "type": "Back Bling",
+   "category": "Back Blings",
+   "rarity": "Epic",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/bid_183_nutcrackerfemale/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-10-20",
+   "daysAway": 58,
+   "stints": 17,
+   "rare": false
+  },
+  {
+   "id": "CID_050_Athena_Commando_M_HolidayNutcracker",
+   "name": "Crackshot",
+   "type": "Outfit",
+   "category": "Outfits",
+   "rarity": "Legendary",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/cid_050_athena_commando_m_holidaynutcracker/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-10-20",
+   "daysAway": 58,
+   "stints": 22,
+   "rare": false
+  },
+  {
+   "id": "CID_302_Athena_Commando_F_Nutcracker",
+   "name": "Crackabella",
+   "type": "Outfit",
+   "category": "Outfits",
+   "rarity": "Epic",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/cid_302_athena_commando_f_nutcracker/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-10-20",
+   "daysAway": 58,
+   "stints": 21,
+   "rare": false
+  },
+  {
+   "id": "EID_CrackshotDance",
+   "name": "Crackdown",
+   "type": "Emote",
+   "category": "Emotes",
+   "rarity": "Epic",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/eid_crackshotdance/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-10-20",
+   "daysAway": 58,
+   "stints": 19,
+   "rare": false
+  },
+  {
+   "id": "Shoes_VisionHorseBaron",
+   "name": "Air Jordan 4 Retro 'Abundance'",
+   "type": "Shoes",
+   "category": "Kicks",
+   "rarity": "Uncommon",
+   "series": null,
+   "image": "https://fortnite-api.com/images/cosmetics/br/shoes_visionhorsebaron/smallicon.png",
+   "isNew": false,
+   "lastSeenBefore": "2026-11-18",
+   "daysAway": 29,
+   "stints": 4,
+   "rare": false
+  },
+  {
    "id": "Shoes_HintLimpFries",
    "name": "Nike Air Force 1 'Berserker'",
    "type": "Shoes",
@@ -6189,20 +6385,6 @@
    "rare": false
   },
   {
-   "id": "Shoes_VisionHorseBaron",
-   "name": "Air Jordan 4 Retro 'Abundance'",
-   "type": "Shoes",
-   "category": "Kicks",
-   "rarity": "Uncommon",
-   "series": null,
-   "image": "https://fortnite-api.com/images/cosmetics/br/shoes_visionhorsebaron/smallicon.png",
-   "isNew": false,
-   "lastSeenBefore": "2026-11-18",
-   "daysAway": 29,
-   "stints": 4,
-   "rare": false
-  },
-  {
    "id": "Shoes_TunaCabinTallow",
    "name": "Air Jordan 12 'Phantom'",
    "type": "Shoes",
@@ -6214,6 +6396,34 @@
    "lastSeenBefore": "2026-11-18",
    "daysAway": 29,
    "stints": 8,
+   "rare": false
+  },
+  {
+   "id": "sid_placeholder_999",
+   "name": "Milk N Cookies",
+   "type": "Jam Track",
+   "category": "Jam Tracks",
+   "rarity": null,
+   "series": null,
+   "image": "https://cdn.fortnite-api.com/tracks/fe6e255336aae70e.jpg",
+   "isNew": true,
+   "lastSeenBefore": null,
+   "daysAway": null,
+   "stints": 1,
+   "rare": false
+  },
+  {
+   "id": "sid_placeholder_1005",
+   "name": "Naughty List",
+   "type": "Jam Track",
+   "category": "Jam Tracks",
+   "rarity": null,
+   "series": null,
+   "image": "https://cdn.fortnite-api.com/tracks/084fa33dc64dfb1a.jpg",
+   "isNew": true,
+   "lastSeenBefore": null,
+   "daysAway": null,
+   "stints": 1,
    "rare": false
   }
  ]
