@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T00:34:16.705Z",
+ "generatedAt": "2026-12-23T19:08:32.003Z",
  "shopDate": "2026-12-23",
  "source": "fortnite-api.com /v2/cosmetics shopHistory",
  "minDaysAway": 500,
@@ -6539,7 +6539,7 @@
   },
   {
    "id": "CarBody_SwornSymptom",
-   "name": "Blank",
+   "name": "Cadillac Escalade-V",
    "type": "Body",
    "category": "Cars",
    "rarity": "Uncommon",
@@ -6553,7 +6553,7 @@
   },
   {
    "id": "CarSkin_SwornSymptomLivery01",
-   "name": "Blank",
+   "name": "Tricked",
    "type": "Skin",
    "category": "Decals",
    "rarity": "Common",
@@ -6567,7 +6567,7 @@
   },
   {
    "id": "CarSkin_SwornSymptomLivery02",
-   "name": "Blank",
+   "name": "Starmaker",
    "type": "Skin",
    "category": "Decals",
    "rarity": "Common",
@@ -6581,7 +6581,7 @@
   },
   {
    "id": "Wheel_SwornSymptom01",
-   "name": "Blank",
+   "name": "Steel Daisy",
    "type": "Wheel",
    "category": "Wheels",
    "rarity": "Uncommon",
@@ -6595,7 +6595,7 @@
   },
   {
    "id": "Wheel_SwornSymptom02",
-   "name": "Blank",
+   "name": "Platinum Daisy",
    "type": "Wheel",
    "category": "Wheels",
    "rarity": "Uncommon",
@@ -6637,7 +6637,7 @@
   },
   {
    "id": "Character_CrayonGush",
-   "name": "Allan Red",
+   "name": "Allan",
    "type": "Outfit",
    "category": "Outfits",
    "rarity": "Epic",
@@ -6665,7 +6665,7 @@
   },
   {
    "id": "Character_RepsSlate",
-   "name": "Charlie Dompler",
+   "name": "Charlie",
    "type": "Outfit",
    "category": "Outfits",
    "rarity": "Epic",
